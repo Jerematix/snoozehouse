@@ -166,7 +166,7 @@ test (`terraform -chdir=terraform init; terraform -chdir=terraform test`, no acc
 
 ## What is new
 
-Everything here was made during the hackathon, on 22 and 23 December 2026: the gate, the node, the keeper, the cloud scripts, the tests and the film. Older are
+Everything here was made during the hackathon, from 22 to 24 December 2026: the gate, the node, the keeper, the Terraform and scripts, the tests and the film. Older are
 only the tools that render and check the film (`film/tools/`, `film/lib/`), and third-party parts, listed in [NOTICE.md](NOTICE.md). ClickHouse and virtax are used as released.
 
 ## What is where
