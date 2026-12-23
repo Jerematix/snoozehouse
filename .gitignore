@@ -6,6 +6,10 @@ gcp/ssh.conf
 gcp/env.sh
 *.env
 # machine-made
+terraform/.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
 __pycache__/
 target/
 logs/

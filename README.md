@@ -138,12 +138,13 @@ rows a second around the clock and the questions of the day above at their real 
 
 ## Run it
 
-You need a Google Cloud project with billing, `gcloud`, and Rust on Linux x86-64 for the gate. **This costs money**: the whole hackathon, all tests included, came
+You need a Google Cloud project with billing, `gcloud`, Terraform or OpenTofu, and Rust on Linux x86-64 for the gate. **This costs money**: the whole hackathon, all tests included, came
 to roughly 9 EUR before tax (metered use times list prices, not the bill), but four workers left on would cost about 0.60 EUR an hour, and new rows add bucket traffic. Workers stop by themselves after 8 hours; the three
 control VMs do not.
 
     cp gcp/env.example.sh gcp/env.sh     # then fill in account and project
-    gcp/up.sh; gcp/prep.sh               # network, buckets, VMs; virtax on them
+    gcp/up.sh                            # network, buckets, VMs with Terraform; shows the plan and asks
+    gcp/prep.sh                          # virtax on them
     (cd ingester && cargo build --release); scp -F gcp/ssh.conf ingester/target/release/ingester c0:gate
     gcp/deploy.sh                        # the programs on all VMs that run
     ssh -F gcp/ssh.conf c0               # once per cluster, from there on a worker (ssh 10.10.0.20), with /etc/forkdb.env loaded, as root:
@@ -154,10 +155,14 @@ control VMs do not.
     gcp/chaos.sh                         # a day in 30 minutes, with two power losses
     gcp/power.sh                         # rows go in while the gate's VM loses its power
     gcp/stop.sh; gcp/start.sh            # stop everything, start it again
-    gcp/stop.sh all                      # delete the project with everything in it
+    gcp/stop.sh all                      # remove everything again, data included; asks first
 
-The scripts ran step by step while this was built, not once from an empty project to the end. Creating the client VM (`x0`) in `up.sh` was added afterwards
-and has not been run. Port 22 is open to your address only; all else stays inside the network.
+All cloud resources are in `terraform/`: network and firewall, the internal load balancer, both buckets, the regional disk, two accounts with few rights, eight
+VMs. `gcp/tf.sh plan` shows them. What runs on the VMs is put there by `prep.sh` and `deploy.sh`. Terraform does not manage which workers run or who holds the log's
+disk, since the keepers decide that. Port 22 is open to your address only; all else stays inside the network. The state stays on your machine and holds no private keys.
+
+The measurements were made on a cluster that a script with the same `gcloud` calls had set up. The Terraform version was written afterwards from that script. Its
+test (`terraform -chdir=terraform init; terraform -chdir=terraform test`, no account needed) plans all 34 resources, but it has **not been applied yet**.
 
 ## What is new
 
@@ -166,7 +171,8 @@ only the tools that render and check the film (`film/tools/`, `film/lib/`), and 
 
 ## What is where
 
-- `ingester/` the gate. `src/` node, keeper, engine and databases, tests, cost model. `gcp/` the cluster on Google Cloud.
+- `ingester/` the gate. `src/` node, keeper, engine and databases, tests, cost model. `terraform/` the cloud resources. `gcp/` what puts the programs on
+  them, starts, stops and breaks them.
 - `results/` raw results of all runs. `film/` the video, [where its numbers come from](film/SOURCES.md) and what renders it.
 - `old/` the first design and [what it measured](docs/first-design.md). "forkdb" in names and paths was the working title.
 
