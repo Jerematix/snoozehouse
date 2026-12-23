@@ -1,0 +1,98 @@
+[
+ {
+  "id": "h1",
+  "text": {
+   "en": "This is a ClickHouse server of your own. The lights are on. All day. And all night."
+  },
+  "say": "This is a ClickHouse server of your own. <short pause> The lights are on. All day. <short pause> And ALL night.",
+  "style": "storyteller opening a bedtime story, dry humour"
+ },
+ {
+  "id": "h2",
+  "text": {
+   "en": "Here's what one real customer asked it that day. A hundred and forty-six questions. It was needed for thirty-two minutes. You pay for twenty-four hours."
+  },
+  "say": "Here's what one real customer asked it that day. <short pause> A hundred and forty-six questions. <short pause> It was needed for thirty-two MINUTES. <short pause> You pay for twenty-four HOURS.",
+  "style": "matter-of-fact, then slightly incredulous"
+ },
+ {
+  "id": "i1",
+  "text": {
+   "en": "So, let it snooze. This is Snoozehouse. When nobody asks, the server is gone, and your database is just a disk, fast asleep."
+  },
+  "say": "So... <short pause> let it SNOOZE. <long pause> This is Snooze-house. <short pause> When nobody asks, the server is gone... and your database is just a disk. <short pause> Fast asleep.",
+  "style": "soft and playful, almost whispering at the end"
+ },
+ {
+  "id": "w1",
+  "text": {
+   "en": "Then, a question knocks. Virtax forks a ClickHouse that's already warm. Your disk plugs in. And the lights go on. Two hundred and twenty million rows, awake in two point two seconds."
+  },
+  "say": "Then... a question knocks. <short pause> Virtax FORKS a ClickHouse that's already warm. <short pause> Your disk plugs in. <short pause> And the lights go ON! <short pause> Two hundred and twenty MILLION rows, awake in two point two seconds.",
+  "style": "building excitement, lively"
+ },
+ {
+  "id": "w2",
+  "text": {
+   "en": "And once it's up, it's quick. Twenty-nine million rows, grouped by country, in an eighth of a second. Fifteen quiet seconds, and it dozes off again."
+  },
+  "say": "And once it's up, it's QUICK. Twenty-nine million rows, grouped by country, in an eighth of a second. <short pause> Fifteen quiet seconds... <short pause> and it dozes off again.",
+  "style": "brisk and impressed, then winding down gently"
+ },
+ {
+  "id": "s1",
+  "text": {
+   "en": "We woke a hundred of them, one after another. Most were up in less than a second."
+  },
+  "say": "We woke a HUNDRED of them, one after another. <short pause> Most were up in less than a second.",
+  "style": "delighted, light"
+ },
+ {
+  "id": "s2",
+  "text": {
+   "en": "And look at a real day. Never more than three awake at once. Most of the time, the whole street is asleep. So two cheap machines are enough for everyone."
+  },
+  "say": "And look at a REAL day. <short pause> Never more than three awake at once. <short pause> Most of the time, the whole street is asleep. <short pause> So two cheap machines are enough for everyone.",
+  "style": "calm, a little amazed"
+ },
+ {
+  "id": "r1",
+  "text": {
+   "en": "Until one customer goes wild. Questions pile up, and more machines roll in, all by themselves, in about a minute. The queue melts away, and they roll out again."
+  },
+  "say": "Until... one customer goes WILD. <short pause> Questions pile up, and more machines roll in, all by themselves, in about a minute. <short pause> The queue melts away... <short pause> and they roll out again.",
+  "style": "mischievous, energetic, then relaxed"
+ },
+ {
+  "id": "p1",
+  "text": {
+   "en": "Now we pull the plug, on the machine that takes in new rows. Another one picks up. Twenty-four seconds, and not a single row is lost."
+  },
+  "say": "Now... we pull the PLUG. <short pause> On the machine that takes in new rows. <long pause> Another one picks up. <short pause> Twenty-four seconds, and not a SINGLE row is lost.",
+  "style": "suspenseful, then quietly triumphant"
+ },
+ {
+  "id": "c1",
+  "text": {
+   "en": "Your own server can't do that. It never sleeps, it never grows, and when it dies at three in the morning, so does your night."
+  },
+  "say": "Your own server can't do that. It never sleeps, <short pause> it never grows, <short pause> and when it dies at three in the morning... <short pause> so does your night.",
+  "style": "deadpan, dry humour"
+ },
+ {
+  "id": "c2",
+  "text": {
+   "en": "And the price? With a hundred customers on the street, about ten euros a month each. A server of your own, fifty-six. A safe pair, a hundred and twenty-eight."
+  },
+  "say": "And the price? <short pause> With a hundred customers on the street, about TEN euros a month each. <short pause> A server of your own: fifty-six. <short pause> A safe pair: a hundred and twenty-eight.",
+  "style": "confident, letting the numbers land"
+ },
+ {
+  "id": "e1",
+  "text": {
+   "en": "Snoozehouse. ClickHouse that sleeps, until you ask."
+  },
+  "say": "Snooze-house. <short pause> ClickHouse that sleeps... <short pause> until you ask.",
+  "style": "soft, warm, like saying good night"
+ }
+]

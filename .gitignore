@@ -1,0 +1,28 @@
+# keys, addresses and the account: made by gcp/up.sh and gcp/prep.sh, or copied from env.example.sh
+gcp/key*
+gcp/inner*
+gcp/known_hosts*
+gcp/ssh.conf
+gcp/env.sh
+*.env
+# machine-made
+__pycache__/
+target/
+logs/
+.DS_Store
+/push.sh
+# the film: only what is delivered or needed to render it again
+film/v1/
+film/refs/
+film/screens/
+film/out/*
+!film/out/master_16x9.mp4
+!film/out/captions.srt
+!film/out/verify.json
+film/voice/voice-id.txt
+film/voice/sample.wav
+film/voice/en/m[12].wav
+film/voice/en/p[2-5].wav
+film/voice/en/q[12].wav
+film/voice/en/t[12].wav
+film/brand/fonts/jetbrains*

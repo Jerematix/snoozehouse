@@ -1,0 +1,80 @@
+{
+ "setup": {
+  "writer": "mch_bf181e18b7b260b4982c",
+  "net": "net_980c0c2d35a4905b4f19",
+  "rows": 2000000,
+  "boot_ms": 10773,
+  "cold_ms": 41346
+ },
+ "cpus": null,
+ "writer": {
+  "heavy_ms": [
+   10582,
+   6123
+  ],
+  "machine_mb_hot": 903,
+  "server_mb_hot": 112,
+  "machine_mb_tidy": 639,
+  "server_mb_tidy": 112
+ },
+ "batch1": {
+  "insert_ms": 1702,
+  "tidy_ms": 788,
+  "capture_ms": 6,
+  "usable_after_ms": 3161,
+  "sleep_ms": 249,
+  "awake_total_ms": 5906
+ },
+ "writer_phase": "hibernated",
+ "fork": {
+  "fork_ms": 132,
+  "answers_ms": 5907,
+  "heavy_ms": [
+   228943,
+   30197
+  ],
+  "sees": "901\t1000",
+  "writer": "hibernated"
+ },
+ "batch2": {
+  "wake_ms": 3405,
+  "insert_ms": 1618,
+  "tidy_ms": 6595,
+  "capture_ms": 5,
+  "usable_after_ms": 194,
+  "sleep_ms": 313,
+  "awake_total_ms": 12131
+ },
+ "fresh": {
+  "fork_ms": 99,
+  "answers_ms": 3034,
+  "new_fork_sees": [
+   "901\t1000",
+   "902\t2000"
+  ],
+  "old_fork_sees": [
+   "901\t1000"
+  ],
+  "writer": "hibernated"
+ },
+ "spread1": {
+  "forks_ready_ms": 3341,
+  "query_ms": [
+   154738,
+   49375
+  ],
+  "same_as_one_machine": true,
+  "rows": 1801,
+  "one_machine_warm_ms": 50255
+ },
+ "spread2": {
+  "forks_ready_ms": 47261,
+  "query_ms": [
+   161285,
+   51795
+  ],
+  "same_as_one_machine": true,
+  "rows": 1801,
+  "one_machine_warm_ms": 19274
+ }
+}

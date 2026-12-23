@@ -1,0 +1,81 @@
+{
+ "when": "2026-12-23T23:06:06.433Z",
+ "checks": [
+  {
+   "name": "determinism",
+   "pass": true,
+   "detail": "frame 91s: 0d8df9c072e945532118c9f51ebac647 / 0d8df9c072e945532118c9f51ebac647"
+  },
+  {
+   "name": "loudness",
+   "pass": true,
+   "detail": "-16.1 LUFS integrated, true peak -3.5 dBTP (target -16 ±1, ≤ -1.5)"
+  },
+  {
+   "name": "flashes",
+   "pass": true,
+   "detail": "max 0 flash(es) in any second (0 large luminance transitions in 146.0 s)"
+  },
+  {
+   "name": "audio-only",
+   "pass": true,
+   "detail": "94 % of the script's words heard in the final mix"
+  },
+  {
+   "name": "contrast ink on ground",
+   "pass": true,
+   "detail": "15.33:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast soft on ground",
+   "pass": true,
+   "detail": "13.80:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast accent on ground",
+   "pass": true,
+   "detail": "11.33:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast danger on ground",
+   "pass": true,
+   "detail": "7.54:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast ink on day",
+   "pass": true,
+   "detail": "5.41:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast soft on day",
+   "pass": true,
+   "detail": "4.87:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast accent on day",
+   "pass": true,
+   "detail": "4.00:1 (min 3:1)"
+  },
+  {
+   "name": "contrast ink on card",
+   "pass": true,
+   "detail": "15.25:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast soft on card",
+   "pass": true,
+   "detail": "13.73:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast accent on card",
+   "pass": true,
+   "detail": "11.28:1 (min 4.5:1)"
+  },
+  {
+   "name": "contrast ink on caption",
+   "pass": true,
+   "detail": "16.65:1 (min 4.5:1)"
+  }
+ ],
+ "transcript": "This is a Clickhouse server of your own. The lights are on, all day and all night. Here's what one real customer asked it that day. 146 questions. It was needed for 32 minutes. You pay for 24 hours. So let it snooze. This is Snooze House. When nobody asks, the server is gone. And your database is just a disk, fast asleep. Then a question knocks. Vertax forks a Clickhouse that's already warm. Your disk plugs in and the lights go on. 220 million rows awake in 2.2 seconds. And once it's up, it's quick. 29 million rows, grouped by country, in an eighth of a second. 15 quiet seconds, and it dozes off again. We woke a hundred of them, one after another. Most were up in less than a second. And look at a real day. Never more than three awake at once. Most of the time, the whole street is asleep. So two cheap machines are enough for everyone. Until one customer goes wild. Questions pile up, and more machines roll in, all by themselves, in about a minute. The queue melts away, and they roll out again. Now we pull the plug on the machine that takes in new rows. Another one picks up. 24 seconds, and not a single row is lost. Your own server can't do that. It never sleeps. It never grows. And when it dies at three in the morning, so does your night. And the price? With a hundred customers on the street, about 10 euros a month each. A server of your own, 56. A safe pair, 128. Snoozehouse. The clickhouse that sleeps until you ask."
+}

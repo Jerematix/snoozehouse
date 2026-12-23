@@ -1,0 +1,6 @@
+<clickhouse><mysql_port remove="1"/><postgresql_port remove="1"/><interserver_http_port remove="1"/>
+  <logger><level>warning</level><console>0</console></logger>
+  <mark_cache_size>536870912</mark_cache_size><max_server_memory_usage_to_ram_ratio>0.8</max_server_memory_usage_to_ram_ratio>
+  <custom_local_disks_base_directory>/data/</custom_local_disks_base_directory>
+  <query_log remove="1"/><trace_log remove="1"/><metric_log remove="1"/><asynchronous_metric_log remove="1"/><query_thread_log remove="1"/><part_log remove="1"/><text_log remove="1"/><processors_profile_log remove="1"/><latency_log remove="1"/><error_log remove="1"/><query_metric_log remove="1"/><query_views_log remove="1"/><background_schedule_pool_log remove="1"/>
+</clickhouse>

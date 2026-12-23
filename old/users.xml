@@ -1,0 +1,1 @@
+<clickhouse><users><default><password></password><networks replace="replace"><ip>127.0.0.1</ip><ip>::1</ip><ip>10.64.0.0/10</ip><ip>10.10.0.0/24</ip><ip>10.255.255.0/24</ip></networks></default></users></clickhouse>
