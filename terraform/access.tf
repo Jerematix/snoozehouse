@@ -16,6 +16,14 @@ resource "google_storage_bucket_iam_member" "node" {
   member   = google_service_account.node.member
 }
 
+# what c0 sets the cluster up from: the workers only read it
+resource "google_storage_bucket_iam_member" "setup" {
+  for_each = { objectViewer = google_service_account.node.member, objectUser = google_service_account.control.member }
+  bucket   = google_storage_bucket.setup.name
+  role     = "roles/storage.${each.key}"
+  member   = each.value
+}
+
 # start and stop the workers, and take the log's disk over
 resource "google_project_iam_custom_role" "keeper" {
   role_id = "snoozehouseKeeper"

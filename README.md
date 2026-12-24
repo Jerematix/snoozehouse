@@ -138,31 +138,38 @@ rows a second around the clock and the questions of the day above at their real 
 
 ## Run it
 
-You need a Google Cloud project with billing, `gcloud`, Terraform or OpenTofu, and Rust on Linux x86-64 for the gate. **This costs money**: the whole hackathon, all tests included, came
+You need an existing Google Cloud project with billing, `gcloud` and Terraform. **This costs money**: the whole hackathon, all tests included, came
 to roughly 9 EUR before tax (metered use times list prices, not the bill), but four workers left on would cost about 0.60 EUR an hour, and new rows add bucket traffic. Workers stop by themselves after 8 hours; the three
 control VMs do not.
 
-    cp gcp/env.example.sh gcp/env.sh     # then fill in account and project
-    gcp/up.sh                            # network, buckets, VMs with Terraform; shows the plan and asks
-    gcp/prep.sh                          # virtax on them
-    (cd ingester && cargo build --release); scp -F gcp/ssh.conf ingester/target/release/ingester c0:gate
-    gcp/deploy.sh                        # the programs on all VMs that run
-    ssh -F gcp/ssh.conf c0               # once per cluster, from there on a worker (ssh 10.10.0.20), with /etc/forkdb.env loaded, as root:
-                                         #   python3 /opt/forkdb/build.py   (network, image, engines)
+    cd terraform
+    cp terraform.tfvars.example terraform.tfvars                          # then fill in project, your address, your public ssh key
+    export GOOGLE_OAUTH_ACCESS_TOKEN=$(gcloud auth print-access-token)    # good for an hour
+    terraform init
+    terraform apply                      # everything; shows the plan and asks
+    $(terraform output -raw watch)       # follow the setup on c0 until it says: Snoozehouse is ready
+    terraform destroy                    # remove everything again, data included; asks first
+
+That is all it takes. Terraform makes 38 resources: network and firewall, the internal load balancer, three buckets, the regional disk, two accounts with few
+rights, eight VMs. It writes virtax's cluster file with virtax's own provider,
+[`virtaxinstall`](https://docs.virtax.dev/setup/install/terraform.md), and lays it into a bucket with the programs. At its first start `c0` takes them from there,
+installs virtax on all nodes, builds the gate, gives the log's disk its file system and makes the engines (`terraform/boot/`). It makes the keys itself, so none are in the
+bucket or in Terraform's state. Which workers run and who holds the log's disk is not Terraform's business, since the keepers decide that. Port 22 is open to your
+address only; all else stays inside the network. OpenTofu's registry does not have `virtaxinstall`; there it must be built from source.
+
+What Terraform cannot do is in `gcp/`, as scripts:
+
     gcp/client.sh "python3 try.py"       # two customers, tokens, isolation
     gcp/client.sh "python3 load100.py"   # the hundred databases
     gcp/client.sh "python3 demo.py ask"  # the answers in the table above
     gcp/chaos.sh                         # a day in 30 minutes, with two power losses
     gcp/power.sh                         # rows go in while the gate's VM loses its power
-    gcp/stop.sh; gcp/start.sh            # stop everything, start it again
-    gcp/stop.sh all                      # remove everything again, data included; asks first
+    gcp/deploy.sh                        # after an apply with changed programs: put them on the nodes that run; also goes on with a setup that broke off
+    gcp/stop.sh; gcp/start.sh            # stop paying for the machines, start them again
 
-All cloud resources are in `terraform/`: network and firewall, the internal load balancer, both buckets, the regional disk, two accounts with few rights, eight
-VMs. `gcp/tf.sh plan` shows them. What runs on the VMs is put there by `prep.sh` and `deploy.sh`. Terraform does not manage which workers run or who holds the log's
-disk, since the keepers decide that. Port 22 is open to your address only; all else stays inside the network. The state stays on your machine and holds no private keys.
-
-The measurements were made on a cluster that a script with the same `gcloud` calls had set up. The Terraform version was written afterwards from that script. Its
-test (`terraform -chdir=terraform init; terraform -chdir=terraform test`, no account needed) plans all 34 resources, but it has **not been applied yet**.
+The measurements were made on a cluster that scripts with the same settings had set up; the Terraform version was written afterwards and has **not been applied to
+Google Cloud yet**. What was tested: `terraform test` plans everything (no account needed), virtax's installer accepts the cluster file in a dry run, and the setup ran through
+on five containers with Google, virtax and the engines faked, including a second run, a node that was off and a run that broke off.
 
 ## What is new
 
@@ -171,8 +178,8 @@ only the tools that render and check the film (`film/tools/`, `film/lib/`), and 
 
 ## What is where
 
-- `ingester/` the gate. `src/` node, keeper, engine and databases, tests, cost model. `terraform/` the cloud resources. `gcp/` what puts the programs on
-  them, starts, stops and breaks them.
+- `ingester/` the gate. `src/` node, keeper, engine and databases, tests, cost model. `terraform/` all of the cluster, from the network to the
+  programs. `gcp/` scripts that ask, stop and break it.
 - `results/` raw results of all runs. `film/` the video, [where its numbers come from](film/SOURCES.md) and what renders it.
 - `old/` the first design and [what it measured](docs/first-design.md). "forkdb" in names and paths was the working title.
 

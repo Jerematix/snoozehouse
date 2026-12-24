@@ -1,5 +1,5 @@
 #!/bin/bash
-# on each VM: the control VMs keep the gate, the workers run a node
+# on each node, from c0: the control VMs keep the gate, the workers run a node
 set -e; cd "$(dirname "$0")/.."; install -d /opt/forkdb; install -m644 src/*.py src/*.xml /opt/forkdb/
 if [ $1 -lt 20 ]; then
   install -m755 gate /opt/forkdb/gate.new; mv /opt/forkdb/gate.new /opt/forkdb/gate; install -m600 ctl.env /etc/forkdb.env

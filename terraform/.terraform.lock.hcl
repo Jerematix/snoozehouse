@@ -1,11 +1,28 @@
 # This file is maintained automatically by "terraform init".
 # Manual edits may be lost in future updates.
 
+provider "registry.terraform.io/boxd-sh/virtaxinstall" {
+  version     = "0.1.19"
+  constraints = "~> 0.1.19"
+  hashes = [
+    "h1:IpdpGfm8tsFscF5LB0LYPd03zd9OO5KIlzRAM3nTPUQ=",
+    "h1:boSQkTido8tLErasj4WjfjhCmUwRbNue+DDa9ThtfN4=",
+    "h1:tpNr0OGXxLvUrh6ky6fjiRSCVZzYlHw94Ao/cmvSCWU=",
+    "h1:zB9MqxVqCJXHLKg+IKxmewU+UnMpGU6/mrwQoEXLAGg=",
+    "zh:07aa9870952cec961fc33fc9fb069ade8dbeb4e7821f19ed399e225a739a9ca1",
+    "zh:9052f5e807c34d5314c21732a392a15333a418a527d7f762727ba2938ea18945",
+    "zh:a49dafc40612f350c241e0634b7f2cecc8fc6faf1ca4bf97353095109decba86",
+    "zh:d13a282ab61aab4cab4f0bd1920e1e6dc3b0a531b761e99b4840b50e9207e430",
+    "zh:f809ab383cca0a5f83072981c64208cbd7fa67e986a86ee02dd2c82333221e32",
+  ]
+}
+
 provider "registry.terraform.io/hashicorp/google" {
   version     = "8.12.0"
   constraints = "~> 8.12"
   hashes = [
     "h1:9d+FdGigXECjhHgs8RcW5JhsTTXVNga0X1Pd4O4QHjY=",
+    "h1:Lx9hIIVVH8pAcDPS2fsJmRUeR/tq6+StmteW7VjORgk=",
     "h1:es4kOf5hndCahoF3bLHmsLKX93JpkeuThvKQ4Pnm6m8=",
     "h1:xKyuRUAQu+81b420c1D1aC3Gjht4g+fUJ4qi3x8B4xU=",
     "zh:0b486637c4f4a2ff260dcf98e0ab74aa2655884c27df909fc79de9c2829ea6ef",

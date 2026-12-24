@@ -29,7 +29,7 @@ resource "google_storage_bucket" "customers" {
 }
 
 # the gate's log. Regional: it can be taken from a dead machine by force, and it is there twice.
-# The keepers attach it, not Terraform. gcp/up.sh gives it a file system once, while it is empty
+# The keepers attach it, not Terraform. c0 gives it a file system once, while it is new (boot/log-disk.py)
 resource "google_compute_region_disk" "log" {
   name          = "log"
   region        = local.region

@@ -1,10 +1,14 @@
-# Everything Snoozehouse needs on Google Cloud. gcp/up.sh makes the ssh keys and applies this; virtax and the programs come after (gcp/prep.sh, gcp/deploy.sh)
+# All of Snoozehouse on Google Cloud: terraform apply makes the resources, and at its first start c0 installs virtax and the programs (setup.tf)
 terraform {
   required_version = ">= 1.6"
   required_providers {
     google = {
       source  = "hashicorp/google"
       version = "~> 8.12"
+    }
+    virtaxinstall = {
+      source  = "boxd-sh/virtaxinstall"
+      version = "~> 0.1.19"
     }
   }
 }
@@ -19,10 +23,12 @@ locals {
   region   = join("-", slice(split("-", var.zone), 0, 2))
   controls = { for i in range(3) : "c${i}" => "10.10.0.1${i}" }
   workers  = { for i in range(var.workers) : "w${i}" => "10.10.0.2${i}" }
+  ssh_key  = trimspace(file(pathexpand(var.ssh_key_file)))
+  gate     = "10.10.0.5"
   metadata = {
     enable-oslogin         = "FALSE"
     block-project-ssh-keys = "TRUE"
-    ssh-keys               = join("\n", [for k in var.ssh_public_keys : "ubuntu:${k}"])
+    ssh-keys               = "ubuntu:${local.ssh_key}"
   }
 }
 

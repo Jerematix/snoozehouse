@@ -1,0 +1,4 @@
+# copy to terraform.tfvars
+project  = "your-project"        # exists already, billing on, best one of its own
+ssh_from = ["203.0.113.7/32"]    # your address: curl -4 https://checkip.amazonaws.com
+# ssh_key_file = "~/.ssh/id_ed25519.pub"

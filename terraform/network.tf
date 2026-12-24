@@ -81,14 +81,14 @@ resource "google_compute_region_backend_service" "gate" {
   }
 }
 
-# costs money without machines too: gcp/stop.sh removes it, gcp/start.sh or the next apply puts it back
+# costs money without machines too: gcp/stop.sh removes it, the next apply puts it back
 resource "google_compute_forwarding_rule" "gate" {
   name                  = "gate"
   region                = local.region
   load_balancing_scheme = "INTERNAL"
   network               = google_compute_network.vx.id
   subnetwork            = google_compute_subnetwork.vx.id
-  ip_address            = "10.10.0.5"
+  ip_address            = local.gate
   ip_protocol           = "TCP"
   ports                 = ["8901"]
   backend_service       = google_compute_region_backend_service.gate.id

@@ -4,7 +4,9 @@ resource "google_compute_instance" "control" {
   zone           = var.zone
   machine_type   = "e2-medium"
   can_ip_forward = true
-  metadata       = local.metadata
+  metadata = merge(local.metadata, {
+    startup-script = join("\n", [file("${path.module}/boot/common.sh"), each.key == "c0" ? file("${path.module}/boot/cluster.sh") : "base\n"])
+  })
   boot_disk {
     initialize_params {
       image = data.google_compute_image.ubuntu.self_link
@@ -21,6 +23,11 @@ resource "google_compute_instance" "control" {
     email  = google_service_account.control.email
     scopes = ["cloud-platform"]
   }
+  # first to go when all is destroyed: a keeper would start the workers again and hold on to the disk
+  depends_on = [
+    google_compute_instance.worker, google_compute_region_disk.log, google_storage_bucket_object.house,
+    google_storage_bucket_iam_member.setup, google_project_iam_member.keeper, google_service_account_iam_member.control_uses,
+  ]
   lifecycle {
     ignore_changes = [attached_disk, boot_disk[0].initialize_params[0].image] # the log's disk wanders; a newer Ubuntu is no reason to start over
   }
@@ -33,7 +40,7 @@ resource "google_compute_instance" "worker" {
   machine_type     = "n2-highmem-8"
   min_cpu_platform = "Intel Ice Lake"
   can_ip_forward   = true
-  metadata         = merge(local.metadata, { startup-script = file("${path.module}/../gcp/worker-start.sh") })
+  metadata         = merge(local.metadata, { startup-script = join("\n", [file("${path.module}/boot/common.sh"), file("${path.module}/boot/worker.sh")]) })
   advanced_machine_features {
     enable_nested_virtualization = true
   }
@@ -57,6 +64,7 @@ resource "google_compute_instance" "worker" {
     email  = google_service_account.node.email
     scopes = ["storage-rw"]
   }
+  depends_on = [google_storage_bucket_iam_member.node, google_storage_bucket_iam_member.setup]
   scheduling {
     provisioning_model          = "SPOT"
     preemptible                 = true

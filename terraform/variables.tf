@@ -24,17 +24,24 @@ variable "ssh_from" {
   }
 }
 
-variable "ssh_public_keys" {
-  description = "Yours, and the one c0 uses to reach the others. The private halves never come near Terraform or its state"
-  type        = list(string)
+variable "ssh_key_file" {
+  description = "Your public ssh key. The private half never comes near Terraform"
+  type        = string
+  default     = "~/.ssh/id_ed25519.pub"
+}
+
+variable "virtax" {
+  description = "The virtax release to install"
+  type        = string
+  default     = "0.1.19"
 }
 
 variable "workers" {
-  description = "Spot workers that exist. How many of them run is up to the keeper. gcp/cluster.toml and the keeper know four"
+  description = "Spot workers that exist. How many of them run is up to the keeper. The keeper knows four"
   type        = number
   default     = 4
   validation {
     condition     = var.workers >= 1 && var.workers <= 4
-    error_message = "One to four: gcp/cluster.toml and the keeper know w0 to w3."
+    error_message = "One to four: the keeper knows w0 to w3."
   }
 }

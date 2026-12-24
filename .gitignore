@@ -1,4 +1,4 @@
-# keys, addresses and the account: made by gcp/up.sh and gcp/prep.sh, or copied from env.example.sh
+# keys, addresses and the account
 gcp/key*
 gcp/inner*
 gcp/known_hosts*
