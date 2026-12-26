@@ -1,12 +1,34 @@
-# Snoozehouse: ClickHouse that sleeps until you ask
+# Snoozehouse
 
-Serverless ClickHouse on [virtax](https://virtax.dev), made for the virtax holiday hackathon. An idle database is only a disk; nothing of it runs. When a
-question comes, a warm ClickHouse is forked in a virtual machine of its own, the disk is plugged in, and the answer is there, for most databases within
-about a second. A hundred customers share a few cheap spot VMs, and each still has an own engine, key and disk.
+**ClickHouse that sleeps until you ask.** A shared gate accepts events even when the customer's ClickHouse engine is asleep. On a query, [virtax](https://virtax.dev) forks a warm, empty engine and plugs in a copy of the customer's disk. The engine replays pending events, answers the query and retires after 15 quiet seconds.
 
-[![The video, 2:26: a street at night, each house is a database](docs/poster.jpg)](film/out/master_16x9.mp4)
+[![Watch the 2:42 demo of 1,000 private databases](docs/poster.jpg)](film/out/master_16x9.mp4)
 
-[Watch the video (2:26)](film/out/master_16x9.mp4)
+[Watch the film](film/out/master_16x9.mp4) · [Captions](film/out/captions.srt) · [Measured results](results/scale) · [Reproduce the run and estimate storage charges](docs/scale.md)
+
+## A thousand sleeping databases
+
+The new test used two spot workers in Google Cloud, three control VMs and one load generator. The gate and empty engines stayed up. Customers had separate keys, disk versions and tokens. The test opened databases in small groups.
+
+| Measurement, 26 December 2026 | Result |
+| --- | ---: |
+| [Initial data](results/scale/loaded.json), generated inside ClickHouse | 5,050,000,000 rows, 104.26 GiB in active parts |
+| [1,000 individual probe writes](results/scale/ingest.json) | 1.39 s, zero customer engines opened |
+| [Own marker exactly once and correct total](results/scale/verified.json) | 1,000 of 1,000 databases |
+| First answer per database, five queries in flight | 1.70 s median, 3.35 s p95, 16.68 s slowest |
+| [Group one billion rows by country and sum two columns](results/scale/scan.json) | 42.53 s from asleep, 7.63 s on repeat |
+
+The slowest read included an internal retry after a VM missed its 15-second startup deadline. The gate held one new row per customer. Every first answer replayed one row. The bulk seed was generated directly inside ClickHouse, so these numbers say nothing about pushing five billion individual events through the gate.
+
+### Do we have to copy the bucket?
+
+A VM fork captures compute. A [virtax disk copy](https://docs.virtax.dev/concepts/disks.md) gives that VM a separate view of one committed disk version. Both views initially reference the same blocks in a zonal Google Cloud Storage pool. New writes go into a private layer. The regional archive stores encrypted parts for recovery and stays out of the fork path.
+
+In [the fork test](results/scale/fork.json), the private VM wrote a row and reported **1,000,000,001** rows. We destroyed the VM and opened a fresh copy from the original version. It reported **1,000,000,000** rows and zero private markers. The disk copy took **18 ms**, the VM fork and readiness check took **324 ms**, and plugging in the disk and attaching the table took **8.15 s**. That is one sample on a worker other than the one that built the database.
+
+This is a hackathon prototype for sporadic reads across isolated customers. A conventional shared cluster remains a good baseline for sustained traffic. Durable user-created branches, automatic recovery from the archive and a public production endpoint are outside this prototype. See [the storage design](docs/scale.md#what-a-fork-shares) for the distinction between disk copies and arbitrary S3 objects.
+
+### Earlier experiments
 
 | Recorded on 23 December 2026 | |
 | - | - |
@@ -32,7 +54,7 @@ flowchart LR
   K[keeper] -- starts and stops --> W
 ```
 
-1. The leading node picks a worker and copies the database's disk there. A copy shares all data with the original, so its size hardly matters.
+1. The leading node picks a worker and requests a copy-on-write disk from the last committed version. The first read may still need to fetch data from storage.
 2. It takes a spare: a fork of a ClickHouse that is empty but warm. If none is left it forks one now. All forks share the memory of the parked original.
 3. The disk is plugged into the running machine. `ATTACH TABLE` opens it with the customer's key, and rows that are still in the gate's log are added.
 4. The question is answered. After 15 quiet seconds the machine and the copy are thrown away.
@@ -104,6 +126,8 @@ databases are made up. 90 % of the questions go to one database. Workers: 1 to 4
 
 ## What it costs
 
+The [1,000-database experiment](docs/scale.md#what-this-run-cost) cost an estimated **$1.12 in storage operations and Rapid transfer**, or roughly **€1.50 including compute and other infrastructure** for this one test. Both figures are estimates based on recorded usage and list prices. The following monthly model uses the earlier 100-database workload.
+
 `src/costs.py`, an estimate from Google's list prices for europe-west1 without tax: a month with 100 databases, 1.1 billion rows, 45,500 new
 rows a second around the clock and the questions of the day above at their real speed. Not a bill.
 
@@ -116,8 +140,7 @@ rows a second around the clock and the questions of the day above at their real 
 
 - Against a cluster for each it is 13 to 17 times cheaper. Against one shared cluster it saves nothing at this rate of new rows; what it adds
   there is an own key, engine, disk and place for each customer.
-- ClickHouse Cloud pauses services nobody asks. With rows coming in all the time they would have to stay on: 100 of the smallest come to about 14,700
-  [USD a month](https://clickhouse.com/pricing.md) (Basic, europe-west4). That inserts keep them on is our conclusion, not in their docs.
+- [ClickHouse Cloud](https://clickhouse.com/blog/smarter-auto-scaling) already offers autoscaling and automatic idling. We have no equivalent managed-service benchmark for this workload.
 - New rows are what costs: the bucket took in 38 GB in half an hour for rows that end up as less than 2. That is the first thing to improve.
 
 ## Found on the way
@@ -138,9 +161,7 @@ rows a second around the clock and the questions of the day above at their real 
 
 ## Run it
 
-You need an existing Google Cloud project with billing, `gcloud` and Terraform. **This costs money**: the whole hackathon, all tests included, came
-to roughly 9 EUR before tax (metered use times list prices, not the bill), but four workers left on would cost about 0.60 EUR an hour, and new rows add bucket traffic. Workers stop by themselves after 8 hours; the three
-control VMs do not.
+Use an empty, billable Google Cloud project, `gcloud` and Terraform. **This costs money.** Set `workers = 2` for the larger test. The default provisions four workers for scaling experiments. The spot VMs have an eight-hour run limit, and the keeper can start workers again. Control VMs, storage and networking can keep accruing charges. Destroy the disposable deployment as soon as the test is over.
 
     cd terraform
     cp terraform.tfvars.example terraform.tfvars                          # then fill in project, your address, your public ssh key
@@ -150,14 +171,13 @@ control VMs do not.
     $(terraform output -raw watch)       # follow the setup on c0 until it says: Snoozehouse is ready
     terraform destroy                    # remove everything again, data included; asks first
 
-That is all it takes. Terraform makes 38 resources: network and firewall, the internal load balancer, three buckets, the regional disk, two accounts with few
-rights, eight VMs. It writes virtax's cluster file with virtax's own provider,
+With four workers Terraform makes 38 resources, including a network and firewall, the internal load balancer, three buckets, the regional disk, two service accounts and eight VMs. It writes virtax's cluster file with virtax's own provider,
 [`virtaxinstall`](https://docs.virtax.dev/setup/install/terraform.md), and lays it into a bucket with the programs. At its first start `c0` takes them from there,
 installs virtax on all nodes, builds the gate, gives the log's disk its file system and makes the engines (`terraform/boot/`). It makes the keys itself, so none are in the
 bucket or in Terraform's state. Which workers run and who holds the log's disk is not Terraform's business, since the keepers decide that. Port 22 is open to your
 address only; all else stays inside the network. OpenTofu's registry does not have `virtaxinstall`; there it must be built from source.
 
-What Terraform cannot do is in `gcp/`, as scripts:
+Run the [new scale experiment](docs/scale.md#reproduce-the-test) before destroying the deployment. These scripts reproduce the earlier runs or operate an existing deployment.
 
     gcp/client.sh "python3 try.py"       # two customers, tokens, isolation
     gcp/client.sh "python3 load100.py"   # the hundred databases
@@ -167,14 +187,11 @@ What Terraform cannot do is in `gcp/`, as scripts:
     gcp/deploy.sh                        # after an apply with changed programs: put them on the nodes that run; also goes on with a setup that broke off
     gcp/stop.sh; gcp/start.sh            # stop paying for the machines, start them again
 
-The measurements were made on a cluster that scripts with the same settings had set up; the Terraform version was written afterwards and has **not been applied to
-Google Cloud yet**. What was tested: `terraform test` plans everything (no account needed), virtax's installer accepts the cluster file in a dry run, and the setup ran through
-on five containers with Google, virtax and the engines faked, including a second run, a node that was off and a run that broke off.
+The earlier measurements used a scripted deployment. The new two-worker run used Terraform on Google Cloud. The first boot exposed a missing `vx` client. We added a checksum-verified install for the configured virtax release, updated the setup bundle with Terraform and resumed bootstrap on the same VMs with `gcp/deploy.sh`. The updated bundle completed the test. A second deployment from an empty project would incur another set of charges.
 
 ## What is new
 
-Everything here was made during the hackathon, from 22 to 24 December 2026: the gate, the node, the keeper, the Terraform and scripts, the tests and the film. Older are
-only the tools that render and check the film (`film/tools/`, `film/lib/`), and third-party parts, listed in [NOTICE.md](NOTICE.md). ClickHouse and virtax are used as released.
+We built the gate, node, keeper, Terraform setup, experiments and film during the hackathon from 22 to 26 December 2026. The existing film renderer and verifier predate the project. [NOTICE.md](NOTICE.md) lists third-party work. ClickHouse and virtax are used as released.
 
 ## What is where
 

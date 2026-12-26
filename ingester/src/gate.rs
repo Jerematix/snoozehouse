@@ -37,6 +37,13 @@ pub async fn beat(State(app): State<Arc<App>>, Query(b): Query<Beat>) -> Out {
     Ok(axum::Json(serde_json::json!({ "epoch": l.epoch, "leader": l.who, "workers": w })).into_response())
 }
 pub async fn all(State(app): State<Arc<App>>) -> Response { axum::Json(app.gate.lead.lock().unwrap().kv.clone()).into_response() }
+/// A first open should fetch only this customer's metadata, even in a large catalog.
+pub async fn one(State(app): State<Arc<App>>, Path(name): Path<String>) -> Response {
+    match app.gate.lead.lock().unwrap().kv.get(&name) {
+        Some(value) => value.clone().into_response(),
+        None => StatusCode::NOT_FOUND.into_response(),
+    }
+}
 #[derive(Deserialize)]
 pub struct E { epoch: u64 }
 /// only the one who leads now may change what is kept: one that was replaced and does not know it yet is refused

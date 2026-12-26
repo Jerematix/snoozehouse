@@ -1,0 +1,20 @@
+{
+  "db": "s0000",
+  "seed_rows": 1000000000,
+  "active_part_bytes": 19466739302,
+  "private_fork": {
+    "fork_and_ready_ms": 324,
+    "disk_copy_ms": 18,
+    "attach_ms": 8152,
+    "rows": 1000000001,
+    "private_rows": 1
+  },
+  "fresh_view": {
+    "fork_and_ready_ms": 349,
+    "disk_copy_ms": 18,
+    "attach_ms": 8043,
+    "rows": 1000000000,
+    "private_rows": 0
+  },
+  "same_committed_version": true
+}

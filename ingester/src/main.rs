@@ -287,7 +287,7 @@ async fn main() {
     let (tx, rx) = mpsc::channel(); let app = Arc::new(App { mem: Mutex::new(m), log: tx, gate: gate::Gate::open(&dir), dir, key, syncs: Default::default() });
     let l = app.clone(); std::thread::spawn(move || logger(l, rx));
     let r = Router::new().route("/insert", post(insert)).route("/delta", get(delta)).route("/commit", post(commit)).route("/db", post(define)).route("/stats", get(stats))
-        .route("/customer", post(gate::customer)).route("/beat", post(gate::beat)).route("/kv", get(gate::all)).route("/kv/:name", axum::routing::put(gate::keep)).route("/query", post(gate::query))
+        .route("/customer", post(gate::customer)).route("/beat", post(gate::beat)).route("/kv", get(gate::all)).route("/kv/:name", get(gate::one).put(gate::keep)).route("/query", post(gate::query))
         .layer(middleware::from_fn_with_state(app.clone(), gate::guard)).route("/health", get(|| async { "ok\n" })).layer(DefaultBodyLimit::max(64 << 20)).with_state(app);
     axum::serve(tokio::net::TcpListener::bind(addr).await.unwrap(), r).await.unwrap();
 }

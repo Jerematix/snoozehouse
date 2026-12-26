@@ -1,0 +1,33 @@
+{
+  "sql": "SELECT country, count(), sum(amount), sum(ms) FROM events GROUP BY country ORDER BY country",
+  "runs": [
+    {
+      "db": "s0000",
+      "seconds": 42.5349,
+      "answer": "AT\t166682282\t8333642644749\t249925791862\nCH\t166667182\t8333191580767\t249918049143\nDE\t166651192\t8332769652469\t249890329655\nFR\t166673223\t8333416356629\t249942540158\nGB\t166674285\t8333333112109\t249900311707\nUS\t166651836\t8332289367512\t249886858610\nXX\t1\t42\t0",
+      "warm": false,
+      "size": "L",
+      "worker": "w1",
+      "open_ms": 6467,
+      "waited_ms": 0,
+      "rows_fetched": 1,
+      "fetch_ms": 25,
+      "query_ms": 36026,
+      "total_ms": 42517
+    },
+    {
+      "db": "s0000",
+      "seconds": 7.631,
+      "answer": "AT\t166682282\t8333642644749\t249925791862\nCH\t166667182\t8333191580767\t249918049143\nDE\t166651192\t8332769652469\t249890329655\nFR\t166673223\t8333416356629\t249942540158\nGB\t166674285\t8333333112109\t249900311707\nUS\t166651836\t8332289367512\t249886858610\nXX\t1\t42\t0",
+      "warm": true,
+      "size": "L",
+      "worker": "w1",
+      "open_ms": 0,
+      "waited_ms": 0,
+      "rows_fetched": 0,
+      "fetch_ms": 2,
+      "query_ms": 7585,
+      "total_ms": 7587
+    }
+  ]
+}

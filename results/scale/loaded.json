@@ -1,0 +1,7002 @@
+{
+  "s0100": {
+    "db": "s0100",
+    "rows": 1500000,
+    "active_part_bytes": 34256315,
+    "parts": 1,
+    "seconds": 3.408
+  },
+  "s0101": {
+    "db": "s0101",
+    "rows": 1500000,
+    "active_part_bytes": 34253468,
+    "parts": 1,
+    "seconds": 3.408
+  },
+  "s0103": {
+    "db": "s0103",
+    "rows": 1500000,
+    "active_part_bytes": 34252340,
+    "parts": 1,
+    "seconds": 3.294
+  },
+  "s0102": {
+    "db": "s0102",
+    "rows": 1500000,
+    "active_part_bytes": 34250748,
+    "parts": 1,
+    "seconds": 3.296
+  },
+  "s0105": {
+    "db": "s0105",
+    "rows": 1500000,
+    "active_part_bytes": 34255250,
+    "parts": 1,
+    "seconds": 3.339
+  },
+  "s0104": {
+    "db": "s0104",
+    "rows": 1500000,
+    "active_part_bytes": 34250560,
+    "parts": 1,
+    "seconds": 3.372
+  },
+  "s0107": {
+    "db": "s0107",
+    "rows": 1500000,
+    "active_part_bytes": 34255481,
+    "parts": 1,
+    "seconds": 3.237
+  },
+  "s0106": {
+    "db": "s0106",
+    "rows": 1500000,
+    "active_part_bytes": 34253708,
+    "parts": 1,
+    "seconds": 3.367
+  },
+  "s0010": {
+    "db": "s0010",
+    "rows": 20000000,
+    "active_part_bytes": 456653013,
+    "parts": 5,
+    "seconds": 19.028
+  },
+  "s0001": {
+    "db": "s0001",
+    "rows": 100000000,
+    "active_part_bytes": 2283262965,
+    "parts": 25,
+    "seconds": 64.377
+  },
+  "s0970": {
+    "db": "s0970",
+    "rows": 1500000,
+    "active_part_bytes": 34251211,
+    "parts": 1,
+    "seconds": 7.33
+  },
+  "s0236": {
+    "db": "s0236",
+    "rows": 1500000,
+    "active_part_bytes": 34251603,
+    "parts": 1,
+    "seconds": 7.958
+  },
+  "s0846": {
+    "db": "s0846",
+    "rows": 1500000,
+    "active_part_bytes": 34255018,
+    "parts": 1,
+    "seconds": 8.316
+  },
+  "s0235": {
+    "db": "s0235",
+    "rows": 1500000,
+    "active_part_bytes": 34255284,
+    "parts": 1,
+    "seconds": 8.821
+  },
+  "s0644": {
+    "db": "s0644",
+    "rows": 1500000,
+    "active_part_bytes": 34254611,
+    "parts": 1,
+    "seconds": 8.95
+  },
+  "s0576": {
+    "db": "s0576",
+    "rows": 1500000,
+    "active_part_bytes": 34249914,
+    "parts": 1,
+    "seconds": 2.841
+  },
+  "s0781": {
+    "db": "s0781",
+    "rows": 1500000,
+    "active_part_bytes": 34255688,
+    "parts": 1,
+    "seconds": 6.538
+  },
+  "s0939": {
+    "db": "s0939",
+    "rows": 1500000,
+    "active_part_bytes": 34252007,
+    "parts": 1,
+    "seconds": 7.363
+  },
+  "s0742": {
+    "db": "s0742",
+    "rows": 1500000,
+    "active_part_bytes": 34247930,
+    "parts": 1,
+    "seconds": 2.911
+  },
+  "s0366": {
+    "db": "s0366",
+    "rows": 1500000,
+    "active_part_bytes": 34253308,
+    "parts": 1,
+    "seconds": 5.505
+  },
+  "s0197": {
+    "db": "s0197",
+    "rows": 1500000,
+    "active_part_bytes": 34254482,
+    "parts": 1,
+    "seconds": 2.974
+  },
+  "s0648": {
+    "db": "s0648",
+    "rows": 1500000,
+    "active_part_bytes": 34252970,
+    "parts": 1,
+    "seconds": 3.004
+  },
+  "s0377": {
+    "db": "s0377",
+    "rows": 1500000,
+    "active_part_bytes": 34255309,
+    "parts": 1,
+    "seconds": 5.948
+  },
+  "s0152": {
+    "db": "s0152",
+    "rows": 1500000,
+    "active_part_bytes": 34257273,
+    "parts": 1,
+    "seconds": 6.339
+  },
+  "s0464": {
+    "db": "s0464",
+    "rows": 1500000,
+    "active_part_bytes": 34250199,
+    "parts": 1,
+    "seconds": 6.994
+  },
+  "s0805": {
+    "db": "s0805",
+    "rows": 1500000,
+    "active_part_bytes": 34256748,
+    "parts": 1,
+    "seconds": 2.975
+  },
+  "s0064": {
+    "db": "s0064",
+    "rows": 20000000,
+    "active_part_bytes": 456670428,
+    "parts": 5,
+    "seconds": 35.727
+  },
+  "s0956": {
+    "db": "s0956",
+    "rows": 1500000,
+    "active_part_bytes": 34253028,
+    "parts": 1,
+    "seconds": 3.308
+  },
+  "s0254": {
+    "db": "s0254",
+    "rows": 1500000,
+    "active_part_bytes": 34252654,
+    "parts": 1,
+    "seconds": 6.907
+  },
+  "s0791": {
+    "db": "s0791",
+    "rows": 1500000,
+    "active_part_bytes": 34256788,
+    "parts": 1,
+    "seconds": 6.894
+  },
+  "s0843": {
+    "db": "s0843",
+    "rows": 1500000,
+    "active_part_bytes": 34258919,
+    "parts": 1,
+    "seconds": 7.926
+  },
+  "s0833": {
+    "db": "s0833",
+    "rows": 1500000,
+    "active_part_bytes": 34253154,
+    "parts": 1,
+    "seconds": 8.121
+  },
+  "s0898": {
+    "db": "s0898",
+    "rows": 1500000,
+    "active_part_bytes": 34251927,
+    "parts": 1,
+    "seconds": 6.912
+  },
+  "s0065": {
+    "db": "s0065",
+    "rows": 20000000,
+    "active_part_bytes": 456659799,
+    "parts": 5,
+    "seconds": 39.089
+  },
+  "s0080": {
+    "db": "s0080",
+    "rows": 20000000,
+    "active_part_bytes": 456673174,
+    "parts": 5,
+    "seconds": 36.547
+  },
+  "s0507": {
+    "db": "s0507",
+    "rows": 1500000,
+    "active_part_bytes": 34255570,
+    "parts": 1,
+    "seconds": 3.502
+  },
+  "s0675": {
+    "db": "s0675",
+    "rows": 1500000,
+    "active_part_bytes": 34254038,
+    "parts": 1,
+    "seconds": 3.728
+  },
+  "s0711": {
+    "db": "s0711",
+    "rows": 1500000,
+    "active_part_bytes": 34254051,
+    "parts": 1,
+    "seconds": 4.539
+  },
+  "s0493": {
+    "db": "s0493",
+    "rows": 1500000,
+    "active_part_bytes": 34252007,
+    "parts": 1,
+    "seconds": 4.463
+  },
+  "s0730": {
+    "db": "s0730",
+    "rows": 1500000,
+    "active_part_bytes": 34257104,
+    "parts": 1,
+    "seconds": 3.884
+  },
+  "s0968": {
+    "db": "s0968",
+    "rows": 1500000,
+    "active_part_bytes": 34256634,
+    "parts": 1,
+    "seconds": 3.891
+  },
+  "s0348": {
+    "db": "s0348",
+    "rows": 1500000,
+    "active_part_bytes": 34255526,
+    "parts": 1,
+    "seconds": 4.051
+  },
+  "s0890": {
+    "db": "s0890",
+    "rows": 1500000,
+    "active_part_bytes": 34250922,
+    "parts": 1,
+    "seconds": 3.655
+  },
+  "s0574": {
+    "db": "s0574",
+    "rows": 1500000,
+    "active_part_bytes": 34251245,
+    "parts": 1,
+    "seconds": 3.214
+  },
+  "s0142": {
+    "db": "s0142",
+    "rows": 1500000,
+    "active_part_bytes": 34253432,
+    "parts": 1,
+    "seconds": 4.879
+  },
+  "s0984": {
+    "db": "s0984",
+    "rows": 1500000,
+    "active_part_bytes": 34257004,
+    "parts": 1,
+    "seconds": 4.418
+  },
+  "s0371": {
+    "db": "s0371",
+    "rows": 1500000,
+    "active_part_bytes": 34252450,
+    "parts": 1,
+    "seconds": 4.493
+  },
+  "s0213": {
+    "db": "s0213",
+    "rows": 1500000,
+    "active_part_bytes": 34255697,
+    "parts": 1,
+    "seconds": 3.454
+  },
+  "s0337": {
+    "db": "s0337",
+    "rows": 1500000,
+    "active_part_bytes": 34252992,
+    "parts": 1,
+    "seconds": 62.962
+  },
+  "s0286": {
+    "db": "s0286",
+    "rows": 1500000,
+    "active_part_bytes": 34255895,
+    "parts": 1,
+    "seconds": 4.704
+  },
+  "s0852": {
+    "db": "s0852",
+    "rows": 1500000,
+    "active_part_bytes": 34248388,
+    "parts": 1,
+    "seconds": 4.566
+  },
+  "s0789": {
+    "db": "s0789",
+    "rows": 1500000,
+    "active_part_bytes": 34251791,
+    "parts": 1,
+    "seconds": 4.976
+  },
+  "s0346": {
+    "db": "s0346",
+    "rows": 1500000,
+    "active_part_bytes": 34256535,
+    "parts": 1,
+    "seconds": 5.075
+  },
+  "s0018": {
+    "db": "s0018",
+    "rows": 20000000,
+    "active_part_bytes": 456678042,
+    "parts": 5,
+    "seconds": 20.552
+  },
+  "s0649": {
+    "db": "s0649",
+    "rows": 1500000,
+    "active_part_bytes": 34254066,
+    "parts": 1,
+    "seconds": 3.854
+  },
+  "s0702": {
+    "db": "s0702",
+    "rows": 1500000,
+    "active_part_bytes": 34253848,
+    "parts": 1,
+    "seconds": 5.135
+  },
+  "s0778": {
+    "db": "s0778",
+    "rows": 1500000,
+    "active_part_bytes": 34253657,
+    "parts": 1,
+    "seconds": 3.434
+  },
+  "s0180": {
+    "db": "s0180",
+    "rows": 1500000,
+    "active_part_bytes": 34257175,
+    "parts": 1,
+    "seconds": 3.051
+  },
+  "s0338": {
+    "db": "s0338",
+    "rows": 1500000,
+    "active_part_bytes": 34251473,
+    "parts": 1,
+    "seconds": 7.415
+  },
+  "s0358": {
+    "db": "s0358",
+    "rows": 1500000,
+    "active_part_bytes": 34258700,
+    "parts": 1,
+    "seconds": 6.944
+  },
+  "s0355": {
+    "db": "s0355",
+    "rows": 1500000,
+    "active_part_bytes": 34249571,
+    "parts": 1,
+    "seconds": 3.052
+  },
+  "s0535": {
+    "db": "s0535",
+    "rows": 1500000,
+    "active_part_bytes": 34252126,
+    "parts": 1,
+    "seconds": 7.851
+  },
+  "s0230": {
+    "db": "s0230",
+    "rows": 1500000,
+    "active_part_bytes": 34251216,
+    "parts": 1,
+    "seconds": 8.543
+  },
+  "s0444": {
+    "db": "s0444",
+    "rows": 1500000,
+    "active_part_bytes": 34252687,
+    "parts": 1,
+    "seconds": 2.982
+  },
+  "s0223": {
+    "db": "s0223",
+    "rows": 1500000,
+    "active_part_bytes": 34254138,
+    "parts": 1,
+    "seconds": 8.345
+  },
+  "s0154": {
+    "db": "s0154",
+    "rows": 1500000,
+    "active_part_bytes": 34251430,
+    "parts": 1,
+    "seconds": 8.557
+  },
+  "s0818": {
+    "db": "s0818",
+    "rows": 1500000,
+    "active_part_bytes": 34251479,
+    "parts": 1,
+    "seconds": 9.283
+  },
+  "s0829": {
+    "db": "s0829",
+    "rows": 1500000,
+    "active_part_bytes": 34254008,
+    "parts": 1,
+    "seconds": 3.28
+  },
+  "s0325": {
+    "db": "s0325",
+    "rows": 1500000,
+    "active_part_bytes": 34255216,
+    "parts": 1,
+    "seconds": 3.095
+  },
+  "s0767": {
+    "db": "s0767",
+    "rows": 1500000,
+    "active_part_bytes": 34258259,
+    "parts": 1,
+    "seconds": 9.117
+  },
+  "s0530": {
+    "db": "s0530",
+    "rows": 1500000,
+    "active_part_bytes": 34256807,
+    "parts": 1,
+    "seconds": 7.932
+  },
+  "s0303": {
+    "db": "s0303",
+    "rows": 1500000,
+    "active_part_bytes": 34257415,
+    "parts": 1,
+    "seconds": 8.778
+  },
+  "s0953": {
+    "db": "s0953",
+    "rows": 1500000,
+    "active_part_bytes": 34253205,
+    "parts": 1,
+    "seconds": 3.505
+  },
+  "s0354": {
+    "db": "s0354",
+    "rows": 1500000,
+    "active_part_bytes": 34252186,
+    "parts": 1,
+    "seconds": 3.18
+  },
+  "s0048": {
+    "db": "s0048",
+    "rows": 20000000,
+    "active_part_bytes": 456654450,
+    "parts": 5,
+    "seconds": 41.297
+  },
+  "s0118": {
+    "db": "s0118",
+    "rows": 1500000,
+    "active_part_bytes": 34254003,
+    "parts": 1,
+    "seconds": 9.923
+  },
+  "s0793": {
+    "db": "s0793",
+    "rows": 1500000,
+    "active_part_bytes": 34252706,
+    "parts": 1,
+    "seconds": 7.953
+  },
+  "s0467": {
+    "db": "s0467",
+    "rows": 1500000,
+    "active_part_bytes": 34256986,
+    "parts": 1,
+    "seconds": 8.503
+  },
+  "s0882": {
+    "db": "s0882",
+    "rows": 1500000,
+    "active_part_bytes": 34251773,
+    "parts": 1,
+    "seconds": 3.026
+  },
+  "s0477": {
+    "db": "s0477",
+    "rows": 1500000,
+    "active_part_bytes": 34252444,
+    "parts": 1,
+    "seconds": 7.432
+  },
+  "s0862": {
+    "db": "s0862",
+    "rows": 1500000,
+    "active_part_bytes": 34256534,
+    "parts": 1,
+    "seconds": 3.133
+  },
+  "s0786": {
+    "db": "s0786",
+    "rows": 1500000,
+    "active_part_bytes": 34255224,
+    "parts": 1,
+    "seconds": 7.42
+  },
+  "s0113": {
+    "db": "s0113",
+    "rows": 1500000,
+    "active_part_bytes": 34252592,
+    "parts": 1,
+    "seconds": 3.171
+  },
+  "s0518": {
+    "db": "s0518",
+    "rows": 1500000,
+    "active_part_bytes": 34252058,
+    "parts": 1,
+    "seconds": 7.556
+  },
+  "s0291": {
+    "db": "s0291",
+    "rows": 1500000,
+    "active_part_bytes": 34252735,
+    "parts": 1,
+    "seconds": 3.206
+  },
+  "s0867": {
+    "db": "s0867",
+    "rows": 1500000,
+    "active_part_bytes": 34254314,
+    "parts": 1,
+    "seconds": 3.274
+  },
+  "s0336": {
+    "db": "s0336",
+    "rows": 1500000,
+    "active_part_bytes": 34254128,
+    "parts": 1,
+    "seconds": 3.082
+  },
+  "s0429": {
+    "db": "s0429",
+    "rows": 1500000,
+    "active_part_bytes": 34255773,
+    "parts": 1,
+    "seconds": 7.452
+  },
+  "s0082": {
+    "db": "s0082",
+    "rows": 20000000,
+    "active_part_bytes": 456677948,
+    "parts": 5,
+    "seconds": 46.647
+  },
+  "s0608": {
+    "db": "s0608",
+    "rows": 1500000,
+    "active_part_bytes": 34253546,
+    "parts": 1,
+    "seconds": 9.157
+  },
+  "s0629": {
+    "db": "s0629",
+    "rows": 1500000,
+    "active_part_bytes": 34250876,
+    "parts": 1,
+    "seconds": 3.284
+  },
+  "s0393": {
+    "db": "s0393",
+    "rows": 1500000,
+    "active_part_bytes": 34253717,
+    "parts": 1,
+    "seconds": 9.043
+  },
+  "s0701": {
+    "db": "s0701",
+    "rows": 1500000,
+    "active_part_bytes": 34251500,
+    "parts": 1,
+    "seconds": 8.201
+  },
+  "s0427": {
+    "db": "s0427",
+    "rows": 1500000,
+    "active_part_bytes": 34254690,
+    "parts": 1,
+    "seconds": 3.951
+  },
+  "s0946": {
+    "db": "s0946",
+    "rows": 1500000,
+    "active_part_bytes": 34255192,
+    "parts": 1,
+    "seconds": 3.842
+  },
+  "s0693": {
+    "db": "s0693",
+    "rows": 1500000,
+    "active_part_bytes": 34252858,
+    "parts": 1,
+    "seconds": 3.571
+  },
+  "s0293": {
+    "db": "s0293",
+    "rows": 1500000,
+    "active_part_bytes": 34252970,
+    "parts": 1,
+    "seconds": 3.694
+  },
+  "s0985": {
+    "db": "s0985",
+    "rows": 1500000,
+    "active_part_bytes": 34254155,
+    "parts": 1,
+    "seconds": 8.792
+  },
+  "s0609": {
+    "db": "s0609",
+    "rows": 1500000,
+    "active_part_bytes": 34255972,
+    "parts": 1,
+    "seconds": 8.274
+  },
+  "s0253": {
+    "db": "s0253",
+    "rows": 1500000,
+    "active_part_bytes": 34254213,
+    "parts": 1,
+    "seconds": 9.091
+  },
+  "s0127": {
+    "db": "s0127",
+    "rows": 1500000,
+    "active_part_bytes": 34254108,
+    "parts": 1,
+    "seconds": 8.936
+  },
+  "s0727": {
+    "db": "s0727",
+    "rows": 1500000,
+    "active_part_bytes": 34256355,
+    "parts": 1,
+    "seconds": 3.672
+  },
+  "s0932": {
+    "db": "s0932",
+    "rows": 1500000,
+    "active_part_bytes": 34252268,
+    "parts": 1,
+    "seconds": 3.404
+  },
+  "s0564": {
+    "db": "s0564",
+    "rows": 1500000,
+    "active_part_bytes": 34254855,
+    "parts": 1,
+    "seconds": 3.319
+  },
+  "s0594": {
+    "db": "s0594",
+    "rows": 1500000,
+    "active_part_bytes": 34256075,
+    "parts": 1,
+    "seconds": 3.138
+  },
+  "s0234": {
+    "db": "s0234",
+    "rows": 1500000,
+    "active_part_bytes": 34252916,
+    "parts": 1,
+    "seconds": 7.942
+  },
+  "s0659": {
+    "db": "s0659",
+    "rows": 1500000,
+    "active_part_bytes": 34256994,
+    "parts": 1,
+    "seconds": 3.016
+  },
+  "s0519": {
+    "db": "s0519",
+    "rows": 1500000,
+    "active_part_bytes": 34253807,
+    "parts": 1,
+    "seconds": 7.294
+  },
+  "s0543": {
+    "db": "s0543",
+    "rows": 1500000,
+    "active_part_bytes": 34253120,
+    "parts": 1,
+    "seconds": 9.761
+  },
+  "s0092": {
+    "db": "s0092",
+    "rows": 20000000,
+    "active_part_bytes": 456676708,
+    "parts": 5,
+    "seconds": 45.343
+  },
+  "s0525": {
+    "db": "s0525",
+    "rows": 1500000,
+    "active_part_bytes": 34255931,
+    "parts": 1,
+    "seconds": 8.569
+  },
+  "s0661": {
+    "db": "s0661",
+    "rows": 1500000,
+    "active_part_bytes": 34256903,
+    "parts": 1,
+    "seconds": 3.08
+  },
+  "s0004": {
+    "db": "s0004",
+    "rows": 100000000,
+    "active_part_bytes": 2283383395,
+    "parts": 25,
+    "seconds": 154.316
+  },
+  "s0943": {
+    "db": "s0943",
+    "rows": 1500000,
+    "active_part_bytes": 34254428,
+    "parts": 1,
+    "seconds": 3.167
+  },
+  "s0248": {
+    "db": "s0248",
+    "rows": 1500000,
+    "active_part_bytes": 34254517,
+    "parts": 1,
+    "seconds": 3.183
+  },
+  "s0547": {
+    "db": "s0547",
+    "rows": 1500000,
+    "active_part_bytes": 34252829,
+    "parts": 1,
+    "seconds": 7.923
+  },
+  "s0373": {
+    "db": "s0373",
+    "rows": 1500000,
+    "active_part_bytes": 34250979,
+    "parts": 1,
+    "seconds": 5.673
+  },
+  "s0455": {
+    "db": "s0455",
+    "rows": 1500000,
+    "active_part_bytes": 34254447,
+    "parts": 1,
+    "seconds": 3.106
+  },
+  "s0315": {
+    "db": "s0315",
+    "rows": 1500000,
+    "active_part_bytes": 34253838,
+    "parts": 1,
+    "seconds": 6.088
+  },
+  "s0579": {
+    "db": "s0579",
+    "rows": 1500000,
+    "active_part_bytes": 34256153,
+    "parts": 1,
+    "seconds": 5.991
+  },
+  "s0457": {
+    "db": "s0457",
+    "rows": 1500000,
+    "active_part_bytes": 34257803,
+    "parts": 1,
+    "seconds": 3.639
+  },
+  "s0893": {
+    "db": "s0893",
+    "rows": 1500000,
+    "active_part_bytes": 34256456,
+    "parts": 1,
+    "seconds": 3.832
+  },
+  "s0680": {
+    "db": "s0680",
+    "rows": 1500000,
+    "active_part_bytes": 34253617,
+    "parts": 1,
+    "seconds": 3.754
+  },
+  "s0812": {
+    "db": "s0812",
+    "rows": 1500000,
+    "active_part_bytes": 34251866,
+    "parts": 1,
+    "seconds": 3.211
+  },
+  "s0255": {
+    "db": "s0255",
+    "rows": 1500000,
+    "active_part_bytes": 34251867,
+    "parts": 1,
+    "seconds": 6.866
+  },
+  "s0265": {
+    "db": "s0265",
+    "rows": 1500000,
+    "active_part_bytes": 34258088,
+    "parts": 1,
+    "seconds": 3.017
+  },
+  "s0311": {
+    "db": "s0311",
+    "rows": 1500000,
+    "active_part_bytes": 34250938,
+    "parts": 1,
+    "seconds": 7.312
+  },
+  "s0937": {
+    "db": "s0937",
+    "rows": 1500000,
+    "active_part_bytes": 34252879,
+    "parts": 1,
+    "seconds": 4.872
+  },
+  "s0078": {
+    "db": "s0078",
+    "rows": 20000000,
+    "active_part_bytes": 456671945,
+    "parts": 5,
+    "seconds": 19.864
+  },
+  "s0362": {
+    "db": "s0362",
+    "rows": 1500000,
+    "active_part_bytes": 34256873,
+    "parts": 1,
+    "seconds": 8.099
+  },
+  "s0990": {
+    "db": "s0990",
+    "rows": 1500000,
+    "active_part_bytes": 34252446,
+    "parts": 1,
+    "seconds": 7.201
+  },
+  "s0083": {
+    "db": "s0083",
+    "rows": 20000000,
+    "active_part_bytes": 456670527,
+    "parts": 5,
+    "seconds": 45.022
+  },
+  "s0227": {
+    "db": "s0227",
+    "rows": 1500000,
+    "active_part_bytes": 34256378,
+    "parts": 1,
+    "seconds": 5.999
+  },
+  "s0501": {
+    "db": "s0501",
+    "rows": 1500000,
+    "active_part_bytes": 34255244,
+    "parts": 1,
+    "seconds": 3.397
+  },
+  "s0038": {
+    "db": "s0038",
+    "rows": 20000000,
+    "active_part_bytes": 456662068,
+    "parts": 5,
+    "seconds": 40.253
+  },
+  "s0546": {
+    "db": "s0546",
+    "rows": 1500000,
+    "active_part_bytes": 34252718,
+    "parts": 1,
+    "seconds": 6.737
+  },
+  "s0388": {
+    "db": "s0388",
+    "rows": 1500000,
+    "active_part_bytes": 34250442,
+    "parts": 1,
+    "seconds": 3.691
+  },
+  "s0233": {
+    "db": "s0233",
+    "rows": 1500000,
+    "active_part_bytes": 34254340,
+    "parts": 1,
+    "seconds": 5.947
+  },
+  "s0737": {
+    "db": "s0737",
+    "rows": 1500000,
+    "active_part_bytes": 34253284,
+    "parts": 1,
+    "seconds": 3.925
+  },
+  "s0817": {
+    "db": "s0817",
+    "rows": 1500000,
+    "active_part_bytes": 34252792,
+    "parts": 1,
+    "seconds": 4.08
+  },
+  "s0910": {
+    "db": "s0910",
+    "rows": 1500000,
+    "active_part_bytes": 34249562,
+    "parts": 1,
+    "seconds": 5.533
+  },
+  "s0326": {
+    "db": "s0326",
+    "rows": 1500000,
+    "active_part_bytes": 34253698,
+    "parts": 1,
+    "seconds": 4.013
+  },
+  "s0474": {
+    "db": "s0474",
+    "rows": 1500000,
+    "active_part_bytes": 34252520,
+    "parts": 1,
+    "seconds": 5.39
+  },
+  "s0931": {
+    "db": "s0931",
+    "rows": 1500000,
+    "active_part_bytes": 34254469,
+    "parts": 1,
+    "seconds": 4.379
+  },
+  "s0116": {
+    "db": "s0116",
+    "rows": 1500000,
+    "active_part_bytes": 34251868,
+    "parts": 1,
+    "seconds": 5.377
+  },
+  "s0904": {
+    "db": "s0904",
+    "rows": 1500000,
+    "active_part_bytes": 34255140,
+    "parts": 1,
+    "seconds": 5.417
+  },
+  "s0577": {
+    "db": "s0577",
+    "rows": 1500000,
+    "active_part_bytes": 34252766,
+    "parts": 1,
+    "seconds": 5.752
+  },
+  "s0923": {
+    "db": "s0923",
+    "rows": 1500000,
+    "active_part_bytes": 34255288,
+    "parts": 1,
+    "seconds": 6.245
+  },
+  "s0454": {
+    "db": "s0454",
+    "rows": 1500000,
+    "active_part_bytes": 34253411,
+    "parts": 1,
+    "seconds": 5.551
+  },
+  "s0886": {
+    "db": "s0886",
+    "rows": 1500000,
+    "active_part_bytes": 34254067,
+    "parts": 1,
+    "seconds": 3.549
+  },
+  "s0098": {
+    "db": "s0098",
+    "rows": 20000000,
+    "active_part_bytes": 456661604,
+    "parts": 5,
+    "seconds": 21.543
+  },
+  "s0844": {
+    "db": "s0844",
+    "rows": 1500000,
+    "active_part_bytes": 34254281,
+    "parts": 1,
+    "seconds": 7.114
+  },
+  "s0475": {
+    "db": "s0475",
+    "rows": 1500000,
+    "active_part_bytes": 34250560,
+    "parts": 1,
+    "seconds": 8.601
+  },
+  "s0899": {
+    "db": "s0899",
+    "rows": 1500000,
+    "active_part_bytes": 34251607,
+    "parts": 1,
+    "seconds": 8.147
+  },
+  "s0382": {
+    "db": "s0382",
+    "rows": 1500000,
+    "active_part_bytes": 34254860,
+    "parts": 1,
+    "seconds": 7.247
+  },
+  "s0988": {
+    "db": "s0988",
+    "rows": 1500000,
+    "active_part_bytes": 34253501,
+    "parts": 1,
+    "seconds": 3.327
+  },
+  "s0392": {
+    "db": "s0392",
+    "rows": 1500000,
+    "active_part_bytes": 34253068,
+    "parts": 1,
+    "seconds": 6.12
+  },
+  "s0992": {
+    "db": "s0992",
+    "rows": 1500000,
+    "active_part_bytes": 34255631,
+    "parts": 1,
+    "seconds": 6.886
+  },
+  "s0323": {
+    "db": "s0323",
+    "rows": 1500000,
+    "active_part_bytes": 34252555,
+    "parts": 1,
+    "seconds": 4.218
+  },
+  "s0003": {
+    "db": "s0003",
+    "rows": 100000000,
+    "active_part_bytes": 2283303187,
+    "parts": 25,
+    "seconds": 153.068
+  },
+  "s0054": {
+    "db": "s0054",
+    "rows": 20000000,
+    "active_part_bytes": 456668306,
+    "parts": 5,
+    "seconds": 15.798
+  },
+  "s0192": {
+    "db": "s0192",
+    "rows": 1500000,
+    "active_part_bytes": 34253057,
+    "parts": 1,
+    "seconds": 3.944
+  },
+  "s0856": {
+    "db": "s0856",
+    "rows": 1500000,
+    "active_part_bytes": 34256168,
+    "parts": 1,
+    "seconds": 6.131
+  },
+  "s0461": {
+    "db": "s0461",
+    "rows": 1500000,
+    "active_part_bytes": 34255786,
+    "parts": 1,
+    "seconds": 5.45
+  },
+  "s0352": {
+    "db": "s0352",
+    "rows": 1500000,
+    "active_part_bytes": 34255937,
+    "parts": 1,
+    "seconds": 3.62
+  },
+  "s0751": {
+    "db": "s0751",
+    "rows": 1500000,
+    "active_part_bytes": 34254479,
+    "parts": 1,
+    "seconds": 3.512
+  },
+  "s0758": {
+    "db": "s0758",
+    "rows": 1500000,
+    "active_part_bytes": 34253473,
+    "parts": 1,
+    "seconds": 5.623
+  },
+  "s0221": {
+    "db": "s0221",
+    "rows": 1500000,
+    "active_part_bytes": 34257552,
+    "parts": 1,
+    "seconds": 6.129
+  },
+  "s0820": {
+    "db": "s0820",
+    "rows": 1500000,
+    "active_part_bytes": 34252917,
+    "parts": 1,
+    "seconds": 6.325
+  },
+  "s0728": {
+    "db": "s0728",
+    "rows": 1500000,
+    "active_part_bytes": 34255150,
+    "parts": 1,
+    "seconds": 5.84
+  },
+  "s0307": {
+    "db": "s0307",
+    "rows": 1500000,
+    "active_part_bytes": 34255028,
+    "parts": 1,
+    "seconds": 6.426
+  },
+  "s0448": {
+    "db": "s0448",
+    "rows": 1500000,
+    "active_part_bytes": 34259972,
+    "parts": 1,
+    "seconds": 6.359
+  },
+  "s0070": {
+    "db": "s0070",
+    "rows": 20000000,
+    "active_part_bytes": 456657404,
+    "parts": 5,
+    "seconds": 36.023
+  },
+  "s0478": {
+    "db": "s0478",
+    "rows": 1500000,
+    "active_part_bytes": 34253627,
+    "parts": 1,
+    "seconds": 5.537
+  },
+  "s0669": {
+    "db": "s0669",
+    "rows": 1500000,
+    "active_part_bytes": 34261163,
+    "parts": 1,
+    "seconds": 6.098
+  },
+  "s0130": {
+    "db": "s0130",
+    "rows": 1500000,
+    "active_part_bytes": 34255660,
+    "parts": 1,
+    "seconds": 6.086
+  },
+  "s0592": {
+    "db": "s0592",
+    "rows": 1500000,
+    "active_part_bytes": 34251235,
+    "parts": 1,
+    "seconds": 4.317
+  },
+  "s0044": {
+    "db": "s0044",
+    "rows": 20000000,
+    "active_part_bytes": 456653924,
+    "parts": 5,
+    "seconds": 21.725
+  },
+  "s0041": {
+    "db": "s0041",
+    "rows": 20000000,
+    "active_part_bytes": 456683910,
+    "parts": 5,
+    "seconds": 21.047
+  },
+  "s0096": {
+    "db": "s0096",
+    "rows": 20000000,
+    "active_part_bytes": 456655732,
+    "parts": 5,
+    "seconds": 37.636
+  },
+  "s0139": {
+    "db": "s0139",
+    "rows": 1500000,
+    "active_part_bytes": 34253518,
+    "parts": 1,
+    "seconds": 4.43
+  },
+  "s0126": {
+    "db": "s0126",
+    "rows": 1500000,
+    "active_part_bytes": 34252450,
+    "parts": 1,
+    "seconds": 4.483
+  },
+  "s0194": {
+    "db": "s0194",
+    "rows": 1500000,
+    "active_part_bytes": 34249687,
+    "parts": 1,
+    "seconds": 4.731
+  },
+  "s0290": {
+    "db": "s0290",
+    "rows": 1500000,
+    "active_part_bytes": 34255619,
+    "parts": 1,
+    "seconds": 4.643
+  },
+  "s0275": {
+    "db": "s0275",
+    "rows": 1500000,
+    "active_part_bytes": 34255148,
+    "parts": 1,
+    "seconds": 4.49
+  },
+  "s0723": {
+    "db": "s0723",
+    "rows": 1500000,
+    "active_part_bytes": 34255032,
+    "parts": 1,
+    "seconds": 4.574
+  },
+  "s0280": {
+    "db": "s0280",
+    "rows": 1500000,
+    "active_part_bytes": 34255146,
+    "parts": 1,
+    "seconds": 4.561
+  },
+  "s0918": {
+    "db": "s0918",
+    "rows": 1500000,
+    "active_part_bytes": 34257065,
+    "parts": 1,
+    "seconds": 4.808
+  },
+  "s0566": {
+    "db": "s0566",
+    "rows": 1500000,
+    "active_part_bytes": 34250442,
+    "parts": 1,
+    "seconds": 4.26
+  },
+  "s0470": {
+    "db": "s0470",
+    "rows": 1500000,
+    "active_part_bytes": 34253421,
+    "parts": 1,
+    "seconds": 4.621
+  },
+  "s0567": {
+    "db": "s0567",
+    "rows": 1500000,
+    "active_part_bytes": 34254143,
+    "parts": 1,
+    "seconds": 4.18
+  },
+  "s0216": {
+    "db": "s0216",
+    "rows": 1500000,
+    "active_part_bytes": 34250758,
+    "parts": 1,
+    "seconds": 4.131
+  },
+  "s0276": {
+    "db": "s0276",
+    "rows": 1500000,
+    "active_part_bytes": 34254668,
+    "parts": 1,
+    "seconds": 3.997
+  },
+  "s0838": {
+    "db": "s0838",
+    "rows": 1500000,
+    "active_part_bytes": 34257630,
+    "parts": 1,
+    "seconds": 4.151
+  },
+  "s0668": {
+    "db": "s0668",
+    "rows": 1500000,
+    "active_part_bytes": 34253026,
+    "parts": 1,
+    "seconds": 5.295
+  },
+  "s0498": {
+    "db": "s0498",
+    "rows": 1500000,
+    "active_part_bytes": 34256138,
+    "parts": 1,
+    "seconds": 3.557
+  },
+  "s0808": {
+    "db": "s0808",
+    "rows": 1500000,
+    "active_part_bytes": 34251526,
+    "parts": 1,
+    "seconds": 5.578
+  },
+  "s0353": {
+    "db": "s0353",
+    "rows": 1500000,
+    "active_part_bytes": 34254404,
+    "parts": 1,
+    "seconds": 3.733
+  },
+  "s0117": {
+    "db": "s0117",
+    "rows": 1500000,
+    "active_part_bytes": 34253080,
+    "parts": 1,
+    "seconds": 3.813
+  },
+  "s0295": {
+    "db": "s0295",
+    "rows": 1500000,
+    "active_part_bytes": 34253893,
+    "parts": 1,
+    "seconds": 4.009
+  },
+  "s0414": {
+    "db": "s0414",
+    "rows": 1500000,
+    "active_part_bytes": 34251615,
+    "parts": 1,
+    "seconds": 6.358
+  },
+  "s0954": {
+    "db": "s0954",
+    "rows": 1500000,
+    "active_part_bytes": 34245773,
+    "parts": 1,
+    "seconds": 3.667
+  },
+  "s0993": {
+    "db": "s0993",
+    "rows": 1500000,
+    "active_part_bytes": 34252054,
+    "parts": 1,
+    "seconds": 6.446
+  },
+  "s0539": {
+    "db": "s0539",
+    "rows": 1500000,
+    "active_part_bytes": 34251966,
+    "parts": 1,
+    "seconds": 3.875
+  },
+  "s0090": {
+    "db": "s0090",
+    "rows": 20000000,
+    "active_part_bytes": 456665342,
+    "parts": 5,
+    "seconds": 31.308
+  },
+  "s0232": {
+    "db": "s0232",
+    "rows": 1500000,
+    "active_part_bytes": 34251356,
+    "parts": 1,
+    "seconds": 5.604
+  },
+  "s0442": {
+    "db": "s0442",
+    "rows": 1500000,
+    "active_part_bytes": 34251868,
+    "parts": 1,
+    "seconds": 4.469
+  },
+  "s0060": {
+    "db": "s0060",
+    "rows": 20000000,
+    "active_part_bytes": 456665231,
+    "parts": 5,
+    "seconds": 29.064
+  },
+  "s0432": {
+    "db": "s0432",
+    "rows": 1500000,
+    "active_part_bytes": 34257791,
+    "parts": 1,
+    "seconds": 4.873
+  },
+  "s0590": {
+    "db": "s0590",
+    "rows": 1500000,
+    "active_part_bytes": 34252326,
+    "parts": 1,
+    "seconds": 4.916
+  },
+  "s0529": {
+    "db": "s0529",
+    "rows": 1500000,
+    "active_part_bytes": 34257119,
+    "parts": 1,
+    "seconds": 4.716
+  },
+  "s0652": {
+    "db": "s0652",
+    "rows": 1500000,
+    "active_part_bytes": 34252453,
+    "parts": 1,
+    "seconds": 4.335
+  },
+  "s0161": {
+    "db": "s0161",
+    "rows": 1500000,
+    "active_part_bytes": 34250420,
+    "parts": 1,
+    "seconds": 3.594
+  },
+  "s0733": {
+    "db": "s0733",
+    "rows": 1500000,
+    "active_part_bytes": 34257448,
+    "parts": 1,
+    "seconds": 3.57
+  },
+  "s0761": {
+    "db": "s0761",
+    "rows": 1500000,
+    "active_part_bytes": 34251968,
+    "parts": 1,
+    "seconds": 5.674
+  },
+  "s0553": {
+    "db": "s0553",
+    "rows": 1500000,
+    "active_part_bytes": 34253694,
+    "parts": 1,
+    "seconds": 6.971
+  },
+  "s0687": {
+    "db": "s0687",
+    "rows": 1500000,
+    "active_part_bytes": 34252478,
+    "parts": 1,
+    "seconds": 3.579
+  },
+  "s0473": {
+    "db": "s0473",
+    "rows": 1500000,
+    "active_part_bytes": 34254343,
+    "parts": 1,
+    "seconds": 6.884
+  },
+  "s0036": {
+    "db": "s0036",
+    "rows": 20000000,
+    "active_part_bytes": 456665368,
+    "parts": 5,
+    "seconds": 20.144
+  },
+  "s0552": {
+    "db": "s0552",
+    "rows": 1500000,
+    "active_part_bytes": 34252948,
+    "parts": 1,
+    "seconds": 6.986
+  },
+  "s0770": {
+    "db": "s0770",
+    "rows": 1500000,
+    "active_part_bytes": 34251408,
+    "parts": 1,
+    "seconds": 6.886
+  },
+  "s0638": {
+    "db": "s0638",
+    "rows": 1500000,
+    "active_part_bytes": 34254432,
+    "parts": 1,
+    "seconds": 3.845
+  },
+  "s0144": {
+    "db": "s0144",
+    "rows": 1500000,
+    "active_part_bytes": 34251261,
+    "parts": 1,
+    "seconds": 4.907
+  },
+  "s0524": {
+    "db": "s0524",
+    "rows": 1500000,
+    "active_part_bytes": 34256214,
+    "parts": 1,
+    "seconds": 4.967
+  },
+  "s0190": {
+    "db": "s0190",
+    "rows": 1500000,
+    "active_part_bytes": 34251923,
+    "parts": 1,
+    "seconds": 5.21
+  },
+  "s0804": {
+    "db": "s0804",
+    "rows": 1500000,
+    "active_part_bytes": 34257134,
+    "parts": 1,
+    "seconds": 6.075
+  },
+  "s0572": {
+    "db": "s0572",
+    "rows": 1500000,
+    "active_part_bytes": 34249203,
+    "parts": 1,
+    "seconds": 5.391
+  },
+  "s0368": {
+    "db": "s0368",
+    "rows": 1500000,
+    "active_part_bytes": 34252555,
+    "parts": 1,
+    "seconds": 4.839
+  },
+  "s0390": {
+    "db": "s0390",
+    "rows": 1500000,
+    "active_part_bytes": 34258411,
+    "parts": 1,
+    "seconds": 4.313
+  },
+  "s0749": {
+    "db": "s0749",
+    "rows": 1500000,
+    "active_part_bytes": 34253069,
+    "parts": 1,
+    "seconds": 4.246
+  },
+  "s0162": {
+    "db": "s0162",
+    "rows": 1500000,
+    "active_part_bytes": 34252579,
+    "parts": 1,
+    "seconds": 4.379
+  },
+  "s0922": {
+    "db": "s0922",
+    "rows": 1500000,
+    "active_part_bytes": 34257006,
+    "parts": 1,
+    "seconds": 4.764
+  },
+  "s0617": {
+    "db": "s0617",
+    "rows": 1500000,
+    "active_part_bytes": 34254423,
+    "parts": 1,
+    "seconds": 5.242
+  },
+  "s0685": {
+    "db": "s0685",
+    "rows": 1500000,
+    "active_part_bytes": 34250272,
+    "parts": 1,
+    "seconds": 4.99
+  },
+  "s0681": {
+    "db": "s0681",
+    "rows": 1500000,
+    "active_part_bytes": 34250794,
+    "parts": 1,
+    "seconds": 4.919
+  },
+  "s0915": {
+    "db": "s0915",
+    "rows": 1500000,
+    "active_part_bytes": 34253123,
+    "parts": 1,
+    "seconds": 4.627
+  },
+  "s0015": {
+    "db": "s0015",
+    "rows": 20000000,
+    "active_part_bytes": 456673094,
+    "parts": 5,
+    "seconds": 26.247
+  },
+  "s0183": {
+    "db": "s0183",
+    "rows": 1500000,
+    "active_part_bytes": 34255954,
+    "parts": 1,
+    "seconds": 4.052
+  },
+  "s0384": {
+    "db": "s0384",
+    "rows": 1500000,
+    "active_part_bytes": 34251578,
+    "parts": 1,
+    "seconds": 5.041
+  },
+  "s0901": {
+    "db": "s0901",
+    "rows": 1500000,
+    "active_part_bytes": 34252916,
+    "parts": 1,
+    "seconds": 4.918
+  },
+  "s0123": {
+    "db": "s0123",
+    "rows": 1500000,
+    "active_part_bytes": 34258162,
+    "parts": 1,
+    "seconds": 4.777
+  },
+  "s0658": {
+    "db": "s0658",
+    "rows": 1500000,
+    "active_part_bytes": 34256139,
+    "parts": 1,
+    "seconds": 4.699
+  },
+  "s0089": {
+    "db": "s0089",
+    "rows": 20000000,
+    "active_part_bytes": 456674805,
+    "parts": 5,
+    "seconds": 25.752
+  },
+  "s0671": {
+    "db": "s0671",
+    "rows": 1500000,
+    "active_part_bytes": 34250122,
+    "parts": 1,
+    "seconds": 4.753
+  },
+  "s0441": {
+    "db": "s0441",
+    "rows": 1500000,
+    "active_part_bytes": 34256398,
+    "parts": 1,
+    "seconds": 5.105
+  },
+  "s0520": {
+    "db": "s0520",
+    "rows": 1500000,
+    "active_part_bytes": 34251531,
+    "parts": 1,
+    "seconds": 5.506
+  },
+  "s0928": {
+    "db": "s0928",
+    "rows": 1500000,
+    "active_part_bytes": 34252146,
+    "parts": 1,
+    "seconds": 5.837
+  },
+  "s0052": {
+    "db": "s0052",
+    "rows": 20000000,
+    "active_part_bytes": 456679488,
+    "parts": 5,
+    "seconds": 23.872
+  },
+  "s0125": {
+    "db": "s0125",
+    "rows": 1500000,
+    "active_part_bytes": 34252234,
+    "parts": 1,
+    "seconds": 5.535
+  },
+  "s0171": {
+    "db": "s0171",
+    "rows": 1500000,
+    "active_part_bytes": 34252381,
+    "parts": 1,
+    "seconds": 4.337
+  },
+  "s0158": {
+    "db": "s0158",
+    "rows": 1500000,
+    "active_part_bytes": 34251011,
+    "parts": 1,
+    "seconds": 4.556
+  },
+  "s0204": {
+    "db": "s0204",
+    "rows": 1500000,
+    "active_part_bytes": 34256500,
+    "parts": 1,
+    "seconds": 4.694
+  },
+  "s0320": {
+    "db": "s0320",
+    "rows": 1500000,
+    "active_part_bytes": 34253665,
+    "parts": 1,
+    "seconds": 4.599
+  },
+  "s0987": {
+    "db": "s0987",
+    "rows": 1500000,
+    "active_part_bytes": 34254491,
+    "parts": 1,
+    "seconds": 4.89
+  },
+  "s0635": {
+    "db": "s0635",
+    "rows": 1500000,
+    "active_part_bytes": 34252740,
+    "parts": 1,
+    "seconds": 4.862
+  },
+  "s0965": {
+    "db": "s0965",
+    "rows": 1500000,
+    "active_part_bytes": 34251935,
+    "parts": 1,
+    "seconds": 5.055
+  },
+  "s0435": {
+    "db": "s0435",
+    "rows": 1500000,
+    "active_part_bytes": 34252881,
+    "parts": 1,
+    "seconds": 5.482
+  },
+  "s0921": {
+    "db": "s0921",
+    "rows": 1500000,
+    "active_part_bytes": 34256022,
+    "parts": 1,
+    "seconds": 5.757
+  },
+  "s0340": {
+    "db": "s0340",
+    "rows": 1500000,
+    "active_part_bytes": 34251879,
+    "parts": 1,
+    "seconds": 6.116
+  },
+  "s0719": {
+    "db": "s0719",
+    "rows": 1500000,
+    "active_part_bytes": 34250119,
+    "parts": 1,
+    "seconds": 6.179
+  },
+  "s0587": {
+    "db": "s0587",
+    "rows": 1500000,
+    "active_part_bytes": 34258236,
+    "parts": 1,
+    "seconds": 6.422
+  },
+  "s0424": {
+    "db": "s0424",
+    "rows": 1500000,
+    "active_part_bytes": 34256407,
+    "parts": 1,
+    "seconds": 6.805
+  },
+  "s0267": {
+    "db": "s0267",
+    "rows": 1500000,
+    "active_part_bytes": 34252320,
+    "parts": 1,
+    "seconds": 6.463
+  },
+  "s0343": {
+    "db": "s0343",
+    "rows": 1500000,
+    "active_part_bytes": 34254753,
+    "parts": 1,
+    "seconds": 4.615
+  },
+  "s0630": {
+    "db": "s0630",
+    "rows": 1500000,
+    "active_part_bytes": 34253466,
+    "parts": 1,
+    "seconds": 4.311
+  },
+  "s0756": {
+    "db": "s0756",
+    "rows": 1500000,
+    "active_part_bytes": 34250813,
+    "parts": 1,
+    "seconds": 3.791
+  },
+  "s0593": {
+    "db": "s0593",
+    "rows": 1500000,
+    "active_part_bytes": 34254253,
+    "parts": 1,
+    "seconds": 3.678
+  },
+  "s0193": {
+    "db": "s0193",
+    "rows": 1500000,
+    "active_part_bytes": 34255379,
+    "parts": 1,
+    "seconds": 3.584
+  },
+  "s0198": {
+    "db": "s0198",
+    "rows": 1500000,
+    "active_part_bytes": 34255386,
+    "parts": 1,
+    "seconds": 6.024
+  },
+  "s0460": {
+    "db": "s0460",
+    "rows": 1500000,
+    "active_part_bytes": 34252919,
+    "parts": 1,
+    "seconds": 6.656
+  },
+  "s0996": {
+    "db": "s0996",
+    "rows": 1500000,
+    "active_part_bytes": 34252792,
+    "parts": 1,
+    "seconds": 6.787
+  },
+  "s0416": {
+    "db": "s0416",
+    "rows": 1500000,
+    "active_part_bytes": 34255327,
+    "parts": 1,
+    "seconds": 6.666
+  },
+  "s0177": {
+    "db": "s0177",
+    "rows": 1500000,
+    "active_part_bytes": 34253576,
+    "parts": 1,
+    "seconds": 3.122
+  },
+  "s0285": {
+    "db": "s0285",
+    "rows": 1500000,
+    "active_part_bytes": 34254924,
+    "parts": 1,
+    "seconds": 3.13
+  },
+  "s0632": {
+    "db": "s0632",
+    "rows": 1500000,
+    "active_part_bytes": 34251376,
+    "parts": 1,
+    "seconds": 6.64
+  },
+  "s0731": {
+    "db": "s0731",
+    "rows": 1500000,
+    "active_part_bytes": 34254913,
+    "parts": 1,
+    "seconds": 3.21
+  },
+  "s0251": {
+    "db": "s0251",
+    "rows": 1500000,
+    "active_part_bytes": 34253171,
+    "parts": 1,
+    "seconds": 7.793
+  },
+  "s0646": {
+    "db": "s0646",
+    "rows": 1500000,
+    "active_part_bytes": 34255107,
+    "parts": 1,
+    "seconds": 6.893
+  },
+  "s0556": {
+    "db": "s0556",
+    "rows": 1500000,
+    "active_part_bytes": 34254623,
+    "parts": 1,
+    "seconds": 7.255
+  },
+  "s0936": {
+    "db": "s0936",
+    "rows": 1500000,
+    "active_part_bytes": 34254512,
+    "parts": 1,
+    "seconds": 3.261
+  },
+  "s0707": {
+    "db": "s0707",
+    "rows": 1500000,
+    "active_part_bytes": 34255839,
+    "parts": 1,
+    "seconds": 7.402
+  },
+  "s0973": {
+    "db": "s0973",
+    "rows": 1500000,
+    "active_part_bytes": 34252822,
+    "parts": 1,
+    "seconds": 6.422
+  },
+  "s0383": {
+    "db": "s0383",
+    "rows": 1500000,
+    "active_part_bytes": 34257961,
+    "parts": 1,
+    "seconds": 6.48
+  },
+  "s0726": {
+    "db": "s0726",
+    "rows": 1500000,
+    "active_part_bytes": 34257138,
+    "parts": 1,
+    "seconds": 3.321
+  },
+  "s0653": {
+    "db": "s0653",
+    "rows": 1500000,
+    "active_part_bytes": 34249680,
+    "parts": 1,
+    "seconds": 6.506
+  },
+  "s0163": {
+    "db": "s0163",
+    "rows": 1500000,
+    "active_part_bytes": 34248342,
+    "parts": 1,
+    "seconds": 3.737
+  },
+  "s0468": {
+    "db": "s0468",
+    "rows": 1500000,
+    "active_part_bytes": 34258499,
+    "parts": 1,
+    "seconds": 3.574
+  },
+  "s0554": {
+    "db": "s0554",
+    "rows": 1500000,
+    "active_part_bytes": 34256183,
+    "parts": 1,
+    "seconds": 6.278
+  },
+  "s0619": {
+    "db": "s0619",
+    "rows": 1500000,
+    "active_part_bytes": 34254575,
+    "parts": 1,
+    "seconds": 6.39
+  },
+  "s0196": {
+    "db": "s0196",
+    "rows": 1500000,
+    "active_part_bytes": 34256820,
+    "parts": 1,
+    "seconds": 3.153
+  },
+  "s0298": {
+    "db": "s0298",
+    "rows": 1500000,
+    "active_part_bytes": 34253581,
+    "parts": 1,
+    "seconds": 6.381
+  },
+  "s0906": {
+    "db": "s0906",
+    "rows": 1500000,
+    "active_part_bytes": 34255204,
+    "parts": 1,
+    "seconds": 6.596
+  },
+  "s0736": {
+    "db": "s0736",
+    "rows": 1500000,
+    "active_part_bytes": 34251287,
+    "parts": 1,
+    "seconds": 3.312
+  },
+  "s0359": {
+    "db": "s0359",
+    "rows": 1500000,
+    "active_part_bytes": 34251723,
+    "parts": 1,
+    "seconds": 5.94
+  },
+  "s0260": {
+    "db": "s0260",
+    "rows": 1500000,
+    "active_part_bytes": 34250571,
+    "parts": 1,
+    "seconds": 3.523
+  },
+  "s0542": {
+    "db": "s0542",
+    "rows": 1500000,
+    "active_part_bytes": 34249527,
+    "parts": 1,
+    "seconds": 6.484
+  },
+  "s0205": {
+    "db": "s0205",
+    "rows": 1500000,
+    "active_part_bytes": 34252443,
+    "parts": 1,
+    "seconds": 3.402
+  },
+  "s0141": {
+    "db": "s0141",
+    "rows": 1500000,
+    "active_part_bytes": 34258171,
+    "parts": 1,
+    "seconds": 6.548
+  },
+  "s0682": {
+    "db": "s0682",
+    "rows": 1500000,
+    "active_part_bytes": 34252173,
+    "parts": 1,
+    "seconds": 4.006
+  },
+  "s0845": {
+    "db": "s0845",
+    "rows": 1500000,
+    "active_part_bytes": 34254751,
+    "parts": 1,
+    "seconds": 7.403
+  },
+  "s0811": {
+    "db": "s0811",
+    "rows": 1500000,
+    "active_part_bytes": 34254146,
+    "parts": 1,
+    "seconds": 3.59
+  },
+  "s0023": {
+    "db": "s0023",
+    "rows": 20000000,
+    "active_part_bytes": 456661927,
+    "parts": 5,
+    "seconds": 20.284
+  },
+  "s0472": {
+    "db": "s0472",
+    "rows": 1500000,
+    "active_part_bytes": 34253429,
+    "parts": 1,
+    "seconds": 6.771
+  },
+  "s0851": {
+    "db": "s0851",
+    "rows": 1500000,
+    "active_part_bytes": 34255828,
+    "parts": 1,
+    "seconds": 8.051
+  },
+  "s0499": {
+    "db": "s0499",
+    "rows": 1500000,
+    "active_part_bytes": 34250677,
+    "parts": 1,
+    "seconds": 3.122
+  },
+  "s0487": {
+    "db": "s0487",
+    "rows": 1500000,
+    "active_part_bytes": 34257617,
+    "parts": 1,
+    "seconds": 7.247
+  },
+  "s0883": {
+    "db": "s0883",
+    "rows": 1500000,
+    "active_part_bytes": 34247857,
+    "parts": 1,
+    "seconds": 2.986
+  },
+  "s0011": {
+    "db": "s0011",
+    "rows": 20000000,
+    "active_part_bytes": 456679830,
+    "parts": 5,
+    "seconds": 39.579
+  },
+  "s0491": {
+    "db": "s0491",
+    "rows": 1500000,
+    "active_part_bytes": 34255249,
+    "parts": 1,
+    "seconds": 7.527
+  },
+  "s0759": {
+    "db": "s0759",
+    "rows": 1500000,
+    "active_part_bytes": 34255585,
+    "parts": 1,
+    "seconds": 8.073
+  },
+  "s0391": {
+    "db": "s0391",
+    "rows": 1500000,
+    "active_part_bytes": 34252364,
+    "parts": 1,
+    "seconds": 9.367
+  },
+  "s0174": {
+    "db": "s0174",
+    "rows": 1500000,
+    "active_part_bytes": 34252968,
+    "parts": 1,
+    "seconds": 2.99
+  },
+  "s0971": {
+    "db": "s0971",
+    "rows": 1500000,
+    "active_part_bytes": 34253879,
+    "parts": 1,
+    "seconds": 6.296
+  },
+  "s0941": {
+    "db": "s0941",
+    "rows": 1500000,
+    "active_part_bytes": 34255079,
+    "parts": 1,
+    "seconds": 3.35
+  },
+  "s0688": {
+    "db": "s0688",
+    "rows": 1500000,
+    "active_part_bytes": 34253648,
+    "parts": 1,
+    "seconds": 6.332
+  },
+  "s0694": {
+    "db": "s0694",
+    "rows": 1500000,
+    "active_part_bytes": 34254130,
+    "parts": 1,
+    "seconds": 3.538
+  },
+  "s0914": {
+    "db": "s0914",
+    "rows": 1500000,
+    "active_part_bytes": 34253944,
+    "parts": 1,
+    "seconds": 4.863
+  },
+  "s0934": {
+    "db": "s0934",
+    "rows": 1500000,
+    "active_part_bytes": 34255455,
+    "parts": 1,
+    "seconds": 4.209
+  },
+  "s0695": {
+    "db": "s0695",
+    "rows": 1500000,
+    "active_part_bytes": 34253454,
+    "parts": 1,
+    "seconds": 4.325
+  },
+  "s0849": {
+    "db": "s0849",
+    "rows": 1500000,
+    "active_part_bytes": 34251945,
+    "parts": 1,
+    "seconds": 5.174
+  },
+  "s0318": {
+    "db": "s0318",
+    "rows": 1500000,
+    "active_part_bytes": 34252145,
+    "parts": 1,
+    "seconds": 4.963
+  },
+  "s0942": {
+    "db": "s0942",
+    "rows": 1500000,
+    "active_part_bytes": 34256257,
+    "parts": 1,
+    "seconds": 4.744
+  },
+  "s0270": {
+    "db": "s0270",
+    "rows": 1500000,
+    "active_part_bytes": 34253979,
+    "parts": 1,
+    "seconds": 4.373
+  },
+  "s0725": {
+    "db": "s0725",
+    "rows": 1500000,
+    "active_part_bytes": 34253971,
+    "parts": 1,
+    "seconds": 4.404
+  },
+  "s0345": {
+    "db": "s0345",
+    "rows": 1500000,
+    "active_part_bytes": 34257031,
+    "parts": 1,
+    "seconds": 4.281
+  },
+  "s0187": {
+    "db": "s0187",
+    "rows": 1500000,
+    "active_part_bytes": 34254335,
+    "parts": 1,
+    "seconds": 3.719
+  },
+  "s0704": {
+    "db": "s0704",
+    "rows": 1500000,
+    "active_part_bytes": 34255207,
+    "parts": 1,
+    "seconds": 5.436
+  },
+  "s0775": {
+    "db": "s0775",
+    "rows": 1500000,
+    "active_part_bytes": 34254395,
+    "parts": 1,
+    "seconds": 4.961
+  },
+  "s0720": {
+    "db": "s0720",
+    "rows": 1500000,
+    "active_part_bytes": 34254799,
+    "parts": 1,
+    "seconds": 3.902
+  },
+  "s0754": {
+    "db": "s0754",
+    "rows": 1500000,
+    "active_part_bytes": 34252123,
+    "parts": 1,
+    "seconds": 4.073
+  },
+  "s0072": {
+    "db": "s0072",
+    "rows": 20000000,
+    "active_part_bytes": 456662586,
+    "parts": 5,
+    "seconds": 29.355
+  },
+  "s0445": {
+    "db": "s0445",
+    "rows": 1500000,
+    "active_part_bytes": 34256215,
+    "parts": 1,
+    "seconds": 3.862
+  },
+  "s0822": {
+    "db": "s0822",
+    "rows": 1500000,
+    "active_part_bytes": 34254149,
+    "parts": 1,
+    "seconds": 5.387
+  },
+  "s0847": {
+    "db": "s0847",
+    "rows": 1500000,
+    "active_part_bytes": 34254657,
+    "parts": 1,
+    "seconds": 5.471
+  },
+  "s0331": {
+    "db": "s0331",
+    "rows": 1500000,
+    "active_part_bytes": 34252937,
+    "parts": 1,
+    "seconds": 4.849
+  },
+  "s0073": {
+    "db": "s0073",
+    "rows": 20000000,
+    "active_part_bytes": 456671598,
+    "parts": 5,
+    "seconds": 27.381
+  },
+  "s0186": {
+    "db": "s0186",
+    "rows": 1500000,
+    "active_part_bytes": 34248703,
+    "parts": 1,
+    "seconds": 4.156
+  },
+  "s0124": {
+    "db": "s0124",
+    "rows": 1500000,
+    "active_part_bytes": 34250020,
+    "parts": 1,
+    "seconds": 5.3
+  },
+  "s0532": {
+    "db": "s0532",
+    "rows": 1500000,
+    "active_part_bytes": 34258921,
+    "parts": 1,
+    "seconds": 5.435
+  },
+  "s0033": {
+    "db": "s0033",
+    "rows": 20000000,
+    "active_part_bytes": 456662265,
+    "parts": 5,
+    "seconds": 20.989
+  },
+  "s0410": {
+    "db": "s0410",
+    "rows": 1500000,
+    "active_part_bytes": 34257481,
+    "parts": 1,
+    "seconds": 7.038
+  },
+  "s0245": {
+    "db": "s0245",
+    "rows": 1500000,
+    "active_part_bytes": 34253223,
+    "parts": 1,
+    "seconds": 6.621
+  },
+  "s0466": {
+    "db": "s0466",
+    "rows": 1500000,
+    "active_part_bytes": 34254952,
+    "parts": 1,
+    "seconds": 7.566
+  },
+  "s0551": {
+    "db": "s0551",
+    "rows": 1500000,
+    "active_part_bytes": 34253059,
+    "parts": 1,
+    "seconds": 6.173
+  },
+  "s0329": {
+    "db": "s0329",
+    "rows": 1500000,
+    "active_part_bytes": 34254975,
+    "parts": 1,
+    "seconds": 7.267
+  },
+  "s0110": {
+    "db": "s0110",
+    "rows": 1500000,
+    "active_part_bytes": 34251534,
+    "parts": 1,
+    "seconds": 4.668
+  },
+  "s0450": {
+    "db": "s0450",
+    "rows": 1500000,
+    "active_part_bytes": 34256000,
+    "parts": 1,
+    "seconds": 5.404
+  },
+  "s0026": {
+    "db": "s0026",
+    "rows": 20000000,
+    "active_part_bytes": 456664385,
+    "parts": 5,
+    "seconds": 23.148
+  },
+  "s0231": {
+    "db": "s0231",
+    "rows": 1500000,
+    "active_part_bytes": 34252533,
+    "parts": 1,
+    "seconds": 5.34
+  },
+  "s0908": {
+    "db": "s0908",
+    "rows": 1500000,
+    "active_part_bytes": 34252754,
+    "parts": 1,
+    "seconds": 3.608
+  },
+  "s0831": {
+    "db": "s0831",
+    "rows": 1500000,
+    "active_part_bytes": 34257069,
+    "parts": 1,
+    "seconds": 5.975
+  },
+  "s0709": {
+    "db": "s0709",
+    "rows": 1500000,
+    "active_part_bytes": 34254490,
+    "parts": 1,
+    "seconds": 3.541
+  },
+  "s0241": {
+    "db": "s0241",
+    "rows": 1500000,
+    "active_part_bytes": 34253246,
+    "parts": 1,
+    "seconds": 7.443
+  },
+  "s0274": {
+    "db": "s0274",
+    "rows": 1500000,
+    "active_part_bytes": 34253646,
+    "parts": 1,
+    "seconds": 3.596
+  },
+  "s0184": {
+    "db": "s0184",
+    "rows": 1500000,
+    "active_part_bytes": 34254068,
+    "parts": 1,
+    "seconds": 3.675
+  },
+  "s0633": {
+    "db": "s0633",
+    "rows": 1500000,
+    "active_part_bytes": 34253361,
+    "parts": 1,
+    "seconds": 6.104
+  },
+  "s0436": {
+    "db": "s0436",
+    "rows": 1500000,
+    "active_part_bytes": 34256252,
+    "parts": 1,
+    "seconds": 3.473
+  },
+  "s0313": {
+    "db": "s0313",
+    "rows": 1500000,
+    "active_part_bytes": 34259742,
+    "parts": 1,
+    "seconds": 6.723
+  },
+  "s0201": {
+    "db": "s0201",
+    "rows": 1500000,
+    "active_part_bytes": 34254128,
+    "parts": 1,
+    "seconds": 3.025
+  },
+  "s0401": {
+    "db": "s0401",
+    "rows": 1500000,
+    "active_part_bytes": 34256514,
+    "parts": 1,
+    "seconds": 8.313
+  },
+  "s0145": {
+    "db": "s0145",
+    "rows": 1500000,
+    "active_part_bytes": 34251932,
+    "parts": 1,
+    "seconds": 8.934
+  },
+  "s0777": {
+    "db": "s0777",
+    "rows": 1500000,
+    "active_part_bytes": 34251869,
+    "parts": 1,
+    "seconds": 7.939
+  },
+  "s0484": {
+    "db": "s0484",
+    "rows": 1500000,
+    "active_part_bytes": 34252741,
+    "parts": 1,
+    "seconds": 8.422
+  },
+  "s0302": {
+    "db": "s0302",
+    "rows": 1500000,
+    "active_part_bytes": 34256367,
+    "parts": 1,
+    "seconds": 7.279
+  },
+  "s0134": {
+    "db": "s0134",
+    "rows": 1500000,
+    "active_part_bytes": 34253370,
+    "parts": 1,
+    "seconds": 9.248
+  },
+  "s0178": {
+    "db": "s0178",
+    "rows": 1500000,
+    "active_part_bytes": 34257908,
+    "parts": 1,
+    "seconds": 8.758
+  },
+  "s0220": {
+    "db": "s0220",
+    "rows": 1500000,
+    "active_part_bytes": 34254422,
+    "parts": 1,
+    "seconds": 8.906
+  },
+  "s0438": {
+    "db": "s0438",
+    "rows": 1500000,
+    "active_part_bytes": 34254859,
+    "parts": 1,
+    "seconds": 8.088
+  },
+  "s0926": {
+    "db": "s0926",
+    "rows": 1500000,
+    "active_part_bytes": 34253009,
+    "parts": 1,
+    "seconds": 3.119
+  },
+  "s0289": {
+    "db": "s0289",
+    "rows": 1500000,
+    "active_part_bytes": 34250979,
+    "parts": 1,
+    "seconds": 8.333
+  },
+  "s0067": {
+    "db": "s0067",
+    "rows": 20000000,
+    "active_part_bytes": 456648766,
+    "parts": 5,
+    "seconds": 43.953
+  },
+  "s0514": {
+    "db": "s0514",
+    "rows": 1500000,
+    "active_part_bytes": 34255512,
+    "parts": 1,
+    "seconds": 2.896
+  },
+  "s0794": {
+    "db": "s0794",
+    "rows": 1500000,
+    "active_part_bytes": 34257804,
+    "parts": 1,
+    "seconds": 8.735
+  },
+  "s0259": {
+    "db": "s0259",
+    "rows": 1500000,
+    "active_part_bytes": 34250788,
+    "parts": 1,
+    "seconds": 3.423
+  },
+  "s0397": {
+    "db": "s0397",
+    "rows": 1500000,
+    "active_part_bytes": 34256174,
+    "parts": 1,
+    "seconds": 7.039
+  },
+  "s0935": {
+    "db": "s0935",
+    "rows": 1500000,
+    "active_part_bytes": 34253813,
+    "parts": 1,
+    "seconds": 3.095
+  },
+  "s0841": {
+    "db": "s0841",
+    "rows": 1500000,
+    "active_part_bytes": 34251428,
+    "parts": 1,
+    "seconds": 8.111
+  },
+  "s0075": {
+    "db": "s0075",
+    "rows": 20000000,
+    "active_part_bytes": 456666614,
+    "parts": 5,
+    "seconds": 45.54
+  },
+  "s0287": {
+    "db": "s0287",
+    "rows": 1500000,
+    "active_part_bytes": 34254175,
+    "parts": 1,
+    "seconds": 3.345
+  },
+  "s0983": {
+    "db": "s0983",
+    "rows": 1500000,
+    "active_part_bytes": 34254935,
+    "parts": 1,
+    "seconds": 6.506
+  },
+  "s0266": {
+    "db": "s0266",
+    "rows": 1500000,
+    "active_part_bytes": 34254853,
+    "parts": 1,
+    "seconds": 3.79
+  },
+  "s0037": {
+    "db": "s0037",
+    "rows": 20000000,
+    "active_part_bytes": 456650947,
+    "parts": 5,
+    "seconds": 17.837
+  },
+  "s0708": {
+    "db": "s0708",
+    "rows": 1500000,
+    "active_part_bytes": 34257632,
+    "parts": 1,
+    "seconds": 3.373
+  },
+  "s0095": {
+    "db": "s0095",
+    "rows": 20000000,
+    "active_part_bytes": 456651646,
+    "parts": 5,
+    "seconds": 44.19
+  },
+  "s0855": {
+    "db": "s0855",
+    "rows": 1500000,
+    "active_part_bytes": 34254303,
+    "parts": 1,
+    "seconds": 7.315
+  },
+  "s0344": {
+    "db": "s0344",
+    "rows": 1500000,
+    "active_part_bytes": 34255621,
+    "parts": 1,
+    "seconds": 2.853
+  },
+  "s0776": {
+    "db": "s0776",
+    "rows": 1500000,
+    "active_part_bytes": 34253877,
+    "parts": 1,
+    "seconds": 7.919
+  },
+  "s0602": {
+    "db": "s0602",
+    "rows": 1500000,
+    "active_part_bytes": 34257064,
+    "parts": 1,
+    "seconds": 3.007
+  },
+  "s0225": {
+    "db": "s0225",
+    "rows": 1500000,
+    "active_part_bytes": 34255148,
+    "parts": 1,
+    "seconds": 7.106
+  },
+  "s0271": {
+    "db": "s0271",
+    "rows": 1500000,
+    "active_part_bytes": 34251593,
+    "parts": 1,
+    "seconds": 3.437
+  },
+  "s0395": {
+    "db": "s0395",
+    "rows": 1500000,
+    "active_part_bytes": 34253321,
+    "parts": 1,
+    "seconds": 6.935
+  },
+  "s0292": {
+    "db": "s0292",
+    "rows": 1500000,
+    "active_part_bytes": 34256425,
+    "parts": 1,
+    "seconds": 3.561
+  },
+  "s0892": {
+    "db": "s0892",
+    "rows": 1500000,
+    "active_part_bytes": 34260071,
+    "parts": 1,
+    "seconds": 3.343
+  },
+  "s0560": {
+    "db": "s0560",
+    "rows": 1500000,
+    "active_part_bytes": 34249628,
+    "parts": 1,
+    "seconds": 3.101
+  },
+  "s0063": {
+    "db": "s0063",
+    "rows": 20000000,
+    "active_part_bytes": 456648681,
+    "parts": 5,
+    "seconds": 41.685
+  },
+  "s0857": {
+    "db": "s0857",
+    "rows": 1500000,
+    "active_part_bytes": 34258146,
+    "parts": 1,
+    "seconds": 7.349
+  },
+  "s0094": {
+    "db": "s0094",
+    "rows": 20000000,
+    "active_part_bytes": 456666041,
+    "parts": 5,
+    "seconds": 40.442
+  },
+  "s0341": {
+    "db": "s0341",
+    "rows": 1500000,
+    "active_part_bytes": 34252401,
+    "parts": 1,
+    "seconds": 3.811
+  },
+  "s0834": {
+    "db": "s0834",
+    "rows": 1500000,
+    "active_part_bytes": 34256602,
+    "parts": 1,
+    "seconds": 6.846
+  },
+  "s0308": {
+    "db": "s0308",
+    "rows": 1500000,
+    "active_part_bytes": 34253901,
+    "parts": 1,
+    "seconds": 3.715
+  },
+  "s0027": {
+    "db": "s0027",
+    "rows": 20000000,
+    "active_part_bytes": 456659269,
+    "parts": 5,
+    "seconds": 18.738
+  },
+  "s0606": {
+    "db": "s0606",
+    "rows": 1500000,
+    "active_part_bytes": 34254899,
+    "parts": 1,
+    "seconds": 3.227
+  },
+  "s0645": {
+    "db": "s0645",
+    "rows": 1500000,
+    "active_part_bytes": 34255684,
+    "parts": 1,
+    "seconds": 6.898
+  },
+  "s0349": {
+    "db": "s0349",
+    "rows": 1500000,
+    "active_part_bytes": 34254827,
+    "parts": 1,
+    "seconds": 7.679
+  },
+  "s0334": {
+    "db": "s0334",
+    "rows": 1500000,
+    "active_part_bytes": 34250519,
+    "parts": 1,
+    "seconds": 2.834
+  },
+  "s0889": {
+    "db": "s0889",
+    "rows": 1500000,
+    "active_part_bytes": 34250739,
+    "parts": 1,
+    "seconds": 8.069
+  },
+  "s0413": {
+    "db": "s0413",
+    "rows": 1500000,
+    "active_part_bytes": 34252588,
+    "parts": 1,
+    "seconds": 7.058
+  },
+  "s0951": {
+    "db": "s0951",
+    "rows": 1500000,
+    "active_part_bytes": 34250766,
+    "parts": 1,
+    "seconds": 3.633
+  },
+  "s0437": {
+    "db": "s0437",
+    "rows": 1500000,
+    "active_part_bytes": 34257738,
+    "parts": 1,
+    "seconds": 3.643
+  },
+  "s0297": {
+    "db": "s0297",
+    "rows": 1500000,
+    "active_part_bytes": 34251747,
+    "parts": 1,
+    "seconds": 3.371
+  },
+  "s0578": {
+    "db": "s0578",
+    "rows": 1500000,
+    "active_part_bytes": 34250942,
+    "parts": 1,
+    "seconds": 7.6
+  },
+  "s0404": {
+    "db": "s0404",
+    "rows": 1500000,
+    "active_part_bytes": 34250017,
+    "parts": 1,
+    "seconds": 6.983
+  },
+  "s0091": {
+    "db": "s0091",
+    "rows": 20000000,
+    "active_part_bytes": 456670959,
+    "parts": 5,
+    "seconds": 40.806
+  },
+  "s0151": {
+    "db": "s0151",
+    "rows": 1500000,
+    "active_part_bytes": 34259100,
+    "parts": 1,
+    "seconds": 6.18
+  },
+  "s0541": {
+    "db": "s0541",
+    "rows": 1500000,
+    "active_part_bytes": 34256363,
+    "parts": 1,
+    "seconds": 7.838
+  },
+  "s0088": {
+    "db": "s0088",
+    "rows": 20000000,
+    "active_part_bytes": 456648070,
+    "parts": 5,
+    "seconds": 19.674
+  },
+  "s0744": {
+    "db": "s0744",
+    "rows": 1500000,
+    "active_part_bytes": 34252075,
+    "parts": 1,
+    "seconds": 3.927
+  },
+  "s0604": {
+    "db": "s0604",
+    "rows": 1500000,
+    "active_part_bytes": 34254723,
+    "parts": 1,
+    "seconds": 3.392
+  },
+  "s0511": {
+    "db": "s0511",
+    "rows": 1500000,
+    "active_part_bytes": 34256352,
+    "parts": 1,
+    "seconds": 4.509
+  },
+  "s0120": {
+    "db": "s0120",
+    "rows": 1500000,
+    "active_part_bytes": 34250515,
+    "parts": 1,
+    "seconds": 10.392
+  },
+  "s0053": {
+    "db": "s0053",
+    "rows": 20000000,
+    "active_part_bytes": 456664816,
+    "parts": 5,
+    "seconds": 20.017
+  },
+  "s0655": {
+    "db": "s0655",
+    "rows": 1500000,
+    "active_part_bytes": 34252502,
+    "parts": 1,
+    "seconds": 7.449
+  },
+  "s0814": {
+    "db": "s0814",
+    "rows": 1500000,
+    "active_part_bytes": 34250487,
+    "parts": 1,
+    "seconds": 3.113
+  },
+  "s0076": {
+    "db": "s0076",
+    "rows": 20000000,
+    "active_part_bytes": 456659752,
+    "parts": 5,
+    "seconds": 45.343
+  },
+  "s0835": {
+    "db": "s0835",
+    "rows": 1500000,
+    "active_part_bytes": 34253702,
+    "parts": 1,
+    "seconds": 8.553
+  },
+  "s0013": {
+    "db": "s0013",
+    "rows": 20000000,
+    "active_part_bytes": 456667587,
+    "parts": 5,
+    "seconds": 45.366
+  },
+  "s0387": {
+    "db": "s0387",
+    "rows": 1500000,
+    "active_part_bytes": 34253100,
+    "parts": 1,
+    "seconds": 8.21
+  },
+  "s0214": {
+    "db": "s0214",
+    "rows": 1500000,
+    "active_part_bytes": 34251855,
+    "parts": 1,
+    "seconds": 3.189
+  },
+  "s0486": {
+    "db": "s0486",
+    "rows": 1500000,
+    "active_part_bytes": 34251669,
+    "parts": 1,
+    "seconds": 8.648
+  },
+  "s0764": {
+    "db": "s0764",
+    "rows": 1500000,
+    "active_part_bytes": 34250525,
+    "parts": 1,
+    "seconds": 7.344
+  },
+  "s0628": {
+    "db": "s0628",
+    "rows": 1500000,
+    "active_part_bytes": 34254942,
+    "parts": 1,
+    "seconds": 4.191
+  },
+  "s0927": {
+    "db": "s0927",
+    "rows": 1500000,
+    "active_part_bytes": 34249065,
+    "parts": 1,
+    "seconds": 4.289
+  },
+  "s0938": {
+    "db": "s0938",
+    "rows": 1500000,
+    "active_part_bytes": 34250286,
+    "parts": 1,
+    "seconds": 6.84
+  },
+  "s0866": {
+    "db": "s0866",
+    "rows": 1500000,
+    "active_part_bytes": 34249777,
+    "parts": 1,
+    "seconds": 3.64
+  },
+  "s0121": {
+    "db": "s0121",
+    "rows": 1500000,
+    "active_part_bytes": 34259720,
+    "parts": 1,
+    "seconds": 6.596
+  },
+  "s0891": {
+    "db": "s0891",
+    "rows": 1500000,
+    "active_part_bytes": 34254549,
+    "parts": 1,
+    "seconds": 3.202
+  },
+  "s0385": {
+    "db": "s0385",
+    "rows": 1500000,
+    "active_part_bytes": 34250872,
+    "parts": 1,
+    "seconds": 6.728
+  },
+  "s0492": {
+    "db": "s0492",
+    "rows": 1500000,
+    "active_part_bytes": 34252603,
+    "parts": 1,
+    "seconds": 7.918
+  },
+  "s0772": {
+    "db": "s0772",
+    "rows": 1500000,
+    "active_part_bytes": 34254433,
+    "parts": 1,
+    "seconds": 7.655
+  },
+  "s0714": {
+    "db": "s0714",
+    "rows": 1500000,
+    "active_part_bytes": 34252460,
+    "parts": 1,
+    "seconds": 8.304
+  },
+  "s0613": {
+    "db": "s0613",
+    "rows": 1500000,
+    "active_part_bytes": 34255972,
+    "parts": 1,
+    "seconds": 4.139
+  },
+  "s0189": {
+    "db": "s0189",
+    "rows": 1500000,
+    "active_part_bytes": 34259843,
+    "parts": 1,
+    "seconds": 6.967
+  },
+  "s0949": {
+    "db": "s0949",
+    "rows": 1500000,
+    "active_part_bytes": 34252609,
+    "parts": 1,
+    "seconds": 7.577
+  },
+  "s0722": {
+    "db": "s0722",
+    "rows": 1500000,
+    "active_part_bytes": 34254034,
+    "parts": 1,
+    "seconds": 4.17
+  },
+  "s0031": {
+    "db": "s0031",
+    "rows": 20000000,
+    "active_part_bytes": 456667554,
+    "parts": 5,
+    "seconds": 18.981
+  },
+  "s0411": {
+    "db": "s0411",
+    "rows": 1500000,
+    "active_part_bytes": 34257130,
+    "parts": 1,
+    "seconds": 6.308
+  },
+  "s0319": {
+    "db": "s0319",
+    "rows": 1500000,
+    "active_part_bytes": 34255547,
+    "parts": 1,
+    "seconds": 3.271
+  },
+  "s0663": {
+    "db": "s0663",
+    "rows": 1500000,
+    "active_part_bytes": 34253212,
+    "parts": 1,
+    "seconds": 3.444
+  },
+  "s0179": {
+    "db": "s0179",
+    "rows": 1500000,
+    "active_part_bytes": 34252391,
+    "parts": 1,
+    "seconds": 6.525
+  },
+  "s0930": {
+    "db": "s0930",
+    "rows": 1500000,
+    "active_part_bytes": 34252464,
+    "parts": 1,
+    "seconds": 3.073
+  },
+  "s0305": {
+    "db": "s0305",
+    "rows": 1500000,
+    "active_part_bytes": 34253164,
+    "parts": 1,
+    "seconds": 7.304
+  },
+  "s0256": {
+    "db": "s0256",
+    "rows": 1500000,
+    "active_part_bytes": 34258405,
+    "parts": 1,
+    "seconds": 7.665
+  },
+  "s0586": {
+    "db": "s0586",
+    "rows": 1500000,
+    "active_part_bytes": 34257918,
+    "parts": 1,
+    "seconds": 3.398
+  },
+  "s0895": {
+    "db": "s0895",
+    "rows": 1500000,
+    "active_part_bytes": 34253185,
+    "parts": 1,
+    "seconds": 3.453
+  },
+  "s0157": {
+    "db": "s0157",
+    "rows": 1500000,
+    "active_part_bytes": 34256920,
+    "parts": 1,
+    "seconds": 6.42
+  },
+  "s0502": {
+    "db": "s0502",
+    "rows": 1500000,
+    "active_part_bytes": 34253734,
+    "parts": 1,
+    "seconds": 3.403
+  },
+  "s0747": {
+    "db": "s0747",
+    "rows": 1500000,
+    "active_part_bytes": 34254732,
+    "parts": 1,
+    "seconds": 3.198
+  },
+  "s0006": {
+    "db": "s0006",
+    "rows": 100000000,
+    "active_part_bytes": 2283317787,
+    "parts": 25,
+    "seconds": 163.485
+  },
+  "s0136": {
+    "db": "s0136",
+    "rows": 1500000,
+    "active_part_bytes": 34258788,
+    "parts": 1,
+    "seconds": 6.547
+  },
+  "s0678": {
+    "db": "s0678",
+    "rows": 1500000,
+    "active_part_bytes": 34255330,
+    "parts": 1,
+    "seconds": 5.643
+  },
+  "s0672": {
+    "db": "s0672",
+    "rows": 1500000,
+    "active_part_bytes": 34251771,
+    "parts": 1,
+    "seconds": 3.682
+  },
+  "s0459": {
+    "db": "s0459",
+    "rows": 1500000,
+    "active_part_bytes": 34254689,
+    "parts": 1,
+    "seconds": 5.894
+  },
+  "s0662": {
+    "db": "s0662",
+    "rows": 1500000,
+    "active_part_bytes": 34254275,
+    "parts": 1,
+    "seconds": 3.929
+  },
+  "s0826": {
+    "db": "s0826",
+    "rows": 1500000,
+    "active_part_bytes": 34251137,
+    "parts": 1,
+    "seconds": 5.574
+  },
+  "s0185": {
+    "db": "s0185",
+    "rows": 1500000,
+    "active_part_bytes": 34255226,
+    "parts": 1,
+    "seconds": 3.763
+  },
+  "s0583": {
+    "db": "s0583",
+    "rows": 1500000,
+    "active_part_bytes": 34258787,
+    "parts": 1,
+    "seconds": 3.631
+  },
+  "s0919": {
+    "db": "s0919",
+    "rows": 1500000,
+    "active_part_bytes": 34256584,
+    "parts": 1,
+    "seconds": 4.183
+  },
+  "s0321": {
+    "db": "s0321",
+    "rows": 1500000,
+    "active_part_bytes": 34254418,
+    "parts": 1,
+    "seconds": 3.158
+  },
+  "s0132": {
+    "db": "s0132",
+    "rows": 1500000,
+    "active_part_bytes": 34252841,
+    "parts": 1,
+    "seconds": 7.518
+  },
+  "s0981": {
+    "db": "s0981",
+    "rows": 1500000,
+    "active_part_bytes": 34253995,
+    "parts": 1,
+    "seconds": 7.755
+  },
+  "s0916": {
+    "db": "s0916",
+    "rows": 1500000,
+    "active_part_bytes": 34251765,
+    "parts": 1,
+    "seconds": 7.498
+  },
+  "s0278": {
+    "db": "s0278",
+    "rows": 1500000,
+    "active_part_bytes": 34251655,
+    "parts": 1,
+    "seconds": 7.131
+  },
+  "s0642": {
+    "db": "s0642",
+    "rows": 1500000,
+    "active_part_bytes": 34253320,
+    "parts": 1,
+    "seconds": 6.951
+  },
+  "s0870": {
+    "db": "s0870",
+    "rows": 1500000,
+    "active_part_bytes": 34253900,
+    "parts": 1,
+    "seconds": 3.556
+  },
+  "s0262": {
+    "db": "s0262",
+    "rows": 1500000,
+    "active_part_bytes": 34255659,
+    "parts": 1,
+    "seconds": 3.637
+  },
+  "s0878": {
+    "db": "s0878",
+    "rows": 1500000,
+    "active_part_bytes": 34254319,
+    "parts": 1,
+    "seconds": 7.383
+  },
+  "s0716": {
+    "db": "s0716",
+    "rows": 1500000,
+    "active_part_bytes": 34253920,
+    "parts": 1,
+    "seconds": 6.001
+  },
+  "s0181": {
+    "db": "s0181",
+    "rows": 1500000,
+    "active_part_bytes": 34254627,
+    "parts": 1,
+    "seconds": 2.883
+  },
+  "s0402": {
+    "db": "s0402",
+    "rows": 1500000,
+    "active_part_bytes": 34248120,
+    "parts": 1,
+    "seconds": 7.77
+  },
+  "s0540": {
+    "db": "s0540",
+    "rows": 1500000,
+    "active_part_bytes": 34252228,
+    "parts": 1,
+    "seconds": 7.884
+  },
+  "s0465": {
+    "db": "s0465",
+    "rows": 1500000,
+    "active_part_bytes": 34253966,
+    "parts": 1,
+    "seconds": 7.211
+  },
+  "s0837": {
+    "db": "s0837",
+    "rows": 1500000,
+    "active_part_bytes": 34254179,
+    "parts": 1,
+    "seconds": 6.072
+  },
+  "s0339": {
+    "db": "s0339",
+    "rows": 1500000,
+    "active_part_bytes": 34258393,
+    "parts": 1,
+    "seconds": 6.235
+  },
+  "s0581": {
+    "db": "s0581",
+    "rows": 1500000,
+    "active_part_bytes": 34256586,
+    "parts": 1,
+    "seconds": 5.052
+  },
+  "s0896": {
+    "db": "s0896",
+    "rows": 1500000,
+    "active_part_bytes": 34254596,
+    "parts": 1,
+    "seconds": 4.42
+  },
+  "s0885": {
+    "db": "s0885",
+    "rows": 1500000,
+    "active_part_bytes": 34254277,
+    "parts": 1,
+    "seconds": 4.896
+  },
+  "s0762": {
+    "db": "s0762",
+    "rows": 1500000,
+    "active_part_bytes": 34259710,
+    "parts": 1,
+    "seconds": 3.812
+  },
+  "s0810": {
+    "db": "s0810",
+    "rows": 1500000,
+    "active_part_bytes": 34250568,
+    "parts": 1,
+    "seconds": 4.135
+  },
+  "s0040": {
+    "db": "s0040",
+    "rows": 20000000,
+    "active_part_bytes": 456655009,
+    "parts": 5,
+    "seconds": 18.404
+  },
+  "s0175": {
+    "db": "s0175",
+    "rows": 1500000,
+    "active_part_bytes": 34251789,
+    "parts": 1,
+    "seconds": 3.568
+  },
+  "s0209": {
+    "db": "s0209",
+    "rows": 1500000,
+    "active_part_bytes": 34254933,
+    "parts": 1,
+    "seconds": 8.066
+  },
+  "s0641": {
+    "db": "s0641",
+    "rows": 1500000,
+    "active_part_bytes": 34254762,
+    "parts": 1,
+    "seconds": 8.186
+  },
+  "s0703": {
+    "db": "s0703",
+    "rows": 1500000,
+    "active_part_bytes": 34252202,
+    "parts": 1,
+    "seconds": 8.696
+  },
+  "s0527": {
+    "db": "s0527",
+    "rows": 1500000,
+    "active_part_bytes": 34255981,
+    "parts": 1,
+    "seconds": 9.285
+  },
+  "s0760": {
+    "db": "s0760",
+    "rows": 1500000,
+    "active_part_bytes": 34256708,
+    "parts": 1,
+    "seconds": 5.898
+  },
+  "s0980": {
+    "db": "s0980",
+    "rows": 1500000,
+    "active_part_bytes": 34255481,
+    "parts": 1,
+    "seconds": 6.515
+  },
+  "s0607": {
+    "db": "s0607",
+    "rows": 1500000,
+    "active_part_bytes": 34252911,
+    "parts": 1,
+    "seconds": 4.742
+  },
+  "s0816": {
+    "db": "s0816",
+    "rows": 1500000,
+    "active_part_bytes": 34254536,
+    "parts": 1,
+    "seconds": 4.826
+  },
+  "s0677": {
+    "db": "s0677",
+    "rows": 1500000,
+    "active_part_bytes": 34258944,
+    "parts": 1,
+    "seconds": 4.904
+  },
+  "s0420": {
+    "db": "s0420",
+    "rows": 1500000,
+    "active_part_bytes": 34247391,
+    "parts": 1,
+    "seconds": 4.718
+  },
+  "s0490": {
+    "db": "s0490",
+    "rows": 1500000,
+    "active_part_bytes": 34252563,
+    "parts": 1,
+    "seconds": 4.363
+  },
+  "s0679": {
+    "db": "s0679",
+    "rows": 1500000,
+    "active_part_bytes": 34253665,
+    "parts": 1,
+    "seconds": 4.508
+  },
+  "s0684": {
+    "db": "s0684",
+    "rows": 1500000,
+    "active_part_bytes": 34252819,
+    "parts": 1,
+    "seconds": 4.171
+  },
+  "s0656": {
+    "db": "s0656",
+    "rows": 1500000,
+    "active_part_bytes": 34256565,
+    "parts": 1,
+    "seconds": 5.076
+  },
+  "s0549": {
+    "db": "s0549",
+    "rows": 1500000,
+    "active_part_bytes": 34254810,
+    "parts": 1,
+    "seconds": 4.05
+  },
+  "s0422": {
+    "db": "s0422",
+    "rows": 1500000,
+    "active_part_bytes": 34249371,
+    "parts": 1,
+    "seconds": 3.766
+  },
+  "s0279": {
+    "db": "s0279",
+    "rows": 1500000,
+    "active_part_bytes": 34253173,
+    "parts": 1,
+    "seconds": 5.999
+  },
+  "s0823": {
+    "db": "s0823",
+    "rows": 1500000,
+    "active_part_bytes": 34253171,
+    "parts": 1,
+    "seconds": 6.445
+  },
+  "s0381": {
+    "db": "s0381",
+    "rows": 1500000,
+    "active_part_bytes": 34254174,
+    "parts": 1,
+    "seconds": 6.153
+  },
+  "s0771": {
+    "db": "s0771",
+    "rows": 1500000,
+    "active_part_bytes": 34249950,
+    "parts": 1,
+    "seconds": 6.66
+  },
+  "s0957": {
+    "db": "s0957",
+    "rows": 1500000,
+    "active_part_bytes": 34250937,
+    "parts": 1,
+    "seconds": 4.92
+  },
+  "s0573": {
+    "db": "s0573",
+    "rows": 1500000,
+    "active_part_bytes": 34256808,
+    "parts": 1,
+    "seconds": 4.791
+  },
+  "s0021": {
+    "db": "s0021",
+    "rows": 20000000,
+    "active_part_bytes": 456666917,
+    "parts": 5,
+    "seconds": 22.219
+  },
+  "s0019": {
+    "db": "s0019",
+    "rows": 20000000,
+    "active_part_bytes": 456661712,
+    "parts": 5,
+    "seconds": 20.135
+  },
+  "s0261": {
+    "db": "s0261",
+    "rows": 1500000,
+    "active_part_bytes": 34253649,
+    "parts": 1,
+    "seconds": 3.986
+  },
+  "s0243": {
+    "db": "s0243",
+    "rows": 1500000,
+    "active_part_bytes": 34254483,
+    "parts": 1,
+    "seconds": 7.278
+  },
+  "s0350": {
+    "db": "s0350",
+    "rows": 1500000,
+    "active_part_bytes": 34251261,
+    "parts": 1,
+    "seconds": 3.063
+  },
+  "s0871": {
+    "db": "s0871",
+    "rows": 1500000,
+    "active_part_bytes": 34251232,
+    "parts": 1,
+    "seconds": 2.879
+  },
+  "s0568": {
+    "db": "s0568",
+    "rows": 1500000,
+    "active_part_bytes": 34250721,
+    "parts": 1,
+    "seconds": 8.622
+  },
+  "s0631": {
+    "db": "s0631",
+    "rows": 1500000,
+    "active_part_bytes": 34253254,
+    "parts": 1,
+    "seconds": 8.943
+  },
+  "s0650": {
+    "db": "s0650",
+    "rows": 1500000,
+    "active_part_bytes": 34251177,
+    "parts": 1,
+    "seconds": 8.221
+  },
+  "s0610": {
+    "db": "s0610",
+    "rows": 1500000,
+    "active_part_bytes": 34251534,
+    "parts": 1,
+    "seconds": 3.012
+  },
+  "s0199": {
+    "db": "s0199",
+    "rows": 1500000,
+    "active_part_bytes": 34254131,
+    "parts": 1,
+    "seconds": 9.607
+  },
+  "s0797": {
+    "db": "s0797",
+    "rows": 1500000,
+    "active_part_bytes": 34250279,
+    "parts": 1,
+    "seconds": 8.706
+  },
+  "s0997": {
+    "db": "s0997",
+    "rows": 1500000,
+    "active_part_bytes": 34255851,
+    "parts": 1,
+    "seconds": 8.547
+  },
+  "s0986": {
+    "db": "s0986",
+    "rows": 1500000,
+    "active_part_bytes": 34256530,
+    "parts": 1,
+    "seconds": 9.243
+  },
+  "s0218": {
+    "db": "s0218",
+    "rows": 1500000,
+    "active_part_bytes": 34253171,
+    "parts": 1,
+    "seconds": 7.798
+  },
+  "s0952": {
+    "db": "s0952",
+    "rows": 1500000,
+    "active_part_bytes": 34254338,
+    "parts": 1,
+    "seconds": 3.328
+  },
+  "s0272": {
+    "db": "s0272",
+    "rows": 1500000,
+    "active_part_bytes": 34253202,
+    "parts": 1,
+    "seconds": 3.245
+  },
+  "s0409": {
+    "db": "s0409",
+    "rows": 1500000,
+    "active_part_bytes": 34254390,
+    "parts": 1,
+    "seconds": 3.095
+  },
+  "s0242": {
+    "db": "s0242",
+    "rows": 1500000,
+    "active_part_bytes": 34248235,
+    "parts": 1,
+    "seconds": 8.006
+  },
+  "s0085": {
+    "db": "s0085",
+    "rows": 20000000,
+    "active_part_bytes": 456665202,
+    "parts": 5,
+    "seconds": 42.008
+  },
+  "s0367": {
+    "db": "s0367",
+    "rows": 1500000,
+    "active_part_bytes": 34253948,
+    "parts": 1,
+    "seconds": 8.593
+  },
+  "s0842": {
+    "db": "s0842",
+    "rows": 1500000,
+    "active_part_bytes": 34251338,
+    "parts": 1,
+    "seconds": 8.681
+  },
+  "s0721": {
+    "db": "s0721",
+    "rows": 1500000,
+    "active_part_bytes": 34253193,
+    "parts": 1,
+    "seconds": 3.087
+  },
+  "s0365": {
+    "db": "s0365",
+    "rows": 1500000,
+    "active_part_bytes": 34255380,
+    "parts": 1,
+    "seconds": 8.386
+  },
+  "s0545": {
+    "db": "s0545",
+    "rows": 1500000,
+    "active_part_bytes": 34251572,
+    "parts": 1,
+    "seconds": 9.74
+  },
+  "s0955": {
+    "db": "s0955",
+    "rows": 1500000,
+    "active_part_bytes": 34254997,
+    "parts": 1,
+    "seconds": 3.118
+  },
+  "s0785": {
+    "db": "s0785",
+    "rows": 1500000,
+    "active_part_bytes": 34253522,
+    "parts": 1,
+    "seconds": 6.002
+  },
+  "s0563": {
+    "db": "s0563",
+    "rows": 1500000,
+    "active_part_bytes": 34256466,
+    "parts": 1,
+    "seconds": 3.641
+  },
+  "s0483": {
+    "db": "s0483",
+    "rows": 1500000,
+    "active_part_bytes": 34257380,
+    "parts": 1,
+    "seconds": 7.241
+  },
+  "s0294": {
+    "db": "s0294",
+    "rows": 1500000,
+    "active_part_bytes": 34252267,
+    "parts": 1,
+    "seconds": 3.773
+  },
+  "s0571": {
+    "db": "s0571",
+    "rows": 1500000,
+    "active_part_bytes": 34256459,
+    "parts": 1,
+    "seconds": 4.569
+  },
+  "s0779": {
+    "db": "s0779",
+    "rows": 1500000,
+    "active_part_bytes": 34256740,
+    "parts": 1,
+    "seconds": 5.504
+  },
+  "s0425": {
+    "db": "s0425",
+    "rows": 1500000,
+    "active_part_bytes": 34252025,
+    "parts": 1,
+    "seconds": 5.787
+  },
+  "s0433": {
+    "db": "s0433",
+    "rows": 1500000,
+    "active_part_bytes": 34253781,
+    "parts": 1,
+    "seconds": 5.472
+  },
+  "s0802": {
+    "db": "s0802",
+    "rows": 1500000,
+    "active_part_bytes": 34252048,
+    "parts": 1,
+    "seconds": 6.451
+  },
+  "s0296": {
+    "db": "s0296",
+    "rows": 1500000,
+    "active_part_bytes": 34254162,
+    "parts": 1,
+    "seconds": 5.468
+  },
+  "s0087": {
+    "db": "s0087",
+    "rows": 20000000,
+    "active_part_bytes": 456663800,
+    "parts": 5,
+    "seconds": 39.254
+  },
+  "s0753": {
+    "db": "s0753",
+    "rows": 1500000,
+    "active_part_bytes": 34252607,
+    "parts": 1,
+    "seconds": 4.121
+  },
+  "s0863": {
+    "db": "s0863",
+    "rows": 1500000,
+    "active_part_bytes": 34252556,
+    "parts": 1,
+    "seconds": 4.148
+  },
+  "s0342": {
+    "db": "s0342",
+    "rows": 1500000,
+    "active_part_bytes": 34254503,
+    "parts": 1,
+    "seconds": 4.465
+  },
+  "s0625": {
+    "db": "s0625",
+    "rows": 1500000,
+    "active_part_bytes": 34251160,
+    "parts": 1,
+    "seconds": 6.0
+  },
+  "s0605": {
+    "db": "s0605",
+    "rows": 1500000,
+    "active_part_bytes": 34254505,
+    "parts": 1,
+    "seconds": 4.519
+  },
+  "s0166": {
+    "db": "s0166",
+    "rows": 1500000,
+    "active_part_bytes": 34252216,
+    "parts": 1,
+    "seconds": 3.268
+  },
+  "s0686": {
+    "db": "s0686",
+    "rows": 1500000,
+    "active_part_bytes": 34253052,
+    "parts": 1,
+    "seconds": 3.356
+  },
+  "s0370": {
+    "db": "s0370",
+    "rows": 1500000,
+    "active_part_bytes": 34253623,
+    "parts": 1,
+    "seconds": 8.02
+  },
+  "s0589": {
+    "db": "s0589",
+    "rows": 1500000,
+    "active_part_bytes": 34260936,
+    "parts": 1,
+    "seconds": 8.15
+  },
+  "s0773": {
+    "db": "s0773",
+    "rows": 1500000,
+    "active_part_bytes": 34255404,
+    "parts": 1,
+    "seconds": 9.133
+  },
+  "s0975": {
+    "db": "s0975",
+    "rows": 1500000,
+    "active_part_bytes": 34253475,
+    "parts": 1,
+    "seconds": 9.284
+  },
+  "s0792": {
+    "db": "s0792",
+    "rows": 1500000,
+    "active_part_bytes": 34256483,
+    "parts": 1,
+    "seconds": 7.984
+  },
+  "s0380": {
+    "db": "s0380",
+    "rows": 1500000,
+    "active_part_bytes": 34254603,
+    "parts": 1,
+    "seconds": 7.794
+  },
+  "s0165": {
+    "db": "s0165",
+    "rows": 1500000,
+    "active_part_bytes": 34252324,
+    "parts": 1,
+    "seconds": 3.332
+  },
+  "s0281": {
+    "db": "s0281",
+    "rows": 1500000,
+    "active_part_bytes": 34253842,
+    "parts": 1,
+    "seconds": 3.383
+  },
+  "s0155": {
+    "db": "s0155",
+    "rows": 1500000,
+    "active_part_bytes": 34257509,
+    "parts": 1,
+    "seconds": 7.805
+  },
+  "s0763": {
+    "db": "s0763",
+    "rows": 1500000,
+    "active_part_bytes": 34251307,
+    "parts": 1,
+    "seconds": 7.052
+  },
+  "s0153": {
+    "db": "s0153",
+    "rows": 1500000,
+    "active_part_bytes": 34252365,
+    "parts": 1,
+    "seconds": 7.082
+  },
+  "s0924": {
+    "db": "s0924",
+    "rows": 1500000,
+    "active_part_bytes": 34254092,
+    "parts": 1,
+    "seconds": 4.759
+  },
+  "s0463": {
+    "db": "s0463",
+    "rows": 1500000,
+    "active_part_bytes": 34256330,
+    "parts": 1,
+    "seconds": 6.969
+  },
+  "s0210": {
+    "db": "s0210",
+    "rows": 1500000,
+    "active_part_bytes": 34253507,
+    "parts": 1,
+    "seconds": 4.878
+  },
+  "s0408": {
+    "db": "s0408",
+    "rows": 1500000,
+    "active_part_bytes": 34251714,
+    "parts": 1,
+    "seconds": 4.588
+  },
+  "s0005": {
+    "db": "s0005",
+    "rows": 100000000,
+    "active_part_bytes": 2283353665,
+    "parts": 25,
+    "seconds": 141.2
+  },
+  "s0734": {
+    "db": "s0734",
+    "rows": 1500000,
+    "active_part_bytes": 34257280,
+    "parts": 1,
+    "seconds": 4.509
+  },
+  "s0947": {
+    "db": "s0947",
+    "rows": 1500000,
+    "active_part_bytes": 34257288,
+    "parts": 1,
+    "seconds": 4.641
+  },
+  "s0601": {
+    "db": "s0601",
+    "rows": 1500000,
+    "active_part_bytes": 34254170,
+    "parts": 1,
+    "seconds": 3.886
+  },
+  "s0264": {
+    "db": "s0264",
+    "rows": 1500000,
+    "active_part_bytes": 34260257,
+    "parts": 1,
+    "seconds": 3.504
+  },
+  "s0317": {
+    "db": "s0317",
+    "rows": 1500000,
+    "active_part_bytes": 34254306,
+    "parts": 1,
+    "seconds": 5.939
+  },
+  "s0548": {
+    "db": "s0548",
+    "rows": 1500000,
+    "active_part_bytes": 34258670,
+    "parts": 1,
+    "seconds": 2.858
+  },
+  "s0948": {
+    "db": "s0948",
+    "rows": 1500000,
+    "active_part_bytes": 34256468,
+    "parts": 1,
+    "seconds": 6.25
+  },
+  "s0403": {
+    "db": "s0403",
+    "rows": 1500000,
+    "active_part_bytes": 34262078,
+    "parts": 1,
+    "seconds": 6.89
+  },
+  "s0597": {
+    "db": "s0597",
+    "rows": 1500000,
+    "active_part_bytes": 34250971,
+    "parts": 1,
+    "seconds": 3.449
+  },
+  "s0506": {
+    "db": "s0506",
+    "rows": 1500000,
+    "active_part_bytes": 34256903,
+    "parts": 1,
+    "seconds": 3.173
+  },
+  "s0386": {
+    "db": "s0386",
+    "rows": 1500000,
+    "active_part_bytes": 34256190,
+    "parts": 1,
+    "seconds": 7.83
+  },
+  "s0108": {
+    "db": "s0108",
+    "rows": 1500000,
+    "active_part_bytes": 34252524,
+    "parts": 1,
+    "seconds": 8.317
+  },
+  "s0854": {
+    "db": "s0854",
+    "rows": 1500000,
+    "active_part_bytes": 34256026,
+    "parts": 1,
+    "seconds": 7.104
+  },
+  "s0782": {
+    "db": "s0782",
+    "rows": 1500000,
+    "active_part_bytes": 34255094,
+    "parts": 1,
+    "seconds": 6.058
+  },
+  "s0743": {
+    "db": "s0743",
+    "rows": 1500000,
+    "active_part_bytes": 34255895,
+    "parts": 1,
+    "seconds": 4.02
+  },
+  "s0768": {
+    "db": "s0768",
+    "rows": 1500000,
+    "active_part_bytes": 34254802,
+    "parts": 1,
+    "seconds": 3.86
+  },
+  "s0533": {
+    "db": "s0533",
+    "rows": 1500000,
+    "active_part_bytes": 34252791,
+    "parts": 1,
+    "seconds": 6.443
+  },
+  "s0809": {
+    "db": "s0809",
+    "rows": 1500000,
+    "active_part_bytes": 34260024,
+    "parts": 1,
+    "seconds": 5.83
+  },
+  "s0570": {
+    "db": "s0570",
+    "rows": 1500000,
+    "active_part_bytes": 34253538,
+    "parts": 1,
+    "seconds": 4.153
+  },
+  "s0647": {
+    "db": "s0647",
+    "rows": 1500000,
+    "active_part_bytes": 34257428,
+    "parts": 1,
+    "seconds": 5.251
+  },
+  "s0421": {
+    "db": "s0421",
+    "rows": 1500000,
+    "active_part_bytes": 34256556,
+    "parts": 1,
+    "seconds": 4.112
+  },
+  "s0690": {
+    "db": "s0690",
+    "rows": 1500000,
+    "active_part_bytes": 34252515,
+    "parts": 1,
+    "seconds": 3.74
+  },
+  "s0745": {
+    "db": "s0745",
+    "rows": 1500000,
+    "active_part_bytes": 34253625,
+    "parts": 1,
+    "seconds": 3.413
+  },
+  "s0523": {
+    "db": "s0523",
+    "rows": 1500000,
+    "active_part_bytes": 34254749,
+    "parts": 1,
+    "seconds": 6.682
+  },
+  "s0897": {
+    "db": "s0897",
+    "rows": 1500000,
+    "active_part_bytes": 34251177,
+    "parts": 1,
+    "seconds": 3.257
+  },
+  "s0164": {
+    "db": "s0164",
+    "rows": 1500000,
+    "active_part_bytes": 34254624,
+    "parts": 1,
+    "seconds": 3.079
+  },
+  "s0526": {
+    "db": "s0526",
+    "rows": 1500000,
+    "active_part_bytes": 34257350,
+    "parts": 1,
+    "seconds": 7.068
+  },
+  "s0143": {
+    "db": "s0143",
+    "rows": 1500000,
+    "active_part_bytes": 34257205,
+    "parts": 1,
+    "seconds": 7.606
+  },
+  "s0247": {
+    "db": "s0247",
+    "rows": 1500000,
+    "active_part_bytes": 34252336,
+    "parts": 1,
+    "seconds": 8.77
+  },
+  "s0376": {
+    "db": "s0376",
+    "rows": 1500000,
+    "active_part_bytes": 34252268,
+    "parts": 1,
+    "seconds": 8.106
+  },
+  "s0426": {
+    "db": "s0426",
+    "rows": 1500000,
+    "active_part_bytes": 34254621,
+    "parts": 1,
+    "seconds": 3.267
+  },
+  "s0347": {
+    "db": "s0347",
+    "rows": 1500000,
+    "active_part_bytes": 34258417,
+    "parts": 1,
+    "seconds": 3.009
+  },
+  "s0372": {
+    "db": "s0372",
+    "rows": 1500000,
+    "active_part_bytes": 34252105,
+    "parts": 1,
+    "seconds": 8.16
+  },
+  "s0369": {
+    "db": "s0369",
+    "rows": 1500000,
+    "active_part_bytes": 34256210,
+    "parts": 1,
+    "seconds": 2.976
+  },
+  "s0821": {
+    "db": "s0821",
+    "rows": 1500000,
+    "active_part_bytes": 34259238,
+    "parts": 1,
+    "seconds": 8.16
+  },
+  "s0364": {
+    "db": "s0364",
+    "rows": 1500000,
+    "active_part_bytes": 34254628,
+    "parts": 1,
+    "seconds": 8.265
+  },
+  "s0588": {
+    "db": "s0588",
+    "rows": 1500000,
+    "active_part_bytes": 34253496,
+    "parts": 1,
+    "seconds": 9.635
+  },
+  "s0627": {
+    "db": "s0627",
+    "rows": 1500000,
+    "active_part_bytes": 34256909,
+    "parts": 1,
+    "seconds": 8.866
+  },
+  "s0509": {
+    "db": "s0509",
+    "rows": 1500000,
+    "active_part_bytes": 34251711,
+    "parts": 1,
+    "seconds": 8.708
+  },
+  "s0375": {
+    "db": "s0375",
+    "rows": 1500000,
+    "active_part_bytes": 34250402,
+    "parts": 1,
+    "seconds": 8.502
+  },
+  "s0150": {
+    "db": "s0150",
+    "rows": 1500000,
+    "active_part_bytes": 34255980,
+    "parts": 1,
+    "seconds": 7.637
+  },
+  "s0920": {
+    "db": "s0920",
+    "rows": 1500000,
+    "active_part_bytes": 34253914,
+    "parts": 1,
+    "seconds": 3.328
+  },
+  "s0516": {
+    "db": "s0516",
+    "rows": 1500000,
+    "active_part_bytes": 34254310,
+    "parts": 1,
+    "seconds": 3.261
+  },
+  "s0310": {
+    "db": "s0310",
+    "rows": 1500000,
+    "active_part_bytes": 34251886,
+    "parts": 1,
+    "seconds": 7.099
+  },
+  "s0500": {
+    "db": "s0500",
+    "rows": 1500000,
+    "active_part_bytes": 34253150,
+    "parts": 1,
+    "seconds": 3.038
+  },
+  "s0544": {
+    "db": "s0544",
+    "rows": 1500000,
+    "active_part_bytes": 34254168,
+    "parts": 1,
+    "seconds": 7.306
+  },
+  "s0462": {
+    "db": "s0462",
+    "rows": 1500000,
+    "active_part_bytes": 34253346,
+    "parts": 1,
+    "seconds": 8.719
+  },
+  "s0787": {
+    "db": "s0787",
+    "rows": 1500000,
+    "active_part_bytes": 34257220,
+    "parts": 1,
+    "seconds": 8.434
+  },
+  "s0667": {
+    "db": "s0667",
+    "rows": 1500000,
+    "active_part_bytes": 34251447,
+    "parts": 1,
+    "seconds": 2.925
+  },
+  "s0654": {
+    "db": "s0654",
+    "rows": 1500000,
+    "active_part_bytes": 34252338,
+    "parts": 1,
+    "seconds": 8.536
+  },
+  "s0790": {
+    "db": "s0790",
+    "rows": 1500000,
+    "active_part_bytes": 34254652,
+    "parts": 1,
+    "seconds": 8.882
+  },
+  "s0135": {
+    "db": "s0135",
+    "rows": 1500000,
+    "active_part_bytes": 34257122,
+    "parts": 1,
+    "seconds": 7.857
+  },
+  "s0283": {
+    "db": "s0283",
+    "rows": 1500000,
+    "active_part_bytes": 34251021,
+    "parts": 1,
+    "seconds": 3.112
+  },
+  "s0774": {
+    "db": "s0774",
+    "rows": 1500000,
+    "active_part_bytes": 34252242,
+    "parts": 1,
+    "seconds": 7.713
+  },
+  "s0202": {
+    "db": "s0202",
+    "rows": 1500000,
+    "active_part_bytes": 34253835,
+    "parts": 1,
+    "seconds": 3.208
+  },
+  "s0960": {
+    "db": "s0960",
+    "rows": 1500000,
+    "active_part_bytes": 34254660,
+    "parts": 1,
+    "seconds": 7.906
+  },
+  "s0012": {
+    "db": "s0012",
+    "rows": 20000000,
+    "active_part_bytes": 456661515,
+    "parts": 5,
+    "seconds": 47.288
+  },
+  "s0874": {
+    "db": "s0874",
+    "rows": 1500000,
+    "active_part_bytes": 34254125,
+    "parts": 1,
+    "seconds": 3.877
+  },
+  "s0028": {
+    "db": "s0028",
+    "rows": 20000000,
+    "active_part_bytes": 456668369,
+    "parts": 5,
+    "seconds": 46.948
+  },
+  "s0017": {
+    "db": "s0017",
+    "rows": 20000000,
+    "active_part_bytes": 456670572,
+    "parts": 5,
+    "seconds": 44.512
+  },
+  "s0452": {
+    "db": "s0452",
+    "rows": 1500000,
+    "active_part_bytes": 34255636,
+    "parts": 1,
+    "seconds": 4.355
+  },
+  "s0521": {
+    "db": "s0521",
+    "rows": 1500000,
+    "active_part_bytes": 34249695,
+    "parts": 1,
+    "seconds": 6.842
+  },
+  "s0423": {
+    "db": "s0423",
+    "rows": 1500000,
+    "active_part_bytes": 34254047,
+    "parts": 1,
+    "seconds": 4.738
+  },
+  "s0884": {
+    "db": "s0884",
+    "rows": 1500000,
+    "active_part_bytes": 34255107,
+    "parts": 1,
+    "seconds": 5.098
+  },
+  "s0591": {
+    "db": "s0591",
+    "rows": 1500000,
+    "active_part_bytes": 34255140,
+    "parts": 1,
+    "seconds": 5.453
+  },
+  "s0182": {
+    "db": "s0182",
+    "rows": 1500000,
+    "active_part_bytes": 34252411,
+    "parts": 1,
+    "seconds": 4.98
+  },
+  "s0689": {
+    "db": "s0689",
+    "rows": 1500000,
+    "active_part_bytes": 34259759,
+    "parts": 1,
+    "seconds": 4.564
+  },
+  "s0585": {
+    "db": "s0585",
+    "rows": 1500000,
+    "active_part_bytes": 34253083,
+    "parts": 1,
+    "seconds": 4.374
+  },
+  "s0471": {
+    "db": "s0471",
+    "rows": 1500000,
+    "active_part_bytes": 34249986,
+    "parts": 1,
+    "seconds": 5.956
+  },
+  "s0277": {
+    "db": "s0277",
+    "rows": 1500000,
+    "active_part_bytes": 34252833,
+    "parts": 1,
+    "seconds": 3.45
+  },
+  "s0584": {
+    "db": "s0584",
+    "rows": 1500000,
+    "active_part_bytes": 34256706,
+    "parts": 1,
+    "seconds": 3.868
+  },
+  "s0252": {
+    "db": "s0252",
+    "rows": 1500000,
+    "active_part_bytes": 34253256,
+    "parts": 1,
+    "seconds": 6.257
+  },
+  "s0239": {
+    "db": "s0239",
+    "rows": 1500000,
+    "active_part_bytes": 34253425,
+    "parts": 1,
+    "seconds": 3.944
+  },
+  "s0830": {
+    "db": "s0830",
+    "rows": 1500000,
+    "active_part_bytes": 34249261,
+    "parts": 1,
+    "seconds": 6.585
+  },
+  "s0109": {
+    "db": "s0109",
+    "rows": 1500000,
+    "active_part_bytes": 34254451,
+    "parts": 1,
+    "seconds": 6.745
+  },
+  "s0718": {
+    "db": "s0718",
+    "rows": 1500000,
+    "active_part_bytes": 34251185,
+    "parts": 1,
+    "seconds": 3.383
+  },
+  "s0739": {
+    "db": "s0739",
+    "rows": 1500000,
+    "active_part_bytes": 34252596,
+    "parts": 1,
+    "seconds": 6.645
+  },
+  "s0824": {
+    "db": "s0824",
+    "rows": 1500000,
+    "active_part_bytes": 34252130,
+    "parts": 1,
+    "seconds": 4.583
+  },
+  "s0494": {
+    "db": "s0494",
+    "rows": 1500000,
+    "active_part_bytes": 34251723,
+    "parts": 1,
+    "seconds": 4.051
+  },
+  "s0167": {
+    "db": "s0167",
+    "rows": 1500000,
+    "active_part_bytes": 34251612,
+    "parts": 1,
+    "seconds": 5.496
+  },
+  "s0880": {
+    "db": "s0880",
+    "rows": 1500000,
+    "active_part_bytes": 34258435,
+    "parts": 1,
+    "seconds": 5.461
+  },
+  "s0453": {
+    "db": "s0453",
+    "rows": 1500000,
+    "active_part_bytes": 34259932,
+    "parts": 1,
+    "seconds": 5.767
+  },
+  "s0456": {
+    "db": "s0456",
+    "rows": 1500000,
+    "active_part_bytes": 34252170,
+    "parts": 1,
+    "seconds": 4.489
+  },
+  "s0229": {
+    "db": "s0229",
+    "rows": 1500000,
+    "active_part_bytes": 34254721,
+    "parts": 1,
+    "seconds": 3.935
+  },
+  "s0958": {
+    "db": "s0958",
+    "rows": 1500000,
+    "active_part_bytes": 34251767,
+    "parts": 1,
+    "seconds": 4.964
+  },
+  "s0111": {
+    "db": "s0111",
+    "rows": 1500000,
+    "active_part_bytes": 34252980,
+    "parts": 1,
+    "seconds": 3.546
+  },
+  "s0306": {
+    "db": "s0306",
+    "rows": 1500000,
+    "active_part_bytes": 34255602,
+    "parts": 1,
+    "seconds": 5.92
+  },
+  "s0873": {
+    "db": "s0873",
+    "rows": 1500000,
+    "active_part_bytes": 34252737,
+    "parts": 1,
+    "seconds": 3.551
+  },
+  "s0458": {
+    "db": "s0458",
+    "rows": 1500000,
+    "active_part_bytes": 34255660,
+    "parts": 1,
+    "seconds": 6.043
+  },
+  "s0603": {
+    "db": "s0603",
+    "rows": 1500000,
+    "active_part_bytes": 34251770,
+    "parts": 1,
+    "seconds": 4.274
+  },
+  "s0634": {
+    "db": "s0634",
+    "rows": 1500000,
+    "active_part_bytes": 34253899,
+    "parts": 1,
+    "seconds": 4.79
+  },
+  "s0510": {
+    "db": "s0510",
+    "rows": 1500000,
+    "active_part_bytes": 34256881,
+    "parts": 1,
+    "seconds": 4.749
+  },
+  "s0840": {
+    "db": "s0840",
+    "rows": 1500000,
+    "active_part_bytes": 34254955,
+    "parts": 1,
+    "seconds": 6.095
+  },
+  "s0140": {
+    "db": "s0140",
+    "rows": 1500000,
+    "active_part_bytes": 34255252,
+    "parts": 1,
+    "seconds": 6.401
+  },
+  "s0580": {
+    "db": "s0580",
+    "rows": 1500000,
+    "active_part_bytes": 34248786,
+    "parts": 1,
+    "seconds": 3.763
+  },
+  "s0079": {
+    "db": "s0079",
+    "rows": 20000000,
+    "active_part_bytes": 456672615,
+    "parts": 5,
+    "seconds": 22.891
+  },
+  "s0360": {
+    "db": "s0360",
+    "rows": 1500000,
+    "active_part_bytes": 34250158,
+    "parts": 1,
+    "seconds": 6.62
+  },
+  "s0565": {
+    "db": "s0565",
+    "rows": 1500000,
+    "active_part_bytes": 34258333,
+    "parts": 1,
+    "seconds": 4.544
+  },
+  "s0309": {
+    "db": "s0309",
+    "rows": 1500000,
+    "active_part_bytes": 34248474,
+    "parts": 1,
+    "seconds": 4.345
+  },
+  "s0112": {
+    "db": "s0112",
+    "rows": 1500000,
+    "active_part_bytes": 34257948,
+    "parts": 1,
+    "seconds": 3.939
+  },
+  "s0869": {
+    "db": "s0869",
+    "rows": 1500000,
+    "active_part_bytes": 34256959,
+    "parts": 1,
+    "seconds": 6.621
+  },
+  "s0273": {
+    "db": "s0273",
+    "rows": 1500000,
+    "active_part_bytes": 34253953,
+    "parts": 1,
+    "seconds": 3.909
+  },
+  "s0378": {
+    "db": "s0378",
+    "rows": 1500000,
+    "active_part_bytes": 34252966,
+    "parts": 1,
+    "seconds": 3.828
+  },
+  "s0479": {
+    "db": "s0479",
+    "rows": 1500000,
+    "active_part_bytes": 34252314,
+    "parts": 1,
+    "seconds": 4.507
+  },
+  "s0146": {
+    "db": "s0146",
+    "rows": 1500000,
+    "active_part_bytes": 34252360,
+    "parts": 1,
+    "seconds": 7.147
+  },
+  "s0963": {
+    "db": "s0963",
+    "rows": 1500000,
+    "active_part_bytes": 34254259,
+    "parts": 1,
+    "seconds": 6.183
+  },
+  "s0081": {
+    "db": "s0081",
+    "rows": 20000000,
+    "active_part_bytes": 456658925,
+    "parts": 5,
+    "seconds": 31.1
+  },
+  "s0666": {
+    "db": "s0666",
+    "rows": 1500000,
+    "active_part_bytes": 34253981,
+    "parts": 1,
+    "seconds": 5.022
+  },
+  "s0504": {
+    "db": "s0504",
+    "rows": 1500000,
+    "active_part_bytes": 34254870,
+    "parts": 1,
+    "seconds": 4.725
+  },
+  "s0979": {
+    "db": "s0979",
+    "rows": 1500000,
+    "active_part_bytes": 34254511,
+    "parts": 1,
+    "seconds": 4.823
+  },
+  "s0815": {
+    "db": "s0815",
+    "rows": 1500000,
+    "active_part_bytes": 34251215,
+    "parts": 1,
+    "seconds": 4.808
+  },
+  "s0741": {
+    "db": "s0741",
+    "rows": 1500000,
+    "active_part_bytes": 34255855,
+    "parts": 1,
+    "seconds": 4.602
+  },
+  "s0740": {
+    "db": "s0740",
+    "rows": 1500000,
+    "active_part_bytes": 34252747,
+    "parts": 1,
+    "seconds": 3.978
+  },
+  "s0195": {
+    "db": "s0195",
+    "rows": 1500000,
+    "active_part_bytes": 34256878,
+    "parts": 1,
+    "seconds": 3.705
+  },
+  "s0940": {
+    "db": "s0940",
+    "rows": 1500000,
+    "active_part_bytes": 34259805,
+    "parts": 1,
+    "seconds": 3.546
+  },
+  "s0959": {
+    "db": "s0959",
+    "rows": 1500000,
+    "active_part_bytes": 34254174,
+    "parts": 1,
+    "seconds": 7.543
+  },
+  "s0713": {
+    "db": "s0713",
+    "rows": 1500000,
+    "active_part_bytes": 34256410,
+    "parts": 1,
+    "seconds": 7.839
+  },
+  "s0508": {
+    "db": "s0508",
+    "rows": 1500000,
+    "active_part_bytes": 34258267,
+    "parts": 1,
+    "seconds": 7.384
+  },
+  "s0496": {
+    "db": "s0496",
+    "rows": 1500000,
+    "active_part_bytes": 34252626,
+    "parts": 1,
+    "seconds": 8.598
+  },
+  "s0406": {
+    "db": "s0406",
+    "rows": 1500000,
+    "active_part_bytes": 34255369,
+    "parts": 1,
+    "seconds": 9.29
+  },
+  "s0122": {
+    "db": "s0122",
+    "rows": 1500000,
+    "active_part_bytes": 34254076,
+    "parts": 1,
+    "seconds": 10.234
+  },
+  "s0363": {
+    "db": "s0363",
+    "rows": 1500000,
+    "active_part_bytes": 34251688,
+    "parts": 1,
+    "seconds": 8.703
+  },
+  "s0389": {
+    "db": "s0389",
+    "rows": 1500000,
+    "active_part_bytes": 34255335,
+    "parts": 1,
+    "seconds": 3.333
+  },
+  "s0657": {
+    "db": "s0657",
+    "rows": 1500000,
+    "active_part_bytes": 34249486,
+    "parts": 1,
+    "seconds": 7.882
+  },
+  "s0600": {
+    "db": "s0600",
+    "rows": 1500000,
+    "active_part_bytes": 34251759,
+    "parts": 1,
+    "seconds": 3.17
+  },
+  "s0807": {
+    "db": "s0807",
+    "rows": 1500000,
+    "active_part_bytes": 34252468,
+    "parts": 1,
+    "seconds": 3.31
+  },
+  "s0765": {
+    "db": "s0765",
+    "rows": 1500000,
+    "active_part_bytes": 34254930,
+    "parts": 1,
+    "seconds": 7.59
+  },
+  "s0769": {
+    "db": "s0769",
+    "rows": 1500000,
+    "active_part_bytes": 34252565,
+    "parts": 1,
+    "seconds": 3.407
+  },
+  "s0799": {
+    "db": "s0799",
+    "rows": 1500000,
+    "active_part_bytes": 34252401,
+    "parts": 1,
+    "seconds": 3.018
+  },
+  "s0071": {
+    "db": "s0071",
+    "rows": 20000000,
+    "active_part_bytes": 456651916,
+    "parts": 5,
+    "seconds": 43.498
+  },
+  "s0801": {
+    "db": "s0801",
+    "rows": 1500000,
+    "active_part_bytes": 34256746,
+    "parts": 1,
+    "seconds": 3.027
+  },
+  "s0480": {
+    "db": "s0480",
+    "rows": 1500000,
+    "active_part_bytes": 34255616,
+    "parts": 1,
+    "seconds": 9.727
+  },
+  "s0215": {
+    "db": "s0215",
+    "rows": 1500000,
+    "active_part_bytes": 34250153,
+    "parts": 1,
+    "seconds": 3.027
+  },
+  "s0086": {
+    "db": "s0086",
+    "rows": 20000000,
+    "active_part_bytes": 456681300,
+    "parts": 5,
+    "seconds": 50.529
+  },
+  "s0328": {
+    "db": "s0328",
+    "rows": 1500000,
+    "active_part_bytes": 34252740,
+    "parts": 1,
+    "seconds": 9.088
+  },
+  "s0062": {
+    "db": "s0062",
+    "rows": 20000000,
+    "active_part_bytes": 456660902,
+    "parts": 5,
+    "seconds": 46.274
+  },
+  "s0074": {
+    "db": "s0074",
+    "rows": 20000000,
+    "active_part_bytes": 456658483,
+    "parts": 5,
+    "seconds": 51.15
+  },
+  "s0623": {
+    "db": "s0623",
+    "rows": 1500000,
+    "active_part_bytes": 34252856,
+    "parts": 1,
+    "seconds": 10.167
+  },
+  "s0430": {
+    "db": "s0430",
+    "rows": 1500000,
+    "active_part_bytes": 34251842,
+    "parts": 1,
+    "seconds": 3.049
+  },
+  "s0621": {
+    "db": "s0621",
+    "rows": 1500000,
+    "active_part_bytes": 34257007,
+    "parts": 1,
+    "seconds": 7.467
+  },
+  "s0517": {
+    "db": "s0517",
+    "rows": 1500000,
+    "active_part_bytes": 34254784,
+    "parts": 1,
+    "seconds": 3.758
+  },
+  "s0258": {
+    "db": "s0258",
+    "rows": 1500000,
+    "active_part_bytes": 34254858,
+    "parts": 1,
+    "seconds": 3.519
+  },
+  "s0858": {
+    "db": "s0858",
+    "rows": 1500000,
+    "active_part_bytes": 34253244,
+    "parts": 1,
+    "seconds": 3.377
+  },
+  "s0097": {
+    "db": "s0097",
+    "rows": 20000000,
+    "active_part_bytes": 456662924,
+    "parts": 5,
+    "seconds": 50.538
+  },
+  "s0014": {
+    "db": "s0014",
+    "rows": 20000000,
+    "active_part_bytes": 456670258,
+    "parts": 5,
+    "seconds": 51.94
+  },
+  "s0238": {
+    "db": "s0238",
+    "rows": 1500000,
+    "active_part_bytes": 34254648,
+    "parts": 1,
+    "seconds": 3.551
+  },
+  "s0614": {
+    "db": "s0614",
+    "rows": 1500000,
+    "active_part_bytes": 34247664,
+    "parts": 1,
+    "seconds": 3.512
+  },
+  "s0191": {
+    "db": "s0191",
+    "rows": 1500000,
+    "active_part_bytes": 34254748,
+    "parts": 1,
+    "seconds": 3.571
+  },
+  "s0226": {
+    "db": "s0226",
+    "rows": 1500000,
+    "active_part_bytes": 34250561,
+    "parts": 1,
+    "seconds": 7.274
+  },
+  "s0304": {
+    "db": "s0304",
+    "rows": 1500000,
+    "active_part_bytes": 34255341,
+    "parts": 1,
+    "seconds": 6.923
+  },
+  "s0864": {
+    "db": "s0864",
+    "rows": 1500000,
+    "active_part_bytes": 34255364,
+    "parts": 1,
+    "seconds": 3.387
+  },
+  "s0316": {
+    "db": "s0316",
+    "rows": 1500000,
+    "active_part_bytes": 34254147,
+    "parts": 1,
+    "seconds": 8.586
+  },
+  "s0991": {
+    "db": "s0991",
+    "rows": 1500000,
+    "active_part_bytes": 34253570,
+    "parts": 1,
+    "seconds": 7.224
+  },
+  "s0415": {
+    "db": "s0415",
+    "rows": 1500000,
+    "active_part_bytes": 34255014,
+    "parts": 1,
+    "seconds": 7.83
+  },
+  "s0269": {
+    "db": "s0269",
+    "rows": 1500000,
+    "active_part_bytes": 34255251,
+    "parts": 1,
+    "seconds": 7.776
+  },
+  "s0485": {
+    "db": "s0485",
+    "rows": 1500000,
+    "active_part_bytes": 34253990,
+    "parts": 1,
+    "seconds": 6.075
+  },
+  "s0595": {
+    "db": "s0595",
+    "rows": 1500000,
+    "active_part_bytes": 34253921,
+    "parts": 1,
+    "seconds": 4.01
+  },
+  "s0853": {
+    "db": "s0853",
+    "rows": 1500000,
+    "active_part_bytes": 34255153,
+    "parts": 1,
+    "seconds": 5.864
+  },
+  "s0664": {
+    "db": "s0664",
+    "rows": 1500000,
+    "active_part_bytes": 34252665,
+    "parts": 1,
+    "seconds": 5.037
+  },
+  "s0282": {
+    "db": "s0282",
+    "rows": 1500000,
+    "active_part_bytes": 34257637,
+    "parts": 1,
+    "seconds": 5.266
+  },
+  "s0029": {
+    "db": "s0029",
+    "rows": 20000000,
+    "active_part_bytes": 456661934,
+    "parts": 5,
+    "seconds": 39.053
+  },
+  "s0056": {
+    "db": "s0056",
+    "rows": 20000000,
+    "active_part_bytes": 456670066,
+    "parts": 5,
+    "seconds": 20.936
+  },
+  "s0263": {
+    "db": "s0263",
+    "rows": 1500000,
+    "active_part_bytes": 34250246,
+    "parts": 1,
+    "seconds": 5.208
+  },
+  "s0333": {
+    "db": "s0333",
+    "rows": 1500000,
+    "active_part_bytes": 34252290,
+    "parts": 1,
+    "seconds": 5.341
+  },
+  "s0505": {
+    "db": "s0505",
+    "rows": 1500000,
+    "active_part_bytes": 34256531,
+    "parts": 1,
+    "seconds": 4.926
+  },
+  "s0598": {
+    "db": "s0598",
+    "rows": 1500000,
+    "active_part_bytes": 34250969,
+    "parts": 1,
+    "seconds": 5.698
+  },
+  "s0449": {
+    "db": "s0449",
+    "rows": 1500000,
+    "active_part_bytes": 34252883,
+    "parts": 1,
+    "seconds": 5.573
+  },
+  "s0757": {
+    "db": "s0757",
+    "rows": 1500000,
+    "active_part_bytes": 34249830,
+    "parts": 1,
+    "seconds": 5.137
+  },
+  "s0051": {
+    "db": "s0051",
+    "rows": 20000000,
+    "active_part_bytes": 456662534,
+    "parts": 5,
+    "seconds": 20.757
+  },
+  "s0691": {
+    "db": "s0691",
+    "rows": 1500000,
+    "active_part_bytes": 34255319,
+    "parts": 1,
+    "seconds": 4.29
+  },
+  "s0200": {
+    "db": "s0200",
+    "rows": 1500000,
+    "active_part_bytes": 34254251,
+    "parts": 1,
+    "seconds": 4.113
+  },
+  "s0796": {
+    "db": "s0796",
+    "rows": 1500000,
+    "active_part_bytes": 34252270,
+    "parts": 1,
+    "seconds": 8.589
+  },
+  "s0268": {
+    "db": "s0268",
+    "rows": 1500000,
+    "active_part_bytes": 34258683,
+    "parts": 1,
+    "seconds": 8.849
+  },
+  "s0819": {
+    "db": "s0819",
+    "rows": 1500000,
+    "active_part_bytes": 34254380,
+    "parts": 1,
+    "seconds": 8.895
+  },
+  "s0312": {
+    "db": "s0312",
+    "rows": 1500000,
+    "active_part_bytes": 34252303,
+    "parts": 1,
+    "seconds": 10.034
+  },
+  "s0913": {
+    "db": "s0913",
+    "rows": 1500000,
+    "active_part_bytes": 34254246,
+    "parts": 1,
+    "seconds": 9.31
+  },
+  "s0172": {
+    "db": "s0172",
+    "rows": 1500000,
+    "active_part_bytes": 34250249,
+    "parts": 1,
+    "seconds": 3.096
+  },
+  "s0351": {
+    "db": "s0351",
+    "rows": 1500000,
+    "active_part_bytes": 34250353,
+    "parts": 1,
+    "seconds": 3.2
+  },
+  "s0944": {
+    "db": "s0944",
+    "rows": 1500000,
+    "active_part_bytes": 34257102,
+    "parts": 1,
+    "seconds": 2.859
+  },
+  "s0237": {
+    "db": "s0237",
+    "rows": 1500000,
+    "active_part_bytes": 34254767,
+    "parts": 1,
+    "seconds": 9.197
+  },
+  "s0995": {
+    "db": "s0995",
+    "rows": 1500000,
+    "active_part_bytes": 34254843,
+    "parts": 1,
+    "seconds": 9.3
+  },
+  "s0428": {
+    "db": "s0428",
+    "rows": 1500000,
+    "active_part_bytes": 34253106,
+    "parts": 1,
+    "seconds": 8.777
+  },
+  "s0119": {
+    "db": "s0119",
+    "rows": 1500000,
+    "active_part_bytes": 34257836,
+    "parts": 1,
+    "seconds": 8.414
+  },
+  "s0398": {
+    "db": "s0398",
+    "rows": 1500000,
+    "active_part_bytes": 34252186,
+    "parts": 1,
+    "seconds": 3.919
+  },
+  "s0497": {
+    "db": "s0497",
+    "rows": 1500000,
+    "active_part_bytes": 34254893,
+    "parts": 1,
+    "seconds": 6.587
+  },
+  "s0170": {
+    "db": "s0170",
+    "rows": 1500000,
+    "active_part_bytes": 34256696,
+    "parts": 1,
+    "seconds": 3.598
+  },
+  "s0537": {
+    "db": "s0537",
+    "rows": 1500000,
+    "active_part_bytes": 34255286,
+    "parts": 1,
+    "seconds": 7.619
+  },
+  "s0169": {
+    "db": "s0169",
+    "rows": 1500000,
+    "active_part_bytes": 34256073,
+    "parts": 1,
+    "seconds": 6.817
+  },
+  "s0697": {
+    "db": "s0697",
+    "rows": 1500000,
+    "active_part_bytes": 34254961,
+    "parts": 1,
+    "seconds": 4.719
+  },
+  "s0746": {
+    "db": "s0746",
+    "rows": 1500000,
+    "active_part_bytes": 34252555,
+    "parts": 1,
+    "seconds": 4.933
+  },
+  "s0555": {
+    "db": "s0555",
+    "rows": 1500000,
+    "active_part_bytes": 34252221,
+    "parts": 1,
+    "seconds": 6.944
+  },
+  "s0138": {
+    "db": "s0138",
+    "rows": 1500000,
+    "active_part_bytes": 34250925,
+    "parts": 1,
+    "seconds": 5.537
+  },
+  "s0637": {
+    "db": "s0637",
+    "rows": 1500000,
+    "active_part_bytes": 34254597,
+    "parts": 1,
+    "seconds": 8.822
+  },
+  "s0752": {
+    "db": "s0752",
+    "rows": 1500000,
+    "active_part_bytes": 34252231,
+    "parts": 1,
+    "seconds": 4.792
+  },
+  "s0016": {
+    "db": "s0016",
+    "rows": 20000000,
+    "active_part_bytes": 456686890,
+    "parts": 5,
+    "seconds": 43.981
+  },
+  "s0057": {
+    "db": "s0057",
+    "rows": 20000000,
+    "active_part_bytes": 456683523,
+    "parts": 5,
+    "seconds": 25.506
+  },
+  "s0055": {
+    "db": "s0055",
+    "rows": 20000000,
+    "active_part_bytes": 456662176,
+    "parts": 5,
+    "seconds": 25.983
+  },
+  "s0217": {
+    "db": "s0217",
+    "rows": 1500000,
+    "active_part_bytes": 34253577,
+    "parts": 1,
+    "seconds": 2.819
+  },
+  "s0569": {
+    "db": "s0569",
+    "rows": 1500000,
+    "active_part_bytes": 34250891,
+    "parts": 1,
+    "seconds": 8.435
+  },
+  "s0147": {
+    "db": "s0147",
+    "rows": 1500000,
+    "active_part_bytes": 34249705,
+    "parts": 1,
+    "seconds": 7.908
+  },
+  "s0894": {
+    "db": "s0894",
+    "rows": 1500000,
+    "active_part_bytes": 34252255,
+    "parts": 1,
+    "seconds": 3.06
+  },
+  "s0912": {
+    "db": "s0912",
+    "rows": 1500000,
+    "active_part_bytes": 34251869,
+    "parts": 1,
+    "seconds": 9.439
+  },
+  "s0219": {
+    "db": "s0219",
+    "rows": 1500000,
+    "active_part_bytes": 34254183,
+    "parts": 1,
+    "seconds": 8.212
+  },
+  "s0825": {
+    "db": "s0825",
+    "rows": 1500000,
+    "active_part_bytes": 34256026,
+    "parts": 1,
+    "seconds": 7.351
+  },
+  "s0538": {
+    "db": "s0538",
+    "rows": 1500000,
+    "active_part_bytes": 34257658,
+    "parts": 1,
+    "seconds": 3.288
+  },
+  "s0881": {
+    "db": "s0881",
+    "rows": 1500000,
+    "active_part_bytes": 34257166,
+    "parts": 1,
+    "seconds": 4.015
+  },
+  "s0907": {
+    "db": "s0907",
+    "rows": 1500000,
+    "active_part_bytes": 34258945,
+    "parts": 1,
+    "seconds": 7.229
+  },
+  "s0512": {
+    "db": "s0512",
+    "rows": 1500000,
+    "active_part_bytes": 34251244,
+    "parts": 1,
+    "seconds": 3.682
+  },
+  "s0673": {
+    "db": "s0673",
+    "rows": 1500000,
+    "active_part_bytes": 34251546,
+    "parts": 1,
+    "seconds": 3.309
+  },
+  "s0446": {
+    "db": "s0446",
+    "rows": 1500000,
+    "active_part_bytes": 34250936,
+    "parts": 1,
+    "seconds": 3.393
+  },
+  "s0788": {
+    "db": "s0788",
+    "rows": 1500000,
+    "active_part_bytes": 34250576,
+    "parts": 1,
+    "seconds": 3.202
+  },
+  "s0902": {
+    "db": "s0902",
+    "rows": 1500000,
+    "active_part_bytes": 34252502,
+    "parts": 1,
+    "seconds": 7.538
+  },
+  "s0925": {
+    "db": "s0925",
+    "rows": 1500000,
+    "active_part_bytes": 34251154,
+    "parts": 1,
+    "seconds": 3.167
+  },
+  "s0482": {
+    "db": "s0482",
+    "rows": 1500000,
+    "active_part_bytes": 34253548,
+    "parts": 1,
+    "seconds": 8.426
+  },
+  "s0332": {
+    "db": "s0332",
+    "rows": 1500000,
+    "active_part_bytes": 34253622,
+    "parts": 1,
+    "seconds": 3.243
+  },
+  "s0039": {
+    "db": "s0039",
+    "rows": 20000000,
+    "active_part_bytes": 456672074,
+    "parts": 5,
+    "seconds": 39.824
+  },
+  "s0288": {
+    "db": "s0288",
+    "rows": 1500000,
+    "active_part_bytes": 34255805,
+    "parts": 1,
+    "seconds": 10.705
+  },
+  "s0832": {
+    "db": "s0832",
+    "rows": 1500000,
+    "active_part_bytes": 34256726,
+    "parts": 1,
+    "seconds": 9.57
+  },
+  "s0002": {
+    "db": "s0002",
+    "rows": 100000000,
+    "active_part_bytes": 2283324248,
+    "parts": 25,
+    "seconds": 162.451
+  },
+  "s0976": {
+    "db": "s0976",
+    "rows": 1500000,
+    "active_part_bytes": 34255991,
+    "parts": 1,
+    "seconds": 8.924
+  },
+  "s0407": {
+    "db": "s0407",
+    "rows": 1500000,
+    "active_part_bytes": 34252824,
+    "parts": 1,
+    "seconds": 8.893
+  },
+  "s0860": {
+    "db": "s0860",
+    "rows": 1500000,
+    "active_part_bytes": 34252402,
+    "parts": 1,
+    "seconds": 4.206
+  },
+  "s0962": {
+    "db": "s0962",
+    "rows": 1500000,
+    "active_part_bytes": 34253685,
+    "parts": 1,
+    "seconds": 7.155
+  },
+  "s0706": {
+    "db": "s0706",
+    "rows": 1500000,
+    "active_part_bytes": 34253930,
+    "parts": 1,
+    "seconds": 5.349
+  },
+  "s0159": {
+    "db": "s0159",
+    "rows": 1500000,
+    "active_part_bytes": 34252869,
+    "parts": 1,
+    "seconds": 4.968
+  },
+  "s0750": {
+    "db": "s0750",
+    "rows": 1500000,
+    "active_part_bytes": 34254996,
+    "parts": 1,
+    "seconds": 4.637
+  },
+  "s0670": {
+    "db": "s0670",
+    "rows": 1500000,
+    "active_part_bytes": 34252236,
+    "parts": 1,
+    "seconds": 4.41
+  },
+  "s0528": {
+    "db": "s0528",
+    "rows": 1500000,
+    "active_part_bytes": 34249423,
+    "parts": 1,
+    "seconds": 4.409
+  },
+  "s0879": {
+    "db": "s0879",
+    "rows": 1500000,
+    "active_part_bytes": 34253588,
+    "parts": 1,
+    "seconds": 5.48
+  },
+  "s0324": {
+    "db": "s0324",
+    "rows": 1500000,
+    "active_part_bytes": 34254880,
+    "parts": 1,
+    "seconds": 3.777
+  },
+  "s0717": {
+    "db": "s0717",
+    "rows": 1500000,
+    "active_part_bytes": 34251134,
+    "parts": 1,
+    "seconds": 6.536
+  },
+  "s0982": {
+    "db": "s0982",
+    "rows": 1500000,
+    "active_part_bytes": 34250705,
+    "parts": 1,
+    "seconds": 6.277
+  },
+  "s0513": {
+    "db": "s0513",
+    "rows": 1500000,
+    "active_part_bytes": 34249468,
+    "parts": 1,
+    "seconds": 4.144
+  },
+  "s0412": {
+    "db": "s0412",
+    "rows": 1500000,
+    "active_part_bytes": 34253801,
+    "parts": 1,
+    "seconds": 6.862
+  },
+  "s0025": {
+    "db": "s0025",
+    "rows": 20000000,
+    "active_part_bytes": 456676987,
+    "parts": 5,
+    "seconds": 20.697
+  },
+  "s0396": {
+    "db": "s0396",
+    "rows": 1500000,
+    "active_part_bytes": 34249851,
+    "parts": 1,
+    "seconds": 7.556
+  },
+  "s0149": {
+    "db": "s0149",
+    "rows": 1500000,
+    "active_part_bytes": 34251664,
+    "parts": 1,
+    "seconds": 3.739
+  },
+  "s0900": {
+    "db": "s0900",
+    "rows": 1500000,
+    "active_part_bytes": 34256298,
+    "parts": 1,
+    "seconds": 6.967
+  },
+  "s0068": {
+    "db": "s0068",
+    "rows": 20000000,
+    "active_part_bytes": 456660967,
+    "parts": 5,
+    "seconds": 20.13
+  },
+  "s0240": {
+    "db": "s0240",
+    "rows": 1500000,
+    "active_part_bytes": 34251607,
+    "parts": 1,
+    "seconds": 7.032
+  },
+  "s0451": {
+    "db": "s0451",
+    "rows": 1500000,
+    "active_part_bytes": 34254051,
+    "parts": 1,
+    "seconds": 3.903
+  },
+  "s0314": {
+    "db": "s0314",
+    "rows": 1500000,
+    "active_part_bytes": 34252277,
+    "parts": 1,
+    "seconds": 7.588
+  },
+  "s0244": {
+    "db": "s0244",
+    "rows": 1500000,
+    "active_part_bytes": 34255122,
+    "parts": 1,
+    "seconds": 6.574
+  },
+  "s0212": {
+    "db": "s0212",
+    "rows": 1500000,
+    "active_part_bytes": 34250734,
+    "parts": 1,
+    "seconds": 3.736
+  },
+  "s0114": {
+    "db": "s0114",
+    "rows": 1500000,
+    "active_part_bytes": 34256073,
+    "parts": 1,
+    "seconds": 3.901
+  },
+  "s0561": {
+    "db": "s0561",
+    "rows": 1500000,
+    "active_part_bytes": 34250946,
+    "parts": 1,
+    "seconds": 3.565
+  },
+  "s0665": {
+    "db": "s0665",
+    "rows": 1500000,
+    "active_part_bytes": 34258832,
+    "parts": 1,
+    "seconds": 2.969
+  },
+  "s0405": {
+    "db": "s0405",
+    "rows": 1500000,
+    "active_part_bytes": 34260160,
+    "parts": 1,
+    "seconds": 6.494
+  },
+  "s0967": {
+    "db": "s0967",
+    "rows": 1500000,
+    "active_part_bytes": 34253537,
+    "parts": 1,
+    "seconds": 7.344
+  },
+  "s0738": {
+    "db": "s0738",
+    "rows": 1500000,
+    "active_part_bytes": 34256792,
+    "parts": 1,
+    "seconds": 7.013
+  },
+  "s0643": {
+    "db": "s0643",
+    "rows": 1500000,
+    "active_part_bytes": 34256711,
+    "parts": 1,
+    "seconds": 6.415
+  },
+  "s0330": {
+    "db": "s0330",
+    "rows": 1500000,
+    "active_part_bytes": 34255161,
+    "parts": 1,
+    "seconds": 4.922
+  },
+  "s0503": {
+    "db": "s0503",
+    "rows": 1500000,
+    "active_part_bytes": 34257171,
+    "parts": 1,
+    "seconds": 5.278
+  },
+  "s0876": {
+    "db": "s0876",
+    "rows": 1500000,
+    "active_part_bytes": 34251708,
+    "parts": 1,
+    "seconds": 5.34
+  },
+  "s0909": {
+    "db": "s0909",
+    "rows": 1500000,
+    "active_part_bytes": 34251982,
+    "parts": 1,
+    "seconds": 5.767
+  },
+  "s0998": {
+    "db": "s0998",
+    "rows": 1500000,
+    "active_part_bytes": 34250598,
+    "parts": 1,
+    "seconds": 6.443
+  },
+  "s0698": {
+    "db": "s0698",
+    "rows": 1500000,
+    "active_part_bytes": 34256300,
+    "parts": 1,
+    "seconds": 5.281
+  },
+  "s0861": {
+    "db": "s0861",
+    "rows": 1500000,
+    "active_part_bytes": 34255298,
+    "parts": 1,
+    "seconds": 4.677
+  },
+  "s0624": {
+    "db": "s0624",
+    "rows": 1500000,
+    "active_part_bytes": 34247838,
+    "parts": 1,
+    "seconds": 5.089
+  },
+  "s0173": {
+    "db": "s0173",
+    "rows": 1500000,
+    "active_part_bytes": 34253823,
+    "parts": 1,
+    "seconds": 4.615
+  },
+  "s0299": {
+    "db": "s0299",
+    "rows": 1500000,
+    "active_part_bytes": 34252276,
+    "parts": 1,
+    "seconds": 6.001
+  },
+  "s0168": {
+    "db": "s0168",
+    "rows": 1500000,
+    "active_part_bytes": 34258313,
+    "parts": 1,
+    "seconds": 5.881
+  },
+  "s0917": {
+    "db": "s0917",
+    "rows": 1500000,
+    "active_part_bytes": 34251285,
+    "parts": 1,
+    "seconds": 7.774
+  },
+  "s0300": {
+    "db": "s0300",
+    "rows": 1500000,
+    "active_part_bytes": 34257329,
+    "parts": 1,
+    "seconds": 7.728
+  },
+  "s0024": {
+    "db": "s0024",
+    "rows": 20000000,
+    "active_part_bytes": 456654983,
+    "parts": 5,
+    "seconds": 30.155
+  },
+  "s0022": {
+    "db": "s0022",
+    "rows": 20000000,
+    "active_part_bytes": 456665614,
+    "parts": 5,
+    "seconds": 26.752
+  },
+  "s0069": {
+    "db": "s0069",
+    "rows": 20000000,
+    "active_part_bytes": 456649845,
+    "parts": 5,
+    "seconds": 24.459
+  },
+  "s0978": {
+    "db": "s0978",
+    "rows": 1500000,
+    "active_part_bytes": 34257403,
+    "parts": 1,
+    "seconds": 5.627
+  },
+  "s0828": {
+    "db": "s0828",
+    "rows": 1500000,
+    "active_part_bytes": 34253457,
+    "parts": 1,
+    "seconds": 3.986
+  },
+  "s0850": {
+    "db": "s0850",
+    "rows": 1500000,
+    "active_part_bytes": 34254876,
+    "parts": 1,
+    "seconds": 7.228
+  },
+  "s0712": {
+    "db": "s0712",
+    "rows": 1500000,
+    "active_part_bytes": 34256219,
+    "parts": 1,
+    "seconds": 7.318
+  },
+  "s0626": {
+    "db": "s0626",
+    "rows": 1500000,
+    "active_part_bytes": 34257904,
+    "parts": 1,
+    "seconds": 7.754
+  },
+  "s0933": {
+    "db": "s0933",
+    "rows": 1500000,
+    "active_part_bytes": 34256715,
+    "parts": 1,
+    "seconds": 5.262
+  },
+  "s0188": {
+    "db": "s0188",
+    "rows": 1500000,
+    "active_part_bytes": 34257296,
+    "parts": 1,
+    "seconds": 6.569
+  },
+  "s0050": {
+    "db": "s0050",
+    "rows": 20000000,
+    "active_part_bytes": 456676547,
+    "parts": 5,
+    "seconds": 22.524
+  },
+  "s0887": {
+    "db": "s0887",
+    "rows": 1500000,
+    "active_part_bytes": 34247464,
+    "parts": 1,
+    "seconds": 5.207
+  },
+  "s0066": {
+    "db": "s0066",
+    "rows": 20000000,
+    "active_part_bytes": 456671930,
+    "parts": 5,
+    "seconds": 36.769
+  },
+  "s0488": {
+    "db": "s0488",
+    "rows": 1500000,
+    "active_part_bytes": 34254724,
+    "parts": 1,
+    "seconds": 4.969
+  },
+  "s0839": {
+    "db": "s0839",
+    "rows": 1500000,
+    "active_part_bytes": 34253396,
+    "parts": 1,
+    "seconds": 4.514
+  },
+  "s0020": {
+    "db": "s0020",
+    "rows": 20000000,
+    "active_part_bytes": 456647050,
+    "parts": 5,
+    "seconds": 21.706
+  },
+  "s0705": {
+    "db": "s0705",
+    "rows": 1500000,
+    "active_part_bytes": 34251454,
+    "parts": 1,
+    "seconds": 6.276
+  },
+  "s0636": {
+    "db": "s0636",
+    "rows": 1500000,
+    "active_part_bytes": 34251234,
+    "parts": 1,
+    "seconds": 5.707
+  },
+  "s0115": {
+    "db": "s0115",
+    "rows": 1500000,
+    "active_part_bytes": 34252724,
+    "parts": 1,
+    "seconds": 4.76
+  },
+  "s0582": {
+    "db": "s0582",
+    "rows": 1500000,
+    "active_part_bytes": 34254655,
+    "parts": 1,
+    "seconds": 4.335
+  },
+  "s0536": {
+    "db": "s0536",
+    "rows": 1500000,
+    "active_part_bytes": 34254206,
+    "parts": 1,
+    "seconds": 5.927
+  },
+  "s0156": {
+    "db": "s0156",
+    "rows": 1500000,
+    "active_part_bytes": 34247658,
+    "parts": 1,
+    "seconds": 5.91
+  },
+  "s0905": {
+    "db": "s0905",
+    "rows": 1500000,
+    "active_part_bytes": 34254996,
+    "parts": 1,
+    "seconds": 7.056
+  },
+  "s0729": {
+    "db": "s0729",
+    "rows": 1500000,
+    "active_part_bytes": 34248630,
+    "parts": 1,
+    "seconds": 6.546
+  },
+  "s0035": {
+    "db": "s0035",
+    "rows": 20000000,
+    "active_part_bytes": 456683065,
+    "parts": 5,
+    "seconds": 22.827
+  },
+  "s0400": {
+    "db": "s0400",
+    "rows": 1500000,
+    "active_part_bytes": 34250407,
+    "parts": 1,
+    "seconds": 7.322
+  },
+  "s0618": {
+    "db": "s0618",
+    "rows": 1500000,
+    "active_part_bytes": 34254707,
+    "parts": 1,
+    "seconds": 7.038
+  },
+  "s0481": {
+    "db": "s0481",
+    "rows": 1500000,
+    "active_part_bytes": 34254242,
+    "parts": 1,
+    "seconds": 5.757
+  },
+  "s0356": {
+    "db": "s0356",
+    "rows": 1500000,
+    "active_part_bytes": 34254063,
+    "parts": 1,
+    "seconds": 4.033
+  },
+  "s0534": {
+    "db": "s0534",
+    "rows": 1500000,
+    "active_part_bytes": 34252727,
+    "parts": 1,
+    "seconds": 6.366
+  },
+  "s0447": {
+    "db": "s0447",
+    "rows": 1500000,
+    "active_part_bytes": 34255941,
+    "parts": 1,
+    "seconds": 5.399
+  },
+  "s0007": {
+    "db": "s0007",
+    "rows": 100000000,
+    "active_part_bytes": 2283343118,
+    "parts": 25,
+    "seconds": 130.507
+  },
+  "s0715": {
+    "db": "s0715",
+    "rows": 1500000,
+    "active_part_bytes": 34254762,
+    "parts": 1,
+    "seconds": 6.418
+  },
+  "s0989": {
+    "db": "s0989",
+    "rows": 1500000,
+    "active_part_bytes": 34252591,
+    "parts": 1,
+    "seconds": 4.414
+  },
+  "s0699": {
+    "db": "s0699",
+    "rows": 1500000,
+    "active_part_bytes": 34251418,
+    "parts": 1,
+    "seconds": 7.018
+  },
+  "s0034": {
+    "db": "s0034",
+    "rows": 20000000,
+    "active_part_bytes": 456671167,
+    "parts": 5,
+    "seconds": 22.527
+  },
+  "s0620": {
+    "db": "s0620",
+    "rows": 1500000,
+    "active_part_bytes": 34254821,
+    "parts": 1,
+    "seconds": 5.431
+  },
+  "s0780": {
+    "db": "s0780",
+    "rows": 1500000,
+    "active_part_bytes": 34252166,
+    "parts": 1,
+    "seconds": 5.357
+  },
+  "s0827": {
+    "db": "s0827",
+    "rows": 1500000,
+    "active_part_bytes": 34254589,
+    "parts": 1,
+    "seconds": 5.989
+  },
+  "s0357": {
+    "db": "s0357",
+    "rows": 1500000,
+    "active_part_bytes": 34254618,
+    "parts": 1,
+    "seconds": 5.185
+  },
+  "s0284": {
+    "db": "s0284",
+    "rows": 1500000,
+    "active_part_bytes": 34255485,
+    "parts": 1,
+    "seconds": 4.889
+  },
+  "s0696": {
+    "db": "s0696",
+    "rows": 1500000,
+    "active_part_bytes": 34255445,
+    "parts": 1,
+    "seconds": 4.173
+  },
+  "s0137": {
+    "db": "s0137",
+    "rows": 1500000,
+    "active_part_bytes": 34254555,
+    "parts": 1,
+    "seconds": 5.343
+  },
+  "s0813": {
+    "db": "s0813",
+    "rows": 1500000,
+    "active_part_bytes": 34258166,
+    "parts": 1,
+    "seconds": 4.316
+  },
+  "s0692": {
+    "db": "s0692",
+    "rows": 1500000,
+    "active_part_bytes": 34254205,
+    "parts": 1,
+    "seconds": 4.416
+  },
+  "s0246": {
+    "db": "s0246",
+    "rows": 1500000,
+    "active_part_bytes": 34253122,
+    "parts": 1,
+    "seconds": 5.074
+  },
+  "s0361": {
+    "db": "s0361",
+    "rows": 1500000,
+    "active_part_bytes": 34253087,
+    "parts": 1,
+    "seconds": 4.754
+  },
+  "s0911": {
+    "db": "s0911",
+    "rows": 1500000,
+    "active_part_bytes": 34253837,
+    "parts": 1,
+    "seconds": 4.99
+  },
+  "s0596": {
+    "db": "s0596",
+    "rows": 1500000,
+    "active_part_bytes": 34256176,
+    "parts": 1,
+    "seconds": 4.566
+  },
+  "s0469": {
+    "db": "s0469",
+    "rows": 1500000,
+    "active_part_bytes": 34256475,
+    "parts": 1,
+    "seconds": 5.926
+  },
+  "s0431": {
+    "db": "s0431",
+    "rows": 1500000,
+    "active_part_bytes": 34253857,
+    "parts": 1,
+    "seconds": 6.896
+  },
+  "s0724": {
+    "db": "s0724",
+    "rows": 1500000,
+    "active_part_bytes": 34254523,
+    "parts": 1,
+    "seconds": 7.095
+  },
+  "s0803": {
+    "db": "s0803",
+    "rows": 1500000,
+    "active_part_bytes": 34249710,
+    "parts": 1,
+    "seconds": 6.27
+  },
+  "s0418": {
+    "db": "s0418",
+    "rows": 1500000,
+    "active_part_bytes": 34257511,
+    "parts": 1,
+    "seconds": 7.319
+  },
+  "s0084": {
+    "db": "s0084",
+    "rows": 20000000,
+    "active_part_bytes": 456667356,
+    "parts": 5,
+    "seconds": 26.576
+  },
+  "s0964": {
+    "db": "s0964",
+    "rows": 1500000,
+    "active_part_bytes": 34246865,
+    "parts": 1,
+    "seconds": 4.664
+  },
+  "s0335": {
+    "db": "s0335",
+    "rows": 1500000,
+    "active_part_bytes": 34254500,
+    "parts": 1,
+    "seconds": 8.864
+  },
+  "s0945": {
+    "db": "s0945",
+    "rows": 1500000,
+    "active_part_bytes": 34254052,
+    "parts": 1,
+    "seconds": 8.422
+  },
+  "s0099": {
+    "db": "s0099",
+    "rows": 20000000,
+    "active_part_bytes": 456658522,
+    "parts": 5,
+    "seconds": 35.445
+  },
+  "s0042": {
+    "db": "s0042",
+    "rows": 20000000,
+    "active_part_bytes": 456679019,
+    "parts": 5,
+    "seconds": 33.174
+  },
+  "s0611": {
+    "db": "s0611",
+    "rows": 1500000,
+    "active_part_bytes": 34253358,
+    "parts": 1,
+    "seconds": 6.227
+  },
+  "s0800": {
+    "db": "s0800",
+    "rows": 1500000,
+    "active_part_bytes": 34257299,
+    "parts": 1,
+    "seconds": 7.327
+  },
+  "s0379": {
+    "db": "s0379",
+    "rows": 1500000,
+    "active_part_bytes": 34259010,
+    "parts": 1,
+    "seconds": 6.097
+  },
+  "s0000": {
+    "db": "s0000",
+    "rows": 1000000000,
+    "active_part_bytes": 19466739302,
+    "parts": 250,
+    "seconds": 1154.297
+  },
+  "s0224": {
+    "db": "s0224",
+    "rows": 1500000,
+    "active_part_bytes": 34254154,
+    "parts": 1,
+    "seconds": 8.624
+  },
+  "s0417": {
+    "db": "s0417",
+    "rows": 1500000,
+    "active_part_bytes": 34255444,
+    "parts": 1,
+    "seconds": 7.227
+  },
+  "s0047": {
+    "db": "s0047",
+    "rows": 20000000,
+    "active_part_bytes": 456669632,
+    "parts": 5,
+    "seconds": 33.838
+  },
+  "s0798": {
+    "db": "s0798",
+    "rows": 1500000,
+    "active_part_bytes": 34252996,
+    "parts": 1,
+    "seconds": 6.264
+  },
+  "s0732": {
+    "db": "s0732",
+    "rows": 1500000,
+    "active_part_bytes": 34255478,
+    "parts": 1,
+    "seconds": 6.686
+  },
+  "s0559": {
+    "db": "s0559",
+    "rows": 1500000,
+    "active_part_bytes": 34254482,
+    "parts": 1,
+    "seconds": 6.93
+  },
+  "s0562": {
+    "db": "s0562",
+    "rows": 1500000,
+    "active_part_bytes": 34252181,
+    "parts": 1,
+    "seconds": 8.216
+  },
+  "s0093": {
+    "db": "s0093",
+    "rows": 20000000,
+    "active_part_bytes": 456658952,
+    "parts": 5,
+    "seconds": 26.579
+  },
+  "s0129": {
+    "db": "s0129",
+    "rows": 1500000,
+    "active_part_bytes": 34252688,
+    "parts": 1,
+    "seconds": 5.187
+  },
+  "s0160": {
+    "db": "s0160",
+    "rows": 1500000,
+    "active_part_bytes": 34256525,
+    "parts": 1,
+    "seconds": 4.397
+  },
+  "s0531": {
+    "db": "s0531",
+    "rows": 1500000,
+    "active_part_bytes": 34254789,
+    "parts": 1,
+    "seconds": 7.574
+  },
+  "s0622": {
+    "db": "s0622",
+    "rows": 1500000,
+    "active_part_bytes": 34254082,
+    "parts": 1,
+    "seconds": 8.01
+  },
+  "s0009": {
+    "db": "s0009",
+    "rows": 100000000,
+    "active_part_bytes": 2283302821,
+    "parts": 25,
+    "seconds": 96.797
+  },
+  "s0046": {
+    "db": "s0046",
+    "rows": 20000000,
+    "active_part_bytes": 456660940,
+    "parts": 5,
+    "seconds": 24.496
+  },
+  "s0439": {
+    "db": "s0439",
+    "rows": 1500000,
+    "active_part_bytes": 34254461,
+    "parts": 1,
+    "seconds": 8.128
+  },
+  "s0203": {
+    "db": "s0203",
+    "rows": 1500000,
+    "active_part_bytes": 34256089,
+    "parts": 1,
+    "seconds": 3.043
+  },
+  "s0888": {
+    "db": "s0888",
+    "rows": 1500000,
+    "active_part_bytes": 34253270,
+    "parts": 1,
+    "seconds": 9.043
+  },
+  "s0394": {
+    "db": "s0394",
+    "rows": 1500000,
+    "active_part_bytes": 34253407,
+    "parts": 1,
+    "seconds": 8.268
+  },
+  "s0257": {
+    "db": "s0257",
+    "rows": 1500000,
+    "active_part_bytes": 34252940,
+    "parts": 1,
+    "seconds": 6.976
+  },
+  "s0049": {
+    "db": "s0049",
+    "rows": 20000000,
+    "active_part_bytes": 456663255,
+    "parts": 5,
+    "seconds": 34.532
+  },
+  "s0640": {
+    "db": "s0640",
+    "rows": 1500000,
+    "active_part_bytes": 34257085,
+    "parts": 1,
+    "seconds": 7.932
+  },
+  "s0206": {
+    "db": "s0206",
+    "rows": 1500000,
+    "active_part_bytes": 34251143,
+    "parts": 1,
+    "seconds": 3.348
+  },
+  "s0903": {
+    "db": "s0903",
+    "rows": 1500000,
+    "active_part_bytes": 34259687,
+    "parts": 1,
+    "seconds": 7.401
+  },
+  "s0969": {
+    "db": "s0969",
+    "rows": 1500000,
+    "active_part_bytes": 34249019,
+    "parts": 1,
+    "seconds": 3.419
+  },
+  "s0872": {
+    "db": "s0872",
+    "rows": 1500000,
+    "active_part_bytes": 34256538,
+    "parts": 1,
+    "seconds": 2.898
+  },
+  "s0868": {
+    "db": "s0868",
+    "rows": 1500000,
+    "active_part_bytes": 34250776,
+    "parts": 1,
+    "seconds": 6.668
+  },
+  "s0434": {
+    "db": "s0434",
+    "rows": 1500000,
+    "active_part_bytes": 34251419,
+    "parts": 1,
+    "seconds": 3.832
+  },
+  "s0994": {
+    "db": "s0994",
+    "rows": 1500000,
+    "active_part_bytes": 34256123,
+    "parts": 1,
+    "seconds": 7.67
+  },
+  "s0966": {
+    "db": "s0966",
+    "rows": 1500000,
+    "active_part_bytes": 34251973,
+    "parts": 1,
+    "seconds": 6.235
+  },
+  "s0327": {
+    "db": "s0327",
+    "rows": 1500000,
+    "active_part_bytes": 34251592,
+    "parts": 1,
+    "seconds": 3.912
+  },
+  "s0322": {
+    "db": "s0322",
+    "rows": 1500000,
+    "active_part_bytes": 34253124,
+    "parts": 1,
+    "seconds": 4.22
+  },
+  "s0575": {
+    "db": "s0575",
+    "rows": 1500000,
+    "active_part_bytes": 34247761,
+    "parts": 1,
+    "seconds": 4.075
+  },
+  "s0836": {
+    "db": "s0836",
+    "rows": 1500000,
+    "active_part_bytes": 34257860,
+    "parts": 1,
+    "seconds": 6.637
+  },
+  "s0674": {
+    "db": "s0674",
+    "rows": 1500000,
+    "active_part_bytes": 34254474,
+    "parts": 1,
+    "seconds": 3.957
+  },
+  "s0615": {
+    "db": "s0615",
+    "rows": 1500000,
+    "active_part_bytes": 34258513,
+    "parts": 1,
+    "seconds": 4.439
+  },
+  "s0077": {
+    "db": "s0077",
+    "rows": 20000000,
+    "active_part_bytes": 456655849,
+    "parts": 5,
+    "seconds": 36.495
+  },
+  "s0476": {
+    "db": "s0476",
+    "rows": 1500000,
+    "active_part_bytes": 34253434,
+    "parts": 1,
+    "seconds": 5.627
+  },
+  "s0061": {
+    "db": "s0061",
+    "rows": 20000000,
+    "active_part_bytes": 456667778,
+    "parts": 5,
+    "seconds": 37.126
+  },
+  "s0660": {
+    "db": "s0660",
+    "rows": 1500000,
+    "active_part_bytes": 34251024,
+    "parts": 1,
+    "seconds": 4.699
+  },
+  "s0128": {
+    "db": "s0128",
+    "rows": 1500000,
+    "active_part_bytes": 34260024,
+    "parts": 1,
+    "seconds": 3.831
+  },
+  "s0522": {
+    "db": "s0522",
+    "rows": 1500000,
+    "active_part_bytes": 34250859,
+    "parts": 1,
+    "seconds": 5.963
+  },
+  "s0550": {
+    "db": "s0550",
+    "rows": 1500000,
+    "active_part_bytes": 34252325,
+    "parts": 1,
+    "seconds": 5.284
+  },
+  "s0557": {
+    "db": "s0557",
+    "rows": 1500000,
+    "active_part_bytes": 34250730,
+    "parts": 1,
+    "seconds": 5.62
+  },
+  "s0972": {
+    "db": "s0972",
+    "rows": 1500000,
+    "active_part_bytes": 34256754,
+    "parts": 1,
+    "seconds": 6.233
+  },
+  "s0301": {
+    "db": "s0301",
+    "rows": 1500000,
+    "active_part_bytes": 34255883,
+    "parts": 1,
+    "seconds": 5.869
+  },
+  "s0755": {
+    "db": "s0755",
+    "rows": 1500000,
+    "active_part_bytes": 34250846,
+    "parts": 1,
+    "seconds": 4.85
+  },
+  "s0950": {
+    "db": "s0950",
+    "rows": 1500000,
+    "active_part_bytes": 34256497,
+    "parts": 1,
+    "seconds": 5.012
+  },
+  "s0599": {
+    "db": "s0599",
+    "rows": 1500000,
+    "active_part_bytes": 34253817,
+    "parts": 1,
+    "seconds": 4.406
+  },
+  "s0058": {
+    "db": "s0058",
+    "rows": 20000000,
+    "active_part_bytes": 456676554,
+    "parts": 5,
+    "seconds": 29.575
+  },
+  "s0848": {
+    "db": "s0848",
+    "rows": 1500000,
+    "active_part_bytes": 34255086,
+    "parts": 1,
+    "seconds": 4.511
+  },
+  "s0250": {
+    "db": "s0250",
+    "rows": 1500000,
+    "active_part_bytes": 34252809,
+    "parts": 1,
+    "seconds": 4.1
+  },
+  "s0374": {
+    "db": "s0374",
+    "rows": 1500000,
+    "active_part_bytes": 34253410,
+    "parts": 1,
+    "seconds": 4.494
+  },
+  "s0784": {
+    "db": "s0784",
+    "rows": 1500000,
+    "active_part_bytes": 34254086,
+    "parts": 1,
+    "seconds": 3.638
+  },
+  "s0495": {
+    "db": "s0495",
+    "rows": 1500000,
+    "active_part_bytes": 34254276,
+    "parts": 1,
+    "seconds": 3.562
+  },
+  "s0399": {
+    "db": "s0399",
+    "rows": 1500000,
+    "active_part_bytes": 34254769,
+    "parts": 1,
+    "seconds": 6.355
+  },
+  "s0859": {
+    "db": "s0859",
+    "rows": 1500000,
+    "active_part_bytes": 34252033,
+    "parts": 1,
+    "seconds": 6.361
+  },
+  "s0222": {
+    "db": "s0222",
+    "rows": 1500000,
+    "active_part_bytes": 34255697,
+    "parts": 1,
+    "seconds": 3.711
+  },
+  "s0133": {
+    "db": "s0133",
+    "rows": 1500000,
+    "active_part_bytes": 34248700,
+    "parts": 1,
+    "seconds": 3.579
+  },
+  "s0612": {
+    "db": "s0612",
+    "rows": 1500000,
+    "active_part_bytes": 34257880,
+    "parts": 1,
+    "seconds": 6.518
+  },
+  "s0961": {
+    "db": "s0961",
+    "rows": 1500000,
+    "active_part_bytes": 34254120,
+    "parts": 1,
+    "seconds": 2.946
+  },
+  "s0045": {
+    "db": "s0045",
+    "rows": 20000000,
+    "active_part_bytes": 456663287,
+    "parts": 5,
+    "seconds": 28.106
+  },
+  "s0148": {
+    "db": "s0148",
+    "rows": 1500000,
+    "active_part_bytes": 34254735,
+    "parts": 1,
+    "seconds": 8.45
+  },
+  "s0228": {
+    "db": "s0228",
+    "rows": 1500000,
+    "active_part_bytes": 34254945,
+    "parts": 1,
+    "seconds": 8.051
+  },
+  "s0875": {
+    "db": "s0875",
+    "rows": 1500000,
+    "active_part_bytes": 34254631,
+    "parts": 1,
+    "seconds": 8.137
+  },
+  "s0683": {
+    "db": "s0683",
+    "rows": 1500000,
+    "active_part_bytes": 34252509,
+    "parts": 1,
+    "seconds": 7.806
+  },
+  "s0710": {
+    "db": "s0710",
+    "rows": 1500000,
+    "active_part_bytes": 34252741,
+    "parts": 1,
+    "seconds": 3.103
+  },
+  "s0806": {
+    "db": "s0806",
+    "rows": 1500000,
+    "active_part_bytes": 34253327,
+    "parts": 1,
+    "seconds": 7.545
+  },
+  "s0207": {
+    "db": "s0207",
+    "rows": 1500000,
+    "active_part_bytes": 34255751,
+    "parts": 1,
+    "seconds": 7.47
+  },
+  "s0865": {
+    "db": "s0865",
+    "rows": 1500000,
+    "active_part_bytes": 34255396,
+    "parts": 1,
+    "seconds": 8.301
+  },
+  "s0735": {
+    "db": "s0735",
+    "rows": 1500000,
+    "active_part_bytes": 34257737,
+    "parts": 1,
+    "seconds": 7.89
+  },
+  "s0419": {
+    "db": "s0419",
+    "rows": 1500000,
+    "active_part_bytes": 34252993,
+    "parts": 1,
+    "seconds": 5.91
+  },
+  "s0977": {
+    "db": "s0977",
+    "rows": 1500000,
+    "active_part_bytes": 34255088,
+    "parts": 1,
+    "seconds": 2.977
+  },
+  "s0999": {
+    "db": "s0999",
+    "rows": 1500000,
+    "active_part_bytes": 34257536,
+    "parts": 1,
+    "seconds": 6.711
+  },
+  "s0249": {
+    "db": "s0249",
+    "rows": 1500000,
+    "active_part_bytes": 34252700,
+    "parts": 1,
+    "seconds": 6.705
+  },
+  "s0651": {
+    "db": "s0651",
+    "rows": 1500000,
+    "active_part_bytes": 34255531,
+    "parts": 1,
+    "seconds": 3.225
+  },
+  "s0032": {
+    "db": "s0032",
+    "rows": 20000000,
+    "active_part_bytes": 456671780,
+    "parts": 5,
+    "seconds": 37.562
+  },
+  "s0440": {
+    "db": "s0440",
+    "rows": 1500000,
+    "active_part_bytes": 34248938,
+    "parts": 1,
+    "seconds": 5.961
+  },
+  "s0700": {
+    "db": "s0700",
+    "rows": 1500000,
+    "active_part_bytes": 34252400,
+    "parts": 1,
+    "seconds": 3.313
+  },
+  "s0176": {
+    "db": "s0176",
+    "rows": 1500000,
+    "active_part_bytes": 34253882,
+    "parts": 1,
+    "seconds": 5.962
+  },
+  "s0748": {
+    "db": "s0748",
+    "rows": 1500000,
+    "active_part_bytes": 34251403,
+    "parts": 1,
+    "seconds": 3.303
+  },
+  "s0639": {
+    "db": "s0639",
+    "rows": 1500000,
+    "active_part_bytes": 34257785,
+    "parts": 1,
+    "seconds": 6.308
+  },
+  "s0515": {
+    "db": "s0515",
+    "rows": 1500000,
+    "active_part_bytes": 34253413,
+    "parts": 1,
+    "seconds": 6.604
+  },
+  "s0783": {
+    "db": "s0783",
+    "rows": 1500000,
+    "active_part_bytes": 34252575,
+    "parts": 1,
+    "seconds": 3.747
+  },
+  "s0489": {
+    "db": "s0489",
+    "rows": 1500000,
+    "active_part_bytes": 34255762,
+    "parts": 1,
+    "seconds": 5.923
+  },
+  "s0030": {
+    "db": "s0030",
+    "rows": 20000000,
+    "active_part_bytes": 456671636,
+    "parts": 5,
+    "seconds": 31.673
+  },
+  "s0974": {
+    "db": "s0974",
+    "rows": 1500000,
+    "active_part_bytes": 34253570,
+    "parts": 1,
+    "seconds": 4.533
+  },
+  "s0795": {
+    "db": "s0795",
+    "rows": 1500000,
+    "active_part_bytes": 34257593,
+    "parts": 1,
+    "seconds": 4.247
+  },
+  "s0131": {
+    "db": "s0131",
+    "rows": 1500000,
+    "active_part_bytes": 34251306,
+    "parts": 1,
+    "seconds": 3.595
+  },
+  "s0558": {
+    "db": "s0558",
+    "rows": 1500000,
+    "active_part_bytes": 34248718,
+    "parts": 1,
+    "seconds": 5.597
+  },
+  "s0616": {
+    "db": "s0616",
+    "rows": 1500000,
+    "active_part_bytes": 34249788,
+    "parts": 1,
+    "seconds": 6.32
+  },
+  "s0443": {
+    "db": "s0443",
+    "rows": 1500000,
+    "active_part_bytes": 34253249,
+    "parts": 1,
+    "seconds": 7.016
+  },
+  "s0211": {
+    "db": "s0211",
+    "rows": 1500000,
+    "active_part_bytes": 34253309,
+    "parts": 1,
+    "seconds": 5.262
+  },
+  "s0676": {
+    "db": "s0676",
+    "rows": 1500000,
+    "active_part_bytes": 34249008,
+    "parts": 1,
+    "seconds": 3.983
+  },
+  "s0208": {
+    "db": "s0208",
+    "rows": 1500000,
+    "active_part_bytes": 34254956,
+    "parts": 1,
+    "seconds": 4.451
+  },
+  "s0929": {
+    "db": "s0929",
+    "rows": 1500000,
+    "active_part_bytes": 34250814,
+    "parts": 1,
+    "seconds": 4.365
+  },
+  "s0766": {
+    "db": "s0766",
+    "rows": 1500000,
+    "active_part_bytes": 34253543,
+    "parts": 1,
+    "seconds": 4.303
+  },
+  "s0043": {
+    "db": "s0043",
+    "rows": 20000000,
+    "active_part_bytes": 456672102,
+    "parts": 5,
+    "seconds": 23.649
+  },
+  "s0059": {
+    "db": "s0059",
+    "rows": 20000000,
+    "active_part_bytes": 456670668,
+    "parts": 5,
+    "seconds": 20.265
+  },
+  "s0008": {
+    "db": "s0008",
+    "rows": 100000000,
+    "active_part_bytes": 2283315276,
+    "parts": 25,
+    "seconds": 90.825
+  },
+  "s0877": {
+    "db": "s0877",
+    "rows": 1500000,
+    "active_part_bytes": 34251956,
+    "parts": 1,
+    "seconds": 67.189
+  }
+}

@@ -22,6 +22,7 @@ locals {
   root = "${path.module}/.."
   programs = merge(
     { for f in setunion(fileset(local.root, "src/*.{py,xml}"), fileset(local.root, "ingester/Cargo.*"), fileset(local.root, "ingester/src/*.rs")) : f => file("${local.root}/${f}") },
+    { "boot/virtax-version" = var.virtax },
     { for f in ["boot/node-setup.sh", "boot/log-disk.py"] : f => file("${path.module}/${f}") },
   )
 }

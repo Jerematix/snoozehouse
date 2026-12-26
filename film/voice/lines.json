@@ -2,58 +2,58 @@
  {
   "id": "h1",
   "text": {
-   "en": "This is a ClickHouse server of your own. The lights are on. All day. And all night."
+   "en": "A thousand private databases. Five billion rows. Two spot machines. Now, send a new event to every single customer."
   },
-  "say": "This is a ClickHouse server of your own. <short pause> The lights are on. All day. <short pause> And ALL night.",
-  "style": "storyteller opening a bedtime story, dry humour"
+  "say": "A thousand private databases. <short pause> Five billion rows. <short pause> Two spot machines. <long pause> Now, send a new event to every single customer.",
+  "style": "quietly daring the listener, warm, crisp beats, unhurried British documentary"
  },
  {
   "id": "h2",
   "text": {
-   "en": "Here's what one real customer asked it that day. A hundred and forty-six questions. It was needed for thirty-two minutes. You pay for twenty-four hours."
+   "en": "Take this house. A new event arrives at two in the morning. Do we really need to wake up ClickHouse, just to take a delivery?"
   },
-  "say": "Here's what one real customer asked it that day. <short pause> A hundred and forty-six questions. <short pause> It was needed for thirty-two MINUTES. <short pause> You pay for twenty-four HOURS.",
-  "style": "matter-of-fact, then slightly incredulous"
+  "say": "Take this house. <short pause> A new event arrives at two in the morning. <short pause> Do we really need to wake up ClickHouse, just to take a delivery?",
+  "style": "an intimate bedtime story, amused, a genuine question"
  },
  {
   "id": "i1",
   "text": {
-   "en": "So, let it snooze. This is Snoozehouse. When nobody asks, the server is gone, and your database is just a disk, fast asleep."
+   "en": "Let it snooze. This is Snoozehouse. A shared gate saves each delivery to a log on disk, then confirms it. ClickHouse can sleep between batches."
   },
-  "say": "So... <short pause> let it SNOOZE. <long pause> This is Snooze-house. <short pause> When nobody asks, the server is gone... and your database is just a disk. <short pause> Fast asleep.",
-  "style": "soft and playful, almost whispering at the end"
+  "say": "Let it snooze. <short pause> This is Snooze-house. <short pause> A shared gate saves each delivery to a log on disk, then confirms it. ClickHouse can sleep between batches.",
+  "style": "warm low voice, reassuring, gently emphasize saves, then confirms"
  },
  {
   "id": "w1",
   "text": {
-   "en": "Then, a question knocks. Virtax forks a ClickHouse that's already warm. Your disk plugs in. And the lights go on. Two hundred and twenty million rows, awake in two point two seconds."
+   "en": "Then a question knocks. Virtax forks a ClickHouse that's already warm. A copy of the customer's disk plugs in. The engine catches up from the log, and the lights go on."
   },
-  "say": "Then... a question knocks. <short pause> Virtax FORKS a ClickHouse that's already warm. <short pause> Your disk plugs in. <short pause> And the lights go ON! <short pause> Two hundred and twenty MILLION rows, awake in two point two seconds.",
-  "style": "building excitement, lively"
+  "say": "Then a question knocks. <short pause> Virtax forks a ClickHouse that's already warm. A copy of the customer's disk plugs in. The engine catches up from the log, and the lights go on.",
+  "style": "build anticipation, conversational, let the last word land"
  },
  {
   "id": "w2",
   "text": {
-   "en": "And once it's up, it's quick. Twenty-nine million rows, grouped by country, in an eighth of a second. Fifteen quiet seconds, and it dozes off again."
+   "en": "For the biggest customer, we grouped a billion events by country and added up the amounts. Here's the first run, and the second. Fifteen quiet seconds, and it dozes off again."
   },
-  "say": "And once it's up, it's QUICK. Twenty-nine million rows, grouped by country, in an eighth of a second. <short pause> Fifteen quiet seconds... <short pause> and it dozes off again.",
-  "style": "brisk and impressed, then winding down gently"
+  "say": "For the biggest customer, we grouped a billion events by country and added up the amounts. <short pause> Here's the first run, and the second. <short pause> Fifteen quiet seconds, and it dozes off again.",
+  "style": "clear and matter of fact, then drop to a bedtime whisper on dozes off"
  },
  {
   "id": "s1",
   "text": {
-   "en": "We woke a hundred of them, one after another. Most were up in less than a second."
+   "en": "Remember those deliveries? We sent a different marker to each of the thousand databases, while their ClickHouse engines slept."
   },
-  "say": "We woke a HUNDRED of them, one after another. <short pause> Most were up in less than a second.",
-  "style": "delighted, light"
+  "say": "Remember those deliveries? <short pause> We sent a different marker to each of the thousand databases, while their ClickHouse engines slept.",
+  "style": "storyteller returning to the opening question, pleased, deliberate"
  },
  {
   "id": "s2",
   "text": {
-   "en": "And look at a real day. Never more than three awake at once. Most of the time, the whole street is asleep. So two cheap machines are enough for everyone."
+   "en": "Then we asked for them back, in random order. Every house had to return its own marker, exactly once, and the right row count. A thousand out of a thousand."
   },
-  "say": "And look at a REAL day. <short pause> Never more than three awake at once. <short pause> Most of the time, the whole street is asleep. <short pause> So two cheap machines are enough for everyone.",
-  "style": "calm, a little amazed"
+  "say": "Then we asked for them back, in random order. <short pause> Every house had to return its own marker, exactly once, and the right row count. <long pause> A thousand out of a thousand.",
+  "style": "friendly engineer describing a test, a beat of suspense before the score, understated delight"
  },
  {
   "id": "r1",
@@ -74,18 +74,18 @@
  {
   "id": "c1",
   "text": {
-   "en": "Your own server can't do that. It never sleeps, it never grows, and when it dies at three in the morning, so does your night."
+   "en": "But how do you fork a billion rows in cloud storage? Do you copy the entire bucket? Watch. Both disks point to the same blocks. Only changes go into a new layer."
   },
-  "say": "Your own server can't do that. It never sleeps, <short pause> it never grows, <short pause> and when it dies at three in the morning... <short pause> so does your night.",
-  "style": "deadpan, dry humour"
+  "say": "But how do you fork a billion rows in cloud storage? <short pause> Do you copy the entire bucket? <long pause> Watch. <short pause> Both disks point to the same blocks. Only changes go into a new layer.",
+  "style": "curious, inviting the listener to solve a puzzle, precise explanation, emphasize only changes"
  },
  {
   "id": "c2",
   "text": {
-   "en": "And the price? With a hundred customers on the street, about ten euros a month each. A server of your own, fifty-six. A safe pair, a hundred and twenty-eight."
+   "en": "We added one row to the fork. Then we threw that machine away and opened the original again. Exactly one billion rows. The extra row was gone."
   },
-  "say": "And the price? <short pause> With a hundred customers on the street, about TEN euros a month each. <short pause> A server of your own: fifty-six. <short pause> A safe pair: a hundred and twenty-eight.",
-  "style": "confident, letting the numbers land"
+  "say": "We added one row to the fork. <short pause> Then we threw that machine away and opened the original again. <short pause> Exactly one billion rows. <short pause> The extra row was gone.",
+  "style": "satisfying reveal, warm storyteller, give one billion room to land"
  },
  {
   "id": "e1",

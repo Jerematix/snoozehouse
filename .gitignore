@@ -30,3 +30,6 @@ film/voice/en/p[2-5].wav
 film/voice/en/q[12].wav
 film/voice/en/t[12].wav
 film/brand/fonts/jetbrains*
+
+# Local load generator credentials and checkpoints
+scale-run/

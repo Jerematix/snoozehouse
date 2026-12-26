@@ -15,6 +15,7 @@ override_data {
 
 variables {
   project      = "plan-only"
+  workers      = 4
   ssh_from     = ["203.0.113.7/32"]
   ssh_key_file = "tests/key.pub"
 }
@@ -55,7 +56,7 @@ run "the_cluster" {
     error_message = "c0 and nobody else sets the cluster up"
   }
   assert {
-    condition     = alltrue([for f in ["cluster.toml", "src/node.py", "src/keeper.py", "src/build.py", "src/ch.xml", "ingester/Cargo.lock", "ingester/src/main.rs", "boot/node-setup.sh", "boot/log-disk.py"] : contains(keys(jsondecode(nonsensitive(google_storage_bucket_object.house.content))), f)])
+    condition     = alltrue([for f in ["cluster.toml", "src/node.py", "src/keeper.py", "src/build.py", "src/ch.xml", "ingester/Cargo.lock", "ingester/src/main.rs", "boot/node-setup.sh", "boot/virtax-version", "boot/log-disk.py"] : contains(keys(jsondecode(nonsensitive(google_storage_bucket_object.house.content))), f)])
     error_message = "a program is missing in what c0 gets"
   }
 }
@@ -66,4 +67,20 @@ run "not_open_to_everybody" {
     ssh_from = ["0.0.0.0/0"]
   }
   expect_failures = [var.ssh_from]
+}
+
+
+run "scale_demo" {
+  command = plan
+  variables {
+    workers = 2
+  }
+  assert {
+    condition     = tolist(keys(google_compute_instance.worker)) == tolist(["w0", "w1"]) && length(google_compute_instance.control) == 3
+    error_message = "the scale test needs two spot workers and three control machines"
+  }
+  assert {
+    condition     = jsondecode(nonsensitive(google_storage_bucket_object.house.content))["boot/virtax-version"] == var.virtax
+    error_message = "install the vx client for this version of virtax"
+  }
 }

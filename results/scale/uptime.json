@@ -1,0 +1,13 @@
+{
+  "start": "2026-12-25T23:40:00Z",
+  "taken": "2026-12-26T00:40:18Z",
+  "metric": "compute.googleapis.com/instance/uptime",
+  "seconds": {
+    "c0": 2695,
+    "c1": 2698,
+    "c2": 2637,
+    "w0": 2746,
+    "w1": 2750,
+    "x0": 2631
+  }
+}

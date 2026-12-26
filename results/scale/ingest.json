@@ -1,0 +1,15 @@
+{
+  "start": 1798244747.1191735,
+  "end": 1798244748.5061216,
+  "open": 0,
+  "open_before": 0,
+  "folding_before": 0,
+  "same_epoch": true,
+  "opened": 0,
+  "folds": 0,
+  "folding": 0,
+  "workers": [
+    "w0",
+    "w1"
+  ]
+}

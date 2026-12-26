@@ -1,0 +1,90 @@
+{
+  "api/request_count": {
+    "customers": {
+      "GetBucketMetadata": 3,
+      "GetIamPolicy": 12,
+      "SetIamPolicy": 2,
+      "WriteObject": 48
+    },
+    "pool": {
+      "BidiReadObject": 8555,
+      "BidiReadObject.Open": 9005,
+      "BidiWriteObject": 19401,
+      "BidiWriteObject.Open": 1656,
+      "DeleteObject": 30,
+      "GetBucketMetadata": 7,
+      "GetIamPolicy": 12,
+      "ListObjects": 5,
+      "MoveObject": 6,
+      "SetIamPolicy": 2
+    },
+    "setup": {
+      "GetBucketMetadata": 3,
+      "GetIamPolicy": 12,
+      "GetObjectMetadata": 3,
+      "ReadObject": 14,
+      "SetIamPolicy": 2,
+      "WriteObject": 4
+    }
+  },
+  "network/received_bytes_count": {
+    "customers": {
+      "GetBucketMetadata": 0,
+      "GetIamPolicy": 0,
+      "SetIamPolicy": 1242,
+      "WriteObject": 3015029107
+    },
+    "pool": {
+      "BidiReadObject": 0,
+      "BidiReadObject.Open": 706358,
+      "BidiWriteObject": 6290188357,
+      "BidiWriteObject.Open": 2471,
+      "CreateAppendableObject": 118168,
+      "DeleteObject": 2272,
+      "GetBucketMetadata": 176,
+      "GetIamPolicy": 0,
+      "ListObjects": 365,
+      "MoveObject": 760,
+      "SetIamPolicy": 1194
+    },
+    "setup": {
+      "GetBucketMetadata": 0,
+      "GetIamPolicy": 0,
+      "GetObjectMetadata": 0,
+      "ReadObject": 0,
+      "SetIamPolicy": 1290,
+      "WriteObject": 320976
+    }
+  },
+  "network/sent_bytes_count": {
+    "customers": {
+      "GetBucketMetadata": 2316,
+      "GetIamPolicy": 11493,
+      "SetIamPolicy": 1929,
+      "WriteObject": 0
+    },
+    "pool": {
+      "BidiReadObject": 6835598617,
+      "BidiReadObject.Open": 0,
+      "BidiWriteObject": 1798374,
+      "BidiWriteObject.Open": 0,
+      "CreateAppendableObject": 0,
+      "DeleteObject": 0,
+      "GetBucketMetadata": 3561,
+      "GetIamPolicy": 11109,
+      "ListObjects": 0,
+      "MoveObject": 1002,
+      "SetIamPolicy": 1838
+    },
+    "setup": {
+      "GetBucketMetadata": 2280,
+      "GetIamPolicy": 12015,
+      "GetObjectMetadata": 2280,
+      "ReadObject": 322314,
+      "SetIamPolicy": 2002,
+      "WriteObject": 1520
+    }
+  },
+  "start": "2026-12-25T23:40:00Z",
+  "taken": "2026-12-26T00:03:36+00:00"
+}

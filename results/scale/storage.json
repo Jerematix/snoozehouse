@@ -1,0 +1,111 @@
+{
+  "api/request_count": {
+    "customers": {
+      "DeleteBucket": 1,
+      "DeleteObject": 2825,
+      "GetBucketMetadata": 5,
+      "GetIamPolicy": 24,
+      "ListObjects": 3,
+      "SetIamPolicy": 4,
+      "WriteObject": 2825
+    },
+    "pool": {
+      "BidiReadObject": 149545,
+      "BidiReadObject.Open": 256120,
+      "BidiWriteObject": 916698,
+      "BidiWriteObject.Open": 44539,
+      "DeleteBucket": 1,
+      "DeleteObject": 35826,
+      "GetBucketMetadata": 9,
+      "GetIamPolicy": 24,
+      "ListObjects": 44,
+      "MoveObject": 640,
+      "SetIamPolicy": 4
+    },
+    "setup": {
+      "DeleteBucket": 1,
+      "DeleteObject": 2,
+      "GetBucketMetadata": 5,
+      "GetIamPolicy": 24,
+      "GetObjectMetadata": 4,
+      "ListObjects": 1,
+      "ReadObject": 14,
+      "SetIamPolicy": 4,
+      "WriteObject": 4
+    }
+  },
+  "network/received_bytes_count": {
+    "customers": {
+      "DeleteBucket": 0,
+      "DeleteObject": 0,
+      "GetBucketMetadata": 0,
+      "GetIamPolicy": 0,
+      "ListObjects": 0,
+      "SetIamPolicy": 2252,
+      "WriteObject": 111997466430
+    },
+    "pool": {
+      "BidiReadObject": 0,
+      "BidiReadObject.Open": 19094948,
+      "BidiWriteObject": 120877937986,
+      "BidiWriteObject.Open": 528440,
+      "CreateAppendableObject": 2751267,
+      "DeleteBucket": 0,
+      "DeleteObject": 417856,
+      "GetBucketMetadata": 176,
+      "GetIamPolicy": 0,
+      "ListObjects": 365,
+      "MoveObject": 71768,
+      "SetIamPolicy": 2204
+    },
+    "setup": {
+      "DeleteBucket": 0,
+      "DeleteObject": 0,
+      "GetBucketMetadata": 0,
+      "GetIamPolicy": 0,
+      "GetObjectMetadata": 0,
+      "ListObjects": 0,
+      "ReadObject": 0,
+      "SetIamPolicy": 2350,
+      "WriteObject": 320976
+    }
+  },
+  "network/sent_bytes_count": {
+    "customers": {
+      "DeleteBucket": 0,
+      "DeleteObject": 0,
+      "GetBucketMetadata": 3127,
+      "GetIamPolicy": 21722,
+      "ListObjects": 2362031,
+      "SetIamPolicy": 3542,
+      "WriteObject": 0
+    },
+    "pool": {
+      "BidiReadObject": 114654846299,
+      "BidiReadObject.Open": 0,
+      "BidiWriteObject": 53924738,
+      "BidiWriteObject.Open": 0,
+      "CreateAppendableObject": 0,
+      "DeleteBucket": 0,
+      "DeleteObject": 0,
+      "GetBucketMetadata": 4435,
+      "GetIamPolicy": 21278,
+      "ListObjects": 21448921,
+      "MoveObject": 101953,
+      "SetIamPolicy": 3441
+    },
+    "setup": {
+      "DeleteBucket": 0,
+      "DeleteObject": 0,
+      "GetBucketMetadata": 3079,
+      "GetIamPolicy": 22774,
+      "GetObjectMetadata": 3040,
+      "ListObjects": 744,
+      "ReadObject": 322314,
+      "SetIamPolicy": 3690,
+      "WriteObject": 1520
+    }
+  },
+  "start": "2026-12-25T23:40:00Z",
+  "taken": "2026-12-26T00:43:46+00:00"
+}

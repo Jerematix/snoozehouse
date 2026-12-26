@@ -65,7 +65,7 @@ class Pool:
     def get(s, name):
         with s.c:
             if name not in s.db:
-                c = s.kept.get("customer-" + name) or json.loads(gate("/kv")[0]).get("customer-" + name)
+                c = s.kept.get("customer-" + name) or gate("/kv/customer-" + name)[0].decode()
                 if not c: raise KeyError(name)
                 s.kept["customer-" + name] = c; d = s.kept.get("db-" + name); s.db[name] = Database(name, json.loads(c), d and json.loads(d), s.save, s.kept["blank"]); s.forgotten[name] = s.db[name].d["upto"]
             return s.db[name]
@@ -207,7 +207,7 @@ class Pool:
             with s.c:
                 for x in [x for l in s.warm.values() for x in l if not x.users and x.ok.is_set() and time.time() - x.last > KEEP]: s.retire(x)
     # folding: rows that wait go into the database's own disk, and into the customer's place in the bucket
-    def fold(s, name, sql=(), kind=None):
+    def fold(s, name, sql=(), kind=None, bulk=False):
         """on a copy of the newest version. Until it is recorded at the gate nothing points at it: if anything fails before, the
         old version and the waiting rows are as they were"""
         w = m = None; t = time.time(); new = {}; db = s.get(name); d0 = db.disk(); kind = kind or s.kind(db); T = {}; step = time.time(); held = False
@@ -216,15 +216,22 @@ class Pool:
             with s.c: w = s.room(name, kind, 300); held = True
             m = s.engine(w, kind); d = copy(d0["version"] or d0["disk"], name + "-next"); plug(m, d, db.tables()); db.check(m, d0); took("open_ms")
             x = Warm(w, kind); x.m, x.upto = m, d0["upto"]; n = s.feed(db, x)
+            # The scale test creates large parts in one pass. A background merge
+            # here would write those synthetic rows a second time to the pool.
+            if bulk: m.q("SYSTEM STOP MERGES events")
             for q in sql: m.q(q, timeout=1200)
             while sql and int(m.q("SELECT count() FROM system.merges")): time.sleep(.2)
-            if int(m.q("SELECT count() FROM system.parts WHERE active")) > 12: m.q("OPTIMIZE TABLE events SETTINGS optimize_throw_if_noop=0")
+            if not bulk and int(m.q("SELECT count() FROM system.parts WHERE active")) > 12: m.q("OPTIMIZE TABLE events SETTINGS optimize_throw_if_noop=0")
             took("write_ms"); parts = d0["parts"]
             if archive.BUCKET:
                 try: parts = archive.store(db, m, d0["parts"]); new = set(parts.values()) - set(d0["parts"].values()); took("bucket_ms")
                 except Exception as e: s.n["bucket failed"] += 1; print("not in the bucket this time:", name, repr(e)[:300], flush=True)
+            if bulk:
+                size = int(m.q("SELECT sum(bytes_on_disk) FROM system.parts WHERE active AND database='default' AND table='events'"))
+                if archive.BUCKET and parts is d0["parts"]: raise RuntimeError("archive failed")
             rows = m.q(ROWS); m.q("DETACH TABLE events SYNC"); m.sh("sync"); vx("machine", "unplug", m.id, "data"); v = copy(d, name + "-version"); took("put_away_ms")
             d1 = d0 | {"version": v, "rows": rows, "upto": x.upto, "parts": parts}
+            if bulk: d1["seed_bytes"] = size
             with db.lock: db.save(d1); db.d = d1
             new = {}; s.folded[name] = time.time(); s.n["folds"] += 1; s.n["rows folded"] += n; s.n["fold ms"] += ms(t); print("folded", name, n, w.name, json.dumps(T | {"all_ms": ms(t)}), flush=True)
             for o in (d, d0["version"]): o and vx("disk", "remove", o, check=False)
@@ -277,7 +284,7 @@ class H(http.server.BaseHTTPRequestHandler):
             try:
                 with P.c: busy = a["db"] in P.folding; P.folding.add(a["db"])
                 if busy: return s.out(409, "it is being written\n")
-                P.fold(a["db"], body.decode().splitlines(), a.get("size")); return s.out(200, "ok\n")
+                P.fold(a["db"], body.decode().splitlines(), a.get("size"), bulk=a.get("bulk") == "1"); return s.out(200, "ok\n")
             except Exception as e: return s.out(500, repr(e)[:1000] + "\n")
         if u.path == "/restore" and P:
             try: return s.out(200, json.dumps(P.restore(a["db"])) + "\n")
