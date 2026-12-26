@@ -1,5 +1,7 @@
 # Snoozehouse
 
+[MIT license](LICENSE) · [Third-party notices](NOTICE.md) · [Evidence and offline checks](results/README.md) · [Run it](#run-it) · [What is new](#what-is-new)
+
 **ClickHouse that sleeps until you ask.** A shared gate accepts events even when the customer's ClickHouse engine is asleep. On a query, [virtax](https://virtax.dev) forks a warm, empty engine and plugs in a copy of the customer's disk. The engine replays pending events, answers the query and retires after 15 quiet seconds.
 
 [![Watch the 2:53 demo of 1,000 private databases](docs/poster.jpg)](film/out/master_16x9.mp4)
@@ -218,7 +220,7 @@ The earlier measurements used a scripted deployment. The new two-worker run used
 
 ## What is new
 
-We built the gate, node, keeper, Terraform setup, experiments and film during the hackathon from 22 to 26 December 2026. The existing film renderer and verifier predate the project. [NOTICE.md](NOTICE.md) lists third-party work. ClickHouse and virtax are used as released.
+We built the gate, node, keeper, Terraform setup, experiments and film during the hackathon from 22 to 26 December 2026. The existing film renderer and verifier predate the project. We added the cluster recorder, replay, experiment checks and both film presentations during the hackathon. [NOTICE.md](NOTICE.md) lists third-party work. ClickHouse and virtax are used as released.
 
 ## What is where
 
