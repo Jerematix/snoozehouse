@@ -1,166 +1,218 @@
 1
-00:00:01,000 --> 00:00:03,200
-A thousand private databases.
+00:00:01,000 --> 00:00:05,020
+Every house on this street is
+a private ClickHouse database.
 
 2
-00:00:04,280 --> 00:00:07,960
-Five billion rows. Two spot machines.
+00:00:06,140 --> 00:00:10,340
+There are a thousand of them,
+with five billion rows between them.
 
 3
-00:00:09,080 --> 00:00:13,380
-Now, send a new event to
-every single customer.
+00:00:10,960 --> 00:00:14,380
+And we're running the whole
+street on two spot workers.
 
 4
-00:00:14,173 --> 00:00:18,873
-Take this house. A new event
-arrives at two in the morning.
+00:00:15,167 --> 00:00:17,327
+Here's a funny thing
+about hosting databases.
 
 5
-00:00:19,833 --> 00:00:23,353
-Do we really need to wake up ClickHouse,
-just to take a delivery?
+00:00:18,107 --> 00:00:21,647
+A customer sends you one tiny
+event at two in the morning.
 
 6
-00:00:24,548 --> 00:00:28,328
-Let it snooze. This is Snoozehouse.
+00:00:22,427 --> 00:00:24,287
+Do you really need to wake
+up ClickHouse for that?
 
 7
-00:00:29,108 --> 00:00:34,688
-A shared gate saves each delivery
-to a log on disk, then confirms it.
+00:00:25,484 --> 00:00:28,044
+With Snoozehouse, you can let it sleep.
 
 8
-00:00:35,608 --> 00:00:37,448
-ClickHouse can sleep between batches.
+00:00:29,064 --> 00:00:32,424
+We built a shared gate that
+writes the event to a log on disk
 
 9
-00:00:38,691 --> 00:00:40,631
-Then a question knocks.
+00:00:32,424 --> 00:00:34,284
+and confirms the delivery.
 
 10
-00:00:42,131 --> 00:00:44,951
-Virtax forks a ClickHouse
-that's already warm.
+00:00:35,224 --> 00:00:36,224
+ClickHouse can catch up later.
 
 11
-00:00:45,671 --> 00:00:47,991
-A copy of the customer's disk plugs in.
+00:00:37,127 --> 00:00:39,347
+Here's the part I love about virtax.
 
 12
-00:00:48,751 --> 00:00:52,771
-The engine catches up from the log,
-and the lights go on.
+00:00:40,207 --> 00:00:43,967
+We capture ClickHouse while it's
+warm and still completely empty.
 
 13
-00:00:53,808 --> 00:00:55,388
-For the biggest customer,
+00:00:45,167 --> 00:00:46,347
+When a query comes in,
 
 14
-00:00:55,388 --> 00:00:59,108
-we grouped a billion events by
-country and added up the amounts.
+00:00:46,967 --> 00:00:51,227
+virtax forks that machine and plugs
+in a copy of the customer's disk.
 
 15
-00:01:00,168 --> 00:01:02,668
-Here's the first run, and the second.
+00:00:52,127 --> 00:00:54,587
+We replay the new rows and run the query.
 
 16
-00:01:03,948 --> 00:01:07,288
-Fifteen quiet seconds,
-and it dozes off again.
+00:00:55,773 --> 00:00:56,773
+Have a look at the cluster.
 
 17
-00:01:08,516 --> 00:01:09,836
-Remember those deliveries?
+00:00:57,493 --> 00:01:00,453
+We put a million and a
+half rows in one database.
 
 18
-00:01:10,736 --> 00:01:15,296
-We sent a different marker to
-each of the thousand databases,
+00:01:01,553 --> 00:01:04,313
+Now we're sending it a
+random six digit number.
 
 19
-00:01:15,916 --> 00:01:18,256
-while their ClickHouse engines slept.
+00:01:05,473 --> 00:01:09,093
+The write's confirmed, and there's
+still no machine attached to the data.
 
 20
-00:01:19,444 --> 00:01:22,784
-Then we asked for them
-back, in random order.
+00:01:09,992 --> 00:01:11,592
+Let's ask for that number back.
 
 21
-00:01:24,064 --> 00:01:29,564
-Every house had to return its own marker,
-exactly once, and the right row count.
+00:01:13,232 --> 00:01:14,612
+There it is, on this machine.
 
 22
-00:01:31,584 --> 00:01:33,764
-A thousand out of a thousand.
+00:01:15,752 --> 00:01:19,112
+Now watch what happens when we
+leave it alone for fifteen seconds.
 
 23
-00:01:35,012 --> 00:01:38,272
-Until one customer goes wild.
+00:01:20,832 --> 00:01:23,612
+The machine goes away,
+along with its disk copy.
 
 24
-00:01:38,992 --> 00:01:44,192
-Questions pile up, and more machines roll
-in, all by themselves, in about a minute.
+00:01:24,832 --> 00:01:26,332
+Ask the same question again,
 
 25
-00:01:44,952 --> 00:01:47,412
-The queue melts away,
-and they roll out again.
+00:01:27,132 --> 00:01:29,332
+and a different machine
+gives us the same number.
 
 26
-00:01:48,600 --> 00:01:54,320
-Now we pull the plug, on the
-machine that takes in new rows.
+00:01:30,441 --> 00:01:33,021
+So we tried it with
+all thousand databases.
 
 27
-00:01:55,660 --> 00:01:56,780
-Another one picks up.
+00:01:34,041 --> 00:01:35,301
+Each one got a different number.
 
 28
-00:01:56,780 --> 00:02:02,440
-Twenty-four seconds,
-and not a single row is lost.
+00:01:36,301 --> 00:01:40,161
+The gate confirmed every write
+in under a second and a half,
 
 29
-00:02:03,973 --> 00:02:07,753
-But how do you fork a billion
-rows in cloud storage?
+00:01:40,161 --> 00:01:42,541
+without opening a single
+customer database.
 
 30
-00:02:08,973 --> 00:02:10,473
-Do you copy the entire bucket?
+00:01:43,431 --> 00:01:45,591
+Then we went back in random order.
 
 31
-00:02:11,773 --> 00:02:14,873
-Watch. Both disks point
-to the same blocks.
+00:01:46,371 --> 00:01:50,751
+Did every customer get their own number
+exactly once, and the right row count?
 
 32
-00:02:15,373 --> 00:02:17,413
-Only changes go into a new layer.
+00:01:52,091 --> 00:01:53,091
+All thousand did.
 
 33
-00:02:18,358 --> 00:02:20,918
-We added one row to the fork.
+00:01:54,134 --> 00:01:55,874
+What about a much bigger query?
 
 34
-00:02:21,838 --> 00:02:25,058
-Then we threw that machine away
-and opened the original again.
+00:01:56,954 --> 00:02:01,114
+Grouping a billion rows by country
+took just over forty two seconds.
 
 35
-00:02:26,018 --> 00:02:28,218
-Exactly one billion rows.
+00:02:01,914 --> 00:02:04,114
+Most of that time went
+into the query itself.
 
 36
-00:02:29,138 --> 00:02:31,078
-The extra row was gone.
+00:02:05,014 --> 00:02:07,254
+Run it again and we're under eight.
 
 37
-00:02:32,580 --> 00:02:37,720
-Snoozehouse. ClickHouse
-that sleeps, until you ask.
+00:02:08,253 --> 00:02:11,753
+When one customer gets busy,
+we add spot workers.
+
+38
+00:02:12,513 --> 00:02:14,753
+You can see them joining here in the logs.
+
+39
+00:02:16,013 --> 00:02:19,673
+About a minute later they're
+ready to run virtax forks.
+
+40
+00:02:20,655 --> 00:02:22,275
+We even pulled the plug on the gate.
+
+41
+00:02:23,235 --> 00:02:26,435
+While clients kept retrying,
+another machine picked up the log.
+
+42
+00:02:27,315 --> 00:02:30,415
+Twenty four seconds later
+we were taking writes again.
+
+43
+00:02:31,335 --> 00:02:32,835
+Every row was there.
+
+44
+00:02:33,809 --> 00:02:34,809
+Want to test a migration?
+
+45
+00:02:35,369 --> 00:02:39,469
+With virtax we can give you a private
+fork, even for a billion rows.
+
+46
+00:02:40,029 --> 00:02:41,569
+Try the change and throw it away.
+
+47
+00:02:43,399 --> 00:02:47,659
+That's Snoozehouse.
+ClickHouse that sleeps until you ask.
+
+48
+00:02:48,559 --> 00:02:49,559
+Built on virtax.

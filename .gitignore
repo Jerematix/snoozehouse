@@ -21,6 +21,7 @@ film/refs/
 film/screens/
 film/out/*
 !film/out/master_16x9.mp4
+!film/out/proof.mp4
 !film/out/captions.srt
 !film/out/verify.json
 film/voice/voice-id.txt

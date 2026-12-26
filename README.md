@@ -2,13 +2,40 @@
 
 **ClickHouse that sleeps until you ask.** A shared gate accepts events even when the customer's ClickHouse engine is asleep. On a query, [virtax](https://virtax.dev) forks a warm, empty engine and plugs in a copy of the customer's disk. The engine replays pending events, answers the query and retires after 15 quiet seconds.
 
-[![Watch the 2:42 demo of 1,000 private databases](docs/poster.jpg)](film/out/master_16x9.mp4)
+[![Watch the 2:53 demo of 1,000 private databases](docs/poster.jpg)](film/out/master_16x9.mp4)
 
-[Watch the film](film/out/master_16x9.mp4) · [Captions](film/out/captions.srt) · [Measured results](results/scale) · [Reproduce the run and estimate storage charges](docs/scale.md)
+[Watch the film](film/out/master_16x9.mp4) · [Watch the 26-second cluster replay](film/out/proof.mp4) · [Captions](film/out/captions.srt) · [Measured results](results/scale) · [Reproduce the run and estimate storage charges](docs/scale.md)
+
+## Follow one write
+
+At **0:56** in the film we follow one real write on a separate deployment of virtax 0.1.19. The gate accepted the random marker **300012** while no VM had the customer's data attached. Both query responses were `1500001  1  300012` (total rows, marker count, marker value).
+
+| Time in [the recording](results/proof/cluster.ndjson) | Observation |
+| --- | --- |
+| 3.013 s | The gate confirmed the write. A subsequent snapshot still showed zero attached copies. |
+| 3.541 s | The first query had answered. VM `mch_b3343020…` on worker `w1` had a private disk attached. |
+| 19.585 s | The recorder observed that VM and its disk copy gone after the 15 s idle timeout. |
+| 20.106 s | The same query succeeded with VM `mch_4c87f9aa…` on `w1`, a new disk copy and the same original version. |
+
+Replay all 14 events with full IDs from the repository root. This works offline with Python 3 and the standard library.
+
+```sh
+python3 demo/replay.py           # original elapsed time
+python3 demo/replay.py --check   # verify the recorded invariants immediately
+```
+
+For a **fresh** marker, use a quiet disposable deployment with two workers from [Run it](#run-it). Once setup reports ready, run these commands from the repository root **before** destroying the deployment.
+
+```sh
+gcp/record.sh > fresh.ndjson
+python3 demo/replay.py --check fresh.ndjson
+```
+
+The [recorder](demo/record.py) loads one 1.5-million-row synthetic database and calls the customer API. It observes the machine and disk lists on the cluster. It never forces a retirement. Each run creates a new database, which remains until teardown. Use `terraform -chdir=terraform destroy` for the disposable deployment as soon as the test is over. The [film notes](film/SOURCES.md) distinguish the runs and clocks.
 
 ## A thousand sleeping databases
 
-The new test used two spot workers in Google Cloud, three control VMs and one load generator. The gate and empty engines stayed up. Customers had separate keys, disk versions and tokens. The test opened databases in small groups.
+The larger test used two spot workers in Google Cloud, three control VMs and one load generator. The gate and empty engines stayed up. Customers had separate keys, disk versions and tokens. The test opened databases in small groups.
 
 | Measurement, 26 December 2026 | Result |
 | --- | ---: |
@@ -126,7 +153,7 @@ databases are made up. 90 % of the questions go to one database. Workers: 1 to 4
 
 ## What it costs
 
-The [1,000-database experiment](docs/scale.md#what-this-run-cost) cost an estimated **$1.12 in storage operations and Rapid transfer**, or roughly **€1.50 including compute and other infrastructure** for this one test. Both figures are estimates based on recorded usage and list prices. The following monthly model uses the earlier 100-database workload.
+The [1,000-database experiment](docs/scale.md#what-this-run-cost) cost an estimated **$1.12 in storage operations and Rapid transfer**, or roughly **€1.50 including compute and other infrastructure** for this one test. Both figures are estimates based on recorded usage and list prices. The following monthly model uses the earlier 100-database workload. It excludes any commercial virtax license. See [hosting assumptions](docs/scale.md#hosting-economics) before using it as a budget.
 
 `src/costs.py`, an estimate from Google's list prices for europe-west1 without tax: a month with 100 databases, 1.1 billion rows, 45,500 new
 rows a second around the clock and the questions of the day above at their real speed. Not a bill.
@@ -187,7 +214,7 @@ Run the [new scale experiment](docs/scale.md#reproduce-the-test) before destroyi
     gcp/deploy.sh                        # after an apply with changed programs: put them on the nodes that run; also goes on with a setup that broke off
     gcp/stop.sh; gcp/start.sh            # stop paying for the machines, start them again
 
-The earlier measurements used a scripted deployment. The new two-worker run used Terraform on Google Cloud. The first boot exposed a missing `vx` client. We added a checksum-verified install for the configured virtax release, updated the setup bundle with Terraform and resumed bootstrap on the same VMs with `gcp/deploy.sh`. The updated bundle completed the test. A second deployment from an empty project would incur another set of charges.
+The earlier measurements used a scripted deployment. The new two-worker run used Terraform on Google Cloud. The first boot exposed a missing `vx` client. We added a checksum-verified install for the configured virtax release, updated the setup bundle with Terraform and resumed bootstrap on the same VMs with `gcp/deploy.sh`. The updated bundle completed the test. The small marker recording then verified the updated bootstrap from an empty project without manual intervention.
 
 ## What is new
 

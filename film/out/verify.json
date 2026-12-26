@@ -1,20 +1,20 @@
 {
- "when": "2026-12-26T00:39:46.276Z",
+ "when": "2026-12-26T01:17:12.535Z",
  "checks": [
   {
    "name": "determinism",
    "pass": true,
-   "detail": "frame 137s: e9315e34f94bc7f49ffcbc204efe637d / e9315e34f94bc7f49ffcbc204efe637d"
+   "detail": "frame 88s: 6dff50d7e9fd7539b6c1436520ae76c2 / 6dff50d7e9fd7539b6c1436520ae76c2"
   },
   {
    "name": "loudness",
    "pass": true,
-   "detail": "-16.2 LUFS integrated, true peak -3.5 dBTP (target -16 ±1, ≤ -1.5)"
+   "detail": "-16.3 LUFS integrated, true peak -4.1 dBTP (target -16 ±1, ≤ -1.5)"
   },
   {
    "name": "flashes",
    "pass": true,
-   "detail": "max 0 flash(es) in any second (0 large luminance transitions in 162.1 s)"
+   "detail": "max 0 flash(es) in any second (0 large luminance transitions in 172.6 s)"
   },
   {
    "name": "contrast ink on ground",
@@ -72,10 +72,15 @@
    "detail": "16.65:1 (min 4.5:1)"
   },
   {
+   "name": "captions",
+   "pass": true,
+   "detail": "406 words, complete script, no overlapping subtitles"
+  },
+  {
    "name": "audio-only",
    "pass": true,
-   "detail": "Local Whisper small.en, 97.9% ordered word similarity to the script in the final mix"
+   "detail": "Local Whisper small.en, 94.8% ordered word similarity to the script in the final mix"
   }
  ],
- "transcript": "A thousand private databases. Five billion rows. Two spot machines. Now send a new event to every single customer. Take this house. A new event arrives at two in the morning. Do we really need to wake up Clickhouse just to take a delivery? Let it snooze. This is Snooze house. A shared gate saves each delivery to a log on disk, then confirms it. Clickhouse can sleep between batches. Then a question knocks. Vertex forks a Clickhouse that's already warm. A copy of the customer's disk plugs in, the engine catches up from the log, and the lights go on. For the biggest customer, we grouped a billion events by country and added up the amounts. Here's the first run, and the second. 15 quiet seconds, and it dozes off again. Remember those deliveries? We sent a different marker to each of the thousand databases while their Clickhouse engines slept. Then we asked for them back, in random order. Every house had to return its own marker exactly once and the right row count. A thousand out of a thousand. Until one customer goes wild. Questions pile up and more machines roll in, all by themselves, in about a minute. The queue melts away, and they roll out again. Now we pull the plug on the machine that takes in new rows. Another one picks up. 24 seconds, and not a single row is lost. But how do you fork a billion rows in cloud storage? Do you copy the entire bucket? Watch. Both disks point to the same blocks. Only changes go into a new layer. We added one row to the fork. Then we threw that machine away and opened the original again. Exactly one billion rows. The extra row was gone. Snooze House. Clickhouse that sleeps until you ask."
+ "transcript": "Every house on this street is a private click house database. There are a thousand of them, with five billion rows between them. And we're running the whole street on two spot workers. Here's a funny thing about hosting databases. A customer sends you one tiny event at two in the morning. So you really need to wake up click house for that. With snooze house, you can let it sleep. We built a shared gate that writes the event to a log on disk and confirms the delivery. Click house can catch up later. Here's the part I love about Vertex. We capture click house while it's warm and still completely empty. When a query comes in, Vertex forks that machine and plugs in a copy of the customer's disk. We replay the new rows and run the query. Have a look at the cluster. We put a million and a half rows in one database. Now we're sending it a random six digit number. The writes confirmed and there's still no machine attached to the data. Let's ask for that number back. There it is on this machine. Now watch what happens when we leave it alone for 15 seconds. The machine goes away, along with its disk copy. Ask the same question again and a different machine gives us the same number. So we tried it with all thousand databases. Each one got a different number. The gate confirmed every write in under a second and a half without opening a single customer database. Then we went back in random order. Did every customer get their own number exactly once and the right row count? All thousand did. What about a much bigger query? Grouping a billion rows by country took just over 42 seconds. Most of that time went into the query itself. Run it again and we're under eight. When one customer gets busy we add spot workers. You can see them joining here in the logs. About a minute later they're ready to run Vertex forks. We even pulled the plug on the gate. While clients kept retrying another machine picked up the log. 24 seconds later we were taking writes again. Every row was there. Want to test a migration? With Vertex we can give you a private fork even for a billion rows. Try the change and throw it away. That's Snooze House. Click house that sleeps until you ask. Built on Vertex."
 }

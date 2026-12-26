@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "ms": 11,
+      "event": "start",
+      "db": "prooffb07b3",
+      "utc": "2026-12-26T01:07:20.386958+00:00"
+    },
+    {
+      "ms": 2997,
+      "event": "seed",
+      "rows": 1500000,
+      "version": "dsk_c54562e890204334535d",
+      "point": "pnt_226976e7d1863b7785b9"
+    },
+    {
+      "ms": 3008,
+      "event": "asleep",
+      "attached": 0,
+      "workers": [
+        "w0",
+        "w1"
+      ],
+      "epoch": 1
+    },
+    {
+      "ms": 3008,
+      "event": "send",
+      "marker": 300012
+    },
+    {
+      "ms": 3013,
+      "event": "ack",
+      "marker": 300012
+    },
+    {
+      "ms": 3023,
+      "event": "still_asleep",
+      "attached": 0,
+      "workers": [
+        "w0",
+        "w1"
+      ],
+      "epoch": 1
+    },
+    {
+      "ms": 3023,
+      "event": "query",
+      "sql": "SELECT count(), countIf(org=999), anyIf(user, org=999) FROM events"
+    },
+    {
+      "ms": 3532,
+      "event": "answer",
+      "tsv": "1500001\t1\t300012",
+      "worker": "w1",
+      "warm": false,
+      "open_ms": 365,
+      "fetch_ms": 74,
+      "rows_fetched": 1,
+      "query_ms": 68,
+      "total_ms": 507
+    },
+    {
+      "ms": 3541,
+      "event": "attached",
+      "machine": "mch_b33430201f206ebd0d08",
+      "on": "w1",
+      "phase": "running",
+      "disk": "dsk_60ca14b5cbec36aef595",
+      "name": "spare-S"
+    },
+    {
+      "ms": 19585,
+      "event": "retired",
+      "machine": "mch_b33430201f206ebd0d08",
+      "disk": "dsk_60ca14b5cbec36aef595",
+      "version": "dsk_c54562e890204334535d",
+      "attached": 0
+    },
+    {
+      "ms": 19585,
+      "event": "query",
+      "sql": "SELECT count(), countIf(org=999), anyIf(user, org=999) FROM events"
+    },
+    {
+      "ms": 20097,
+      "event": "answer",
+      "tsv": "1500001\t1\t300012",
+      "worker": "w1",
+      "warm": false,
+      "open_ms": 370,
+      "fetch_ms": 75,
+      "rows_fetched": 1,
+      "query_ms": 64,
+      "total_ms": 509
+    },
+    {
+      "ms": 20105,
+      "event": "attached",
+      "machine": "mch_4c87f9aa808903a776f4",
+      "on": "w1",
+      "phase": "running",
+      "disk": "dsk_fd9e268f444d696460ec",
+      "name": "spare-S"
+    },
+    {
+      "ms": 20106,
+      "event": "verified",
+      "version": "dsk_c54562e890204334535d",
+      "marker": 300012
+    }
+  ],
+  "keeper": [
+    "17:42:17 start w0 for 72 processors asked for, 16 there",
+    "17:42:17 start w3 for 72 processors asked for, 16 there",
+    "17:42:24 w3 is on after 7.9 s",
+    "17:42:25 w0 is on after 8.4 s",
+    "17:43:15 w3 serves after 58.7 s",
+    "17:43:20 w0 serves after 64.0 s"
+  ]
+}

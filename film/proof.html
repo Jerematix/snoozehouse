@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Snoozehouse · virtax cluster recording</title>
+<link rel="stylesheet" href="brand/tokens.css">
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 500 32px var(--font-sans) }
+  #stage { padding: 54px 84px }
+  header, footer { display: flex; align-items: center; justify-content: space-between }
+  h1 { margin: 0 0 9px; font-size: 55px }
+  time { font: 500 51px monospace; color: #85e3cd }
+  .sub, .tick, footer { color: #b6c3e8 }
+  #track { height: 7px; background: #394873; margin-top: 37px }
+  #bar { background: #85e3cd; height: 7px; width: 0 }
+  main { height: 720px; margin-bottom: 27px; padding: 25px 34px; background: #0a1126; border-radius: 0 0 24px 24px }
+  .row { display: grid; grid-template-columns: 185px 320px 1fr; white-space: pre; font: 500 29px/47px monospace }
+  .name { color: #a7bafa }
+  .send, .answer, .ack { color: #ffc861 }
+  .verified, .attached { color: #85e3cd }
+  footer { font-size: 29px }
+  #state { color: var(--ink); font-size: 35px; font-weight: 600 }
+</style>
+<body>
+<div id="stage">
+  <header>
+    <div><h1>Snoozehouse &nbsp; / &nbsp; virtax cluster recording</h1>
+      <div class="sub" id="source"></div>
+    </div>
+    <time></time>
+  </header>
+  <div id="track"><div id="bar"></div></div>
+  <main></main>
+  <footer><span id="state"></span><span>gcp/record.sh &nbsp; · &nbsp; vx machine list &nbsp; · &nbsp; vx disk list</span></footer>
+</div>
+<script type="module">
+import { defineFilm } from './lib/runtime.js';
+const el = selector => document.querySelector(selector);
+const clock = ms => (ms/1000).toFixed(3) + ' s';
+function summary(e) {
+  switch (e.event) {
+    case 'start': return 'database ' + e.db;
+    case 'seed': return e.rows + ' rows   ' + e.version + '   ' + e.point;
+    case 'asleep':
+    case 'still_asleep': return e.attached + ' attached   workers ' + e.workers.join(', ') + '   epoch ' + e.epoch;
+    case 'send':
+    case 'ack': return 'user = ' + e.marker;
+    case 'query': return e.sql;
+    case 'answer': return e.tsv.split('\t').join('   ') + '    ' + e.worker + '    open ' + e.open_ms + ' ms    SQL ' + e.query_ms + ' ms';
+    case 'attached': return e.machine + '  ' + e.disk + '  ' + e.phase + ' on ' + e.on;
+    case 'retired': return e.machine + '  ' + e.disk + '  removed';
+    case 'verified': return 'marker ' + e.marker + '   same original ' + e.version;
+  }
+}
+defineFilm({
+  fonts: [500,600,700].map(w=>w+' 32px "Instrument Sans"'),
+  async build() {
+    const {events} = await (await fetch('trace.json')).json();
+    el('#source').textContent = '1× replay   /   ' + events[0].utc.slice(0,19).replace('T',' ') + ' UTC   /   synthetic data';
+    for (const e of events) {
+      const row = document.createElement('div');
+      row.className = 'row ' + e.event;
+      for (const [type,value] of [['tick',clock(e.ms)],['name',e.event],['data',summary(e)]]) {
+        const span = document.createElement('span');
+        span.className = type;
+        span.textContent = value;
+        row.appendChild(span);
+      }
+      el('main').appendChild(row);
+    }
+    const last = events.at(-1).ms;
+    return {duration: Math.ceil(last/1000)+5, events, last};
+  },
+  paint(t,{events,last}) {
+    const ms = Math.min(Math.floor(t*1000),last);
+    el('time').textContent = clock(ms);
+    el('#bar').style.width = 100*ms/last + '%';
+    [...el('main').children].forEach((row,i)=>row.style.visibility=events[i].ms<=ms?'visible':'hidden');
+    el('#state').textContent = ms>=last ? 'Same marker returned once on each of two VMs' :
+      ms>=events[9].ms ? 'Opening a second copy' :
+      ms>=events[8].ms ? 'No queries sent for '+((ms-events[7].ms)/1000).toFixed(1)+' s   /   idle timeout 15 s' :
+      ms>=events[3].ms ? 'Checking the first response' : 'Preparing a private database';
+  }
+});
+</script>
+</body>
+</html>

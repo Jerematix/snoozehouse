@@ -1,11 +1,11 @@
 // Snoozehouse. One world, seen by one camera, painted from t alone: a street at night, a house for each database. Light on means awake.
-// Recorded runs: scale.json (see tools/scale_data.py) and the original overload and failover tests in data.json.
+// Recorded runs: trace.json (demo/replay.py), scale.json (see tools/scale_data.py) and the original overload and failover tests in data.json.
 import { defineFilm, layer, css, html } from './lib/runtime.js';
 import { prog, ease, lerp, clamp01, seeded, track } from './lib/motion.js';
 import { buildCaptions, captionAt } from './lib/captions.js';
 const C = { cream: '#f7f0e1', dim: '#aab3d0', on: '#ffc861', off: '#1b2342', red: '#ff8a6b', ink: '#161c33', body: '#46538a', edge: '#7685bd' };
 const SANS = '"Instrument Sans"'; let D, g;
-const GAP = { h1: .5, h2: 1.0, i1: 1.0, w1: .9, w2: 1.2, s1: 1.0, s2: 1.1, r1: 1.1, p1: 1.3, c1: .8, c2: 1.4, e1: 0 }, ORDER = Object.keys(GAP);
+const GAP = { h1: .6, h2: .56, i1: .78, w1: .77, w2: .7, w3: .95, s1: .72, s2: 1.0, scan: .85, r1: .72, p1: .95, c1: 1.8, e1: 0 }, ORDER = Object.keys(GAP);
 const HERO = 84, WILD = 12, col = (i) => i % 25, row = (i) => Math.floor(i / 25), HX = (i) => 192 + col(i) * 64, HY = (i) => 220 + row(i) * 140, TX = [760, 1160, 360, 1560], TY = 700;
 const LOOK = [...Array(100).keys()].map((i) => { const r = seeded(900 + i); return { w: 42 + r() * 10, h: 44 + r() * 22, roof: 14 + r() * 12, kind: Math.floor(r() * 3), wall: ['#33406d', '#3f3a6b', '#2f4a68', '#4a3f66', '#38456f'][Math.floor(r() * 5)], top: ['#5a4a7c', '#4a5a8c', '#6b4d6d', '#3f5f80'][Math.floor(r() * 4)], ch: r() < .5 ? -1 : 1, z: r() }; }); LOOK[HERO] = { w: 50, h: 58, roof: 24, kind: 0, wall: '#3f3a6b', top: '#6b4d6d', ch: 1, z: .1 };
 const fmt = (n) => Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g, ',');
@@ -52,11 +52,11 @@ const head = (s, sub, o) => a1(o, () => { txt(s, 100, 110, { size: 56, w: 700 })
 const mint = '#85e3cd';
 function city(t, K, p, win) {
   const { S, E } = K, start = t < S.h2, end = t > S.e1-.5, back = t >= S.s2 && !end;
-  const opacity = end ? p(S.e1-.48,.55) : start ? 1-p(S.h2-.8,.75,ease.inOut) : win(S.s1-.4,S.r1+.15,.7);
+  const opacity = end ? p(S.e1-.48,.55) : start ? 1-p(S.h2-.8,.75,ease.inOut) : win(S.s1-.4,S.scan+.15,.7);
   if (!opacity) return;
   a1(opacity, () => {
     sky(2,1920,1080,0);
-    const delivery = end ? 0 : start ? p(K.send, E.h1-K.send-.4,ease.inOut) : p(S.s1+.5, E.s1-S.s1-2,ease.inOut);
+    const delivery = end || start ? 0 : p(S.s1+.5, E.s1-S.s1-2,ease.inOut);
     const done = back ? Math.floor(1000*p(S.s2+.65,K.score-S.s2-1,ease.linear)) : 0;
     const rise = start ? p(.25,2,ease.inOut) : 1;
     const area = 20, w = 34, h = 31;
@@ -87,7 +87,7 @@ function city(t, K, p, win) {
       metric(104,'1,000','private databases',S.h1-.5);
       metric(715,fmt(D.test.rows),'synthetic events',K.billion-.2);
       metric(1480,String(D.test.workers),'spot workers',K.spot-.2);
-      a1(p(K.send-.2,.4),()=>{txt('One new event per house',102,915,{size:40,w:600});txt((D.test.bytes/2**30).toFixed(1)+' GiB in data parts    ·    3 control VMs    ·    1 test client',1814,915,{size:30,al:'right',c:C.dim});});
+      a1(p(K.billion-.2,.4),()=>{txt('Snoozehouse    /    built on virtax',102,915,{size:40,w:600});txt((D.test.bytes/2**30).toFixed(1)+' GiB in data parts    ·    3 control VMs    ·    1 test client',1814,915,{size:30,al:'right',c:C.dim});});
     } else {
       head(back?'Did every house get the right delivery?':'A different marker for each house',
            back?'Gold means delivered. Green means the marker and total matched.':'A gold door means the gate confirmed the write.',1);
@@ -99,53 +99,134 @@ function city(t, K, p, win) {
   });
 }
 
-function forkScene(t,K,p,win) {
-  const {S,E}=K, d=D.test.fork, centre={al:'center'};
-  a1(win(S.c1-.4,S.e1-.33,.6),()=>{
-    const split=p(K.watch-.2,1.05,ease.inOut), extra=p(K.add,.65,ease.inOut), drop=p(K.drop,.65,ease.inOut), fresh=p(K.reopen,.7,ease.inOut);
-    const l=960-split*438, r=960+split*438;
-    const base=fmt(d.seed_rows), size=(d.active_part_bytes/2**30).toFixed(1);
-    head('How do you fork a billion rows?', 'One committed disk version   /   '+size+' GiB in ClickHouse parts   /   Google Cloud Storage',1);
-    const wireTo=(x,alpha)=>a1(alpha,()=>{
-      wire([[x,511],[x,588],[960,588],[960,702]],C.edge,5);
-      for(let j=0;j<4;j++) {
-        let q=(t*.47+j*.25)%1;
-        const xx=lerp(x,960,clamp01((q-.2)/.6));
-        dot(xx,q<.2?511+q*385:q<.8?588:588+570*(q-.8),6,C.cream);
-      }
-    });
-    wireTo(l,1);wireTo(r,split*(1-drop));
-    const diskTop=(x,copy)=> {
-      const a=copy?split*(1-drop):1, ink=copy?C.on:mint;
-      a1(a,()=>{
-        at_(x,395-(copy?drop*90:0),1,()=>{
-          disk(0,-29,78,t*.65,copy?'#ffd88e':'#9ae6d8');
-          txt(copy?'Private fork':fresh?'Reopened original':'Original',0,-145,{size:42,w:600,c:ink,...centre});
-          txt(fmt(copy && extra>.5 ? d.private_fork.rows : d.seed_rows),0,99,{size:54,w:700,...centre});
-          if(copy) a1(extra,()=>{box(72,-82,156,62,15,C.on);txt('+1 row',150,-39,{size:34,w:700,c:C.ink,...centre});});
-        });
+const panel = '#101833', stroke = '#41517e';
+function mono(text,x,y,size,c=C.cream,al='left') {
+  g.font = '500 '+size+'px ui-monospace, Menlo, Consolas, monospace';
+  g.textAlign=al; g.textBaseline='alphabetic'; g.fillStyle=c; g.fillText(text,x,y);
+}
+function surface(label,sub){
+  sky(2,1920,1080,0);
+  head(label,sub,1);
+}
+
+// The recorder polls vx and asks the customer API. The playback clock follows
+// the narration, while the times on the left are always the recorder's own.
+function traceScene(t,K,p,win) {
+  const {S}=K;
+  a1(win(S.w2-.55,S.s1-.18,.48),()=>{
+    const [start,seed,idle,send,ack,still,q,a,m,gone,q2,b,n,done]=D.trace.events;
+    const id=s=>s.slice(0,12);
+    const first=K.request+(a.ms-q.ms)/1000, retire=K.retire;
+    const again=K.again+(b.ms-q2.ms)/1000;
+    const marker=String(send.marker);
+    surface('One number. Two virtax VMs.', 'Recorded cluster run   /   '+start.utc.slice(0,10)+'   /   separate test   /   edited for time');
+    mono('gcp/record.sh',1818,106,32,mint,'right');
+    box(100,204,1092,672,28,'#0a1126',stroke,2);
+    txt('Cluster log',150,274,{size:41,w:600});
+    mono(start.db,1140,271,31,C.dim,'right');
+    wire([[150,309],[1140,309]],stroke,2);
+    const lines=[
+      [S.w2+.1,seed,'seed',fmt(seed.rows)+' rows'],
+      [K.point,seed,'vx point',id(seed.point)],
+      [K.point+.48,idle,'vx disk','0 attached to this database'],
+      [K.send,send,'insert','user = '+marker,C.on],
+      [K.acknowledge,ack,'gate','write confirmed',mint],
+      [K.acknowledge+.28,still,'vx disk','0 attached to this database'],
+      [K.request,q,'query','count()  ·  marker'],
+      [first,a,'result',a.tsv.split('\t').join('   '),C.on],
+      [first+.18,m,'vx machine',id(m.machine)+'  on  '+m.on,mint],
+      [first+.44,m,'vx disk',id(m.disk)+'  attached'],
+      [retire,gone,'retired',id(gone.machine)+'  removed',C.dim],
+      [K.again,q2,'query','same SQL'],
+      [again,b,'result',b.tsv.split('\t').join('   '),C.on],
+      [again+.18,n,'vx machine',id(n.machine)+'  on  '+n.on,mint],
+      [again+.38,done,'verified','same marker, new machine',mint],
+    ];
+    const shown=lines.filter(r=>t>=r[0]);
+    const scroll=shown.slice(8).reduce((sum,r)=>sum+p(r[0],.17),0);
+    g.save();g.beginPath();g.rect(122,323,1050,518);g.clip();
+    shown.forEach(([at,e,source,detail,c],i)=>{
+      const y=376+63*(i-scroll);
+      a1(p(at,.18),()=>{
+        mono((e.ms/1000).toFixed(2)+'s',152,y,27,C.dim);
+        mono(source,306,y,29,'#9dacdf');
+        mono(detail,568,y,30,c);
       });
-    };
-    diskTop(l,false);diskTop(r,true);
-    a1(win(K.bucket-1,K.watch+.1),()=>txt('Copy the bucket?',1360,385,{size:43,c:C.on,w:600}));
-    a1(split*(1-drop),()=>{
-      const v=d.private_fork, segment=(x,label,value,color)=>{
-        txt(label,x-8,919,{size:32,c:C.cream,al:'right',w:500});
-        txt(value,x+8,919,{size:39,c:color,w:700});
-      };
-      segment(492,'Fork VM',v.fork_and_ready_ms+' ms',C.cream);
-      segment(960,'Copy disk',v.disk_copy_ms+' ms',C.on);
-      segment(1416,'Attach table',(v.attach_ms/1000).toFixed(2)+' s',C.cream);
     });
-    a1(p(K.layer-.25,.4)*(1-drop),()=>{box(1316,621,368,64,14,extra>.5?C.on:'#283966',C.on,2);txt(extra>.5?'One private change':'New writable layer',1500,665,{size:32,c:extra>.5?C.ink:C.cream,w:600,...centre});});
-    a1(fresh,()=>{txt('Extra rows in the original',r,332,{size:38,c:C.dim,...centre});txt(String(d.fresh_view.private_rows),r,483,{size:155,w:700,c:mint,...centre});});
-    // A single row of blocks, no duplicated base on the right.
-    box(312,702,1296,161,22,'#111932',C.edge,2);
-    for(let i=0;i<16;i++){
-      const x=346+i*77;box(x,732,68,66,8,['#5766a2','#5a7bba','#716198','#6e84bc'][i%4]);
-      for(let j=0;j<3;j++) box(x+11,747+j*13,18+((j*9+i*7)%29),5,2,'#b7c8eb');
+    g.restore();
+    box(1220,204,600,672,28,panel,stroke,2);
+    const num=t>=K.send, active=t>=first+.18 && t<retire, second=t>=again+.18, right={al:'center'};
+    txt(num?'Your marker':'Starting rows',1520,307,{size:38,c:C.dim,...right});
+    txt(num?marker:fmt(seed.rows),1520,427,{size:num?102:88,w:700,c:num?C.on:C.cream,...right});
+    wire([[1276,485],[1764,485]],stroke,2);
+    if(t<first+.18) {
+      txt(t>=K.request?'Opening database':t<K.acknowledge?'Customer at rest':'Saved at the gate',1520,610,{size:45,w:600,c:mint,...right});
+      txt(t>=K.request?'Query in flight':'No customer VM attached',1520,688,{size:35,...right});
+      txt(idle.workers.length+' spot workers available',1520,784,{size:30,c:C.dim,...right});
+    } else {
+      const row=(y,v,machine,quiet)=>{
+        txt(v.worker+'   /   '+(quiet?'retired':'running'),1276,y,{size:32,c:quiet?C.dim:mint});
+        mono(id(machine.machine),1276,y+48,33,quiet?C.dim:C.cream);
+        mono(v.tsv.split('\t')[2],1760,y+48,34,C.on,'right');
+      };
+      row(560,a,m,!active);
+      if(second) row(722,b,n,false);
+      else if(active) {
+        const f=p(first,retire-first,ease.linear);
+        txt('Idle timeout    15 s',1276,725,{size:31,c:C.dim});
+        box(1276,755,486,12,6,stroke); box(1276,755,486*f,12,6,mint);
+      } else txt('Waiting for the next query',1276,740,{size:34,c:C.dim});
     }
-    txt('Copy-on-write    /    Shared blocks in one virtax pool',960,840,{size:31,w:600,...centre});
+    mono(t<K.request?'vx machine list --json    /    vx disk list --json':q.sql,960,927,31,C.cream,'center');
+  });
+}
+
+function scanScene(t,K,p,win) {
+  a1(win(K.S.scan-.48,K.S.r1+.15,.52),()=>{
+    const [cold,repeat]=D.test.scan.runs;
+    surface('Where did the time go?','1,000,000,000 events + 1 marker   /   '+cold.worker+'   /   same result on both runs');
+    box(100,212,1720,126,22,panel,stroke,2);
+    mono(D.test.scan.sql,146,288,30,C.cream);
+    const lead=K.grouped, bar=(y,label,run,from)=>{
+      const f=p(from,1.14,ease.inOut), width=1230, scale=width/cold.seconds, x=110;
+      txt(label,x,y-37,{size:43,w:600});
+      txt(run.seconds.toFixed(2)+' s',1804,y+59,{size:73,w:700,c:C.on,al:'right'});
+      box(x,y,width,72,12,'#293660');
+      const opened=run.open_ms/1000, query=run.query_ms/1000;
+      if(opened) box(x,y,scale*opened*f,72,9,'#94a9ef');
+      box(x+scale*opened*f,y,scale*query*f,72,9,mint);
+    };
+    a1(p(lead,.5),()=>bar(481,'From a sleeping database',cold,lead));
+    a1(p(K.first,.45),()=>{
+      box(112,590,25,25,6,'#94a9ef');txt('Open '+(cold.open_ms/1000).toFixed(2)+' s',156,613,{size:32});
+      box(515,590,25,25,6,mint);txt('Query '+(cold.query_ms/1000).toFixed(2)+' s',559,613,{size:32});
+      txt('Replay '+cold.fetch_ms+' ms',1000,613,{size:32,c:C.dim});
+    });
+    a1(p(K.second,.42),()=>bar(760,'Immediate repeat',repeat,K.second));
+    txt('Client wall time includes replay and transport.',110,907,{size:30,c:C.dim});
+  });
+}
+
+function forkScene(t,K,p,win){
+  a1(win(K.S.c1-.55,K.S.e1-.32,.45),()=>{
+    const d=D.test.fork, centre={al:'center'};
+    surface('Try a migration on a private fork.','One billion rows   /   test change: one extra row');
+    box(175,250,1570,600,32,panel,stroke,2);
+    const close=p(K.drop,.65), split=p(K.branch-.4,.65,ease.inOut);
+    const card=(x,copy)=>{
+      const color=copy?C.on:mint;
+      disk(x,437,88,t*.56,copy?'#ffd88e':'#9ae6d8');
+      txt(copy?'Private fork':'Original',x,334,{size:42,w:600,c:color,...centre});
+      txt(fmt(copy && t>K.add?d.private_fork.rows:d.seed_rows),x,627,{size:65,w:700,...centre});
+      txt(copy?(t>K.add?'+1 test row':'Ready to experiment'):'Committed version',x,720,{size:39,c:color,...centre});
+    };
+    card(960-393*split,false);
+    a1(split*(1-close),()=>card(960+393*split,true));
+    a1(close,()=>{
+      txt('Changes discarded',1346,461,{size:48,w:600,...centre});
+      txt(String(d.fresh_view.private_rows),1346,626,{size:122,c:mint,w:700,...centre});
+      txt('extra rows in the original',1346,720,{size:36,c:mint,...centre});
+    });
   });
 }
 
@@ -156,18 +237,27 @@ defineFilm({
     for (const id of ORDER) { S[id] = t; voice.push({ id, t, src: `voice/en/${id}.wav`, words: V[id].words, dur: V[id].dur }); t += V[id].dur + GAP[id]; }
     const nrm = (w) => w.toLowerCase().replace(/[^a-z]/g, ''), at = (id, w, n = 1) => { for (const [x, a] of V[id].words) if (nrm(x) === w && !--n) return S[id] + a; throw Error(`${id}: ${w}`); }, E = Object.fromEntries(ORDER.map((i) => [i, S[i] + V[i].dur]));
     D.test = await (await fetch('scale.json')).json();
-    const K = { S, E, billion:at('h1','five'), spot:at('h1','two'), send:at('h1','send'), delivery:at('h2','arrives'),
-      snooze:at('i1','snooze'), sign:at('i1','this'), gate:at('i1','gate'), disk:at('i1','disk'), ack:at('i1','confirms'),
-      knocks:at('w1','knocks'), forks:at('w1','forks'), plugs:at('w1','plugs'), delta:at('w1','catches'), on:at('w1','on'),
-      grouped:at('w2','grouped'), first:at('w2','first'), second:at('w2','second'), dozes:at('w2','dozes'), score:at('s2','thousand'),
-      wild:at('r1','wild'), pile:at('r1','pile'), roll:at('r1','roll'), melts:at('r1','melts'), out:at('r1','roll',2),
-      plug:at('p1','plug'), another:at('p1','another'), picks:at('p1','picks'), flow:at('p1','twentyfour'), lost:at('p1','lost'),
-      watch:at('c1','watch'), bucket:at('c1','bucket'), layer:at('c1','changes'), add:at('c2','one'), drop:at('c2','threw'), reopen:at('c2','original'), ask:at('e1','ask') };
-    const duration = Math.round((E.e1 + 4.2) * 60) / 60, st = { h1: E.h1, h2: E.h2, i1: E.i1 - .6, w1: E.w1 - .2, w2: K.second + 1, s1: E.s1 - 1, s2: K.score + .6, r1: K.melts, p1: E.p1, c1: E.c1, c2: E.c2, e1: E.e1 + 2 }; ORDER.forEach((id, i) => beats.push({ id, t: S[id], end: i < 11 ? S[ORDER[i + 1]] : duration, still: st[id], label: id }));
-    const s = (x, name, gain = .6, o = {}) => ({ t: x, kind: 'sfx', name, gain, ...o }), cues = [s(K.snooze + .5, 'click1', .9), s(K.knocks - .35, 'knock', .9), s(K.forks, 'card-slide', .7), s(K.plugs + .35, 'click2', .8), s(K.on, 'click1', .9), s(K.ack,'check1',.5), s(K.first,'chip',.5), s(K.second,'check2',.5), s(K.score,'stamp',.6), s(K.dozes + .3, 'click2', .6), s(K.pile, 'chip', .5), s(K.roll, 'card-slide', .5), s(K.plug + .15, 'padlock', 1), s(K.picks, 'click1', .8), s(K.flow, 'check1', .6), s(K.lost + .2, 'stamp', .6), s(K.watch,'card-slide',.6), s(K.add,'pock',.6), s(K.drop,'card-slide',.5), s(K.reopen,'check3',.6), s(K.ask + .1, 'click1', .8)];
+    D.trace = await (await fetch('trace.json')).json();
+    const K = { S, E, billion:at('h1','five'), spot:at('h1','two'), delivery:at('h2','sends'),
+      snooze:at('i1','sleep'), sign:at('i1','snoozehouse'), gate:at('i1','gate'), disk:at('i1','disk'), ack:at('i1','confirms'),
+      capture:at('w1','capture'), knocks:at('w1','query'), forks:at('w1','forks'), plugs:at('w1','plugs'), delta:at('w1','replay'), on:at('w1','query',2), dozes:S.w2+.45,
+      point:at('w2','million'), send:at('w2','sending'), acknowledge:at('w2','confirmed'),
+      request:at('w3','ask'), retire:at('w3','goes'), again:at('w3','again'),
+      score:at('s2','thousand'), grouped:at('scan','grouping'), first:at('scan','forty'), second:at('scan','again'),
+      wild:at('r1','busy'), pile:at('r1','add'), roll:at('r1','joining'), melts:E.r1-1.6, out:E.r1+1,
+      plug:at('p1','plug'), another:at('p1','another'), picks:at('p1','picked'), flow:at('p1','twenty')+.3, lost:at('p1','every'),
+      branch:at('c1','fork'), add:at('c1','try')-.18, drop:at('c1','throw'), ask:at('e1','ask') };
+    const duration = Math.round((E.e1 + 3.1) * 60) / 60;
+    const st = { h1:E.h1, h2:E.h2-.3, i1:E.i1-.5, w1:E.w1-.1, w2:K.acknowledge+.85, w3:E.w3-.2, s1:E.s1-1, s2:K.score+.35, scan:E.scan-.2, r1:E.r1-.45, p1:E.p1-.2, c1:K.drop-.07, e1:E.e1+1 };
+    ORDER.forEach((id, i) => beats.push({ id, t:S[id], end:S[ORDER[i+1]] ?? duration, still:st[id], label:id }));
+    const s = (t,name,gain=.45) => ({t,kind:'sfx',name,gain});
+    const cues = [s(K.snooze+.5,'click1'), s(K.ack,'check1'), s(K.knocks-.35,'knock',.62), s(K.forks,'card-slide'), s(K.plugs+.35,'click2'), s(K.on,'click1'),
+      s(K.acknowledge,'check1'), s(K.retire,'click2'), s(K.again+.45,'chip'), s(K.score,'stamp'), s(K.second,'check2'),
+      s(K.pile,'chip'), s(K.roll,'card-slide'), s(K.plug+.15,'padlock',.78), s(K.picks,'click1'), s(K.flow,'check1'), s(K.lost+.2,'stamp'),
+      s(K.branch,'card-slide'), s(K.add,'pock'), s(K.drop,'card-slide'), s(K.ask+.1,'click1',.58)];
     for (let k = 0; k < 10; k++) cues.push(s(S.s1 + .3 + k * .62, k % 2 ? 'click2' : 'click1', .28));
     return { fps: 60, duration, beats, K, cues, voice, captions: buildCaptions(voice.map((v) => ({ t: v.t, words: v.words }))),
-      audio: { bpm: 80, key: 'D', bedGain: .36, bedPluck: 'low', sections: [{ t: 0, level: 0 }, { t: K.sign, level: 1 }, { t: K.on, level: 2 }, { t: K.plug, level: 0 }, { t: K.flow, level: 2 }, { t: S.c1, level: 1 }, { t: S.e1, level: 0 }], motif: [], cues, voice: voice.map(({ src, t: x }) => ({ src, t: x })), duck: { db: -9 }, samples: Object.fromEntries([...new Set(cues.map((c_) => c_.name))].map((n) => [n, `sfx/${n}.wav`])) } };
+      audio: { bpm: 80, key: 'D', bedGain: .27, bedPluck: 'low', sections: [{ t: 0, level: 0 }, { t: K.sign, level: 1 }, { t: K.on, level: 2 }, { t: K.plug, level: 0 }, { t: K.flow, level: 2 }, { t: S.c1, level: 1 }, { t: S.e1, level: 0 }], motif: [], cues, voice: voice.map(({ src, t: x }) => ({ src, t: x })), duck: { db: -9 }, samples: Object.fromEntries([...new Set(cues.map((c_) => c_.name))].map((n) => [n, `sfx/${n}.wav`])) } };
   },
   paint: (t, TL, P) => {
     const cv = layer(P.stage, 'cv', 'canvas'); if (cv.width !== P.W) { cv.width = P.W; cv.height = P.H; } g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
@@ -188,15 +278,15 @@ defineFilm({
       for (let r = 0; r < 4; r++) {
         const y = 220 + r * 140, ground = mix(['#1d2548', '#1a2242', '#171e3c', '#141a35'][r], '#33506f', (1 - night) * .55); a1(r < 3 ? street : 1, () => { g.fillStyle = ground; g.fillRect(-900, y - 2, 4600, r < 3 ? 150 : 1200); });
         if (t > S.s1 - 1.3) for (let i = r * 25; i < r * 25 + 25; i++) if (lit[i] > .05) { const [sx, sy] = slot(i % 2, (i * 7) % 18), gx = HX(i) + 32; a1(lit[i] * .75, () => wire([[HX(i), y + 1], [HX(i), y + 8], [gx, y + 8], [gx, 690], [sx, 690], [sx, sy - 7]], C.on, 1.6)); }
-        for (let i = r * 25; i < r * 25 + 25; i++) if (i !== HERO) { const k = p(K.sign - .4 + Math.abs(col(i) - 9) * .09, .6) * (col(i) > 10 ? 1 - win(S.w1 - .5, S.s1 - .1, .8) : 1); if (k > 0) a1(k, () => house(i, HX(i), HY(i) + (1 - k) * 14, lit[i], t, { wild: i === WILD ? wild * clamp01(want / 200) : 0, z: cam.z > 2 ? (t > S.w1 && col(i) > 10 ? 0 : .9) : i % 4 === 1 ? .9 : 0 })); }
+        for (let i = r * 25; i < r * 25 + 25; i++) if (i !== HERO) { const k = p(K.sign - .4 + Math.abs(col(i) - 9) * .09, .6) * (col(i) > 10 ? 1 - win(S.w1 - .5, S.s1 - .1, .8) : 1); if (k > 0) a1(k, () => house(i, HX(i), HY(i) + (1 - k) * 14, lit[i], t, { wild: i === WILD ? wild * clamp01(want / 200) : 0, z: (1 - win(K.sign-.5,S.w1-.36)) * (cam.z > 2 ? (t > S.w1 && col(i) > 10 ? 0 : .9) : i % 4 === 1 ? .9 : 0) })); }
       }
       const wOn = t > S.w1 - 1 && t < S.s1 + 1, tr = p(S.w1 - .6, .8), plugK = p(K.plugs-.25,.65,ease.inOut), [sx, sy] = [768, TY + 31], cell = t < S.s1 + .3 ? 1 : 1 - p(S.s1 + .3, .5);
       a1(t < S.w1 - 1 ? 0 : 1, () => TX.forEach((x0, k) => { const o = k === 0 ? tr : k === 1 ? p(S.s1 - .9, .7) : wild ? 1 : 0, off = k === 2 ? -620 * (1 - in3 + gone) : k === 3 ? 620 * (1 - in4 + gone) : 0; const n0 = wild ? busy : 0; if (o) truck(k, x0 + off, t, o, { roll: off / 11, n: wOn && k === 0 && t < S.s1 - .8 ? 0 : 18, runs: (s) => Math.max(k < 2 ? runs[k * 18 + s] || 0 : 0, clamp01(n0 - (k * 18 + s))) }); }));
-      house(HERO, 768, 640, lit[HERO], t, { cellar: cell, rack: 0, z: 1, spin: t * (.3 + lit[HERO] * 3) });
+      house(HERO, 768, 640, lit[HERO], t, { cellar: cell, rack: 0, z: 1-win(K.sign-.5,S.w1-.36), spin: t * (.3 + lit[HERO] * 3) });
       if (wOn && t < S.s1 - .1) { // the fork, seen closely
         const live = 1 - p(K.dozes + .5, .6), f = p(K.forks, .8, ease.inOut); a1(f > 0 ? live : 0, () => { wire([[768, 672], [768, 672 + (sy - 13 - 672) * plugK]], C.on, 2.6); engine(lerp(TX[0] + 62, sx, f), lerp(TY + 27, sy, f) - Math.sin(Math.PI * f) * 22, 30, p(K.on - .2, .3), t); if (f > 0 && f < 1) a1(1 - f, () => engine(TX[0] + 62, TY + 27, 34 + f * 14, .5)); });
         const q = p(K.knocks - .9, .8, ease.inOut); a1(q * (1 - p(K.on + .3, .4)), () => bubble(lerp(900, 806, q), lerp(540, 612, q) + (t < K.forks ? Math.abs(Math.sin((t - K.knocks) * 9)) * -2.2 : 0), 10));
-        a1(win(K.on + .4, K.dozes, .35), () => { bubble(808,612,11,null,C.on);txt('1B',808,615,{size:8,w:700,c:C.ink,al:'center'}); });
+        a1(win(K.on + .4, K.dozes, .35), () => { bubble(808,612,11,null,C.on);txt('✓',808,615,{size:8,w:700,c:C.ink,al:'center'}); });
       }
       if (wild) { const n = Math.round(busy); for (let k = 0; k < n; k++) { const rr = Math.floor(k / 15), c0 = k % 15, side = c0 % 2 ? 1 : -1, x = HX(WILD) + side * Math.ceil(c0 / 2) * 25 + (rr % 2) * 12, y = 112 - rr * 25 + Math.sin(t * 5 + k) * 1.8; a1(clamp01(busy - k), () => bubble(x, y, 10)); } }
       // the gate: where new rows come in
@@ -222,7 +312,7 @@ defineFilm({
       wire([[1106+482*sent,y-18],[1136+482*sent,y+3],[1166+482*sent,y-18]],C.ink,4);
       a1(p(K.delivery+.55,.4),()=>txt('1 incoming event',1100,642,{size:38,c:C.cream}));
     });
-    a1(win(K.sign-.25,S.w1-.6),()=>logo(960,190,150,0));
+    a1(win(K.sign-.25,S.w1-.6),()=>{ logo(960,180,150,0); txt('Built on virtax',960,254,{size:44,c:mint,w:600,al:'center'}); });
     a1(win(K.gate-.5,S.w1-.5),()=>{
       box(1000,641,772,212,24,'#10183a','#485787');
       txt('Shared gate',1050,710,{size:39,w:600});
@@ -231,42 +321,38 @@ defineFilm({
       box(1050+364*v,750-75*Math.sin(v*Math.PI),44,55,7,C.on);
       a1(p(K.ack-.12,.4),()=>{txt('On disk',1510,710,{size:38,w:600,c:mint});txt('Confirmed',1510,796,{size:36,c:mint});});
     });
-    a1(win(S.w1+.65,S.s1-.4),()=>box(1110,92,740,548,28,'#10183a','#485787',2));
-    a1(win(S.w1+.75,S.w2-.08),()=>{
-      txt('One query arrives',1160,186,{size:54,w:700});
-      ['Fork warm ClickHouse','Attach a disk copy','Replay pending rows','Run the query'].forEach((line,i)=>{
-        const k=p([K.forks,K.plugs,K.delta,K.on][i]-.25,.42);
-        box(1160,243+89*i,47,47,12,mix('#35436c',C.on,k));
-        txt(String(i+1),1183,277+89*i,{size:30,w:700,c:mix(C.dim,C.ink,k),al:'center'});
-        txt(line,1235,281+89*i,{size:41,w:600,c:mix('#96a5cf',C.cream,k)});
+    a1(win(S.w1+.2,S.w2-.2),()=>{
+      box(1062,92,782,736,28,panel,stroke,2);
+      txt('Built on virtax',1118,190,{size:62,c:mint,w:700});
+      const steps=[
+        [K.capture,'Capture warm ClickHouse','vx machine capture'],
+        [K.forks,'Fork the empty engine','vx machine create … --point …'],
+        [K.plugs,'Attach a private copy','vx disk copy  +  vx machine plug'],
+        [K.delta,'Replay and query','Snoozehouse  →  ClickHouse']
+      ];
+      steps.forEach(([at,line,cmd],i)=>{
+        const k=p(at-.25,.42), y=260+143*i;
+        box(1118,y,47,47,12,mix('#35436c',C.on,k));
+        txt(String(i+1),1141,y+34,{size:30,w:700,c:mix(C.dim,C.ink,k),al:'center'});
+        txt(line,1193,y+38,{size:42,w:600,c:mix('#96a5cf',C.cream,k)});
+        mono(cmd,1193,y+92,29,mix('#93a1c9',mint,k));
       });
     });
-    a1(win(S.w2-.1,S.s1-.42),()=>{
-      txt('1 billion events + 1 marker',1150,159,{size:43,w:700});
-      const rows=D.test.scan.runs[0].answer.split('\n').map(l=>l.split('\t')).filter(r=>r[0]!=='XX');
-      txt('Country',1150,211,{size:26,c:C.dim});
-      txt('Rows',1460,211,{size:26,c:C.dim,al:'right'});
-      txt('Sum of amounts',1808,211,{size:26,c:C.dim,al:'right'});
-      for(const [i,[code,n,amount]] of rows.entries()){
-        const y=252+i*39,k=p(K.grouped+i*.1,.6);
-        a1(k,()=>{
-          txt(code,1152,y,{size:29,c:C.on,w:600});
-          txt(fmt(n),1460,y,{size:29,al:'right',w:600});
-          txt(fmt(amount),1808,y,{size:29,al:'right',w:600});
-        });
-      }
-      for(const [i,label] of ['From asleep','Repeat'].entries()){
-        const x=1150+345*i;
-        a1(p((i?K.second:K.first)-.18,.35),()=>{
-          txt(label,x,522,{size:30,c:C.dim});txt(D.test.scan.runs[i].seconds.toFixed(2)+' s',x,599,{size:66,c:C.on,w:700});
-        });
-      }
+    a1(win(K.pile-.2,S.p1-.18),()=>{
+      box(283,374,1354,336,26,'#0a1126',stroke,2);
+      txt('Cluster log    /    autoscaler',338,436,{size:35,w:600,c:C.dim});
+      [0,1,4,5].forEach((index,i)=>{
+        const reveal=[K.pile,K.pile+.46,when(TJ),when(TJ4)][i];
+        a1(p(reveal,.24),()=>mono(D.trace.keeper[index],338,502+55*i,35,i<2?C.cream:mint));
+      });
     });
-    a1(win(K.wild - .3, S.p1 - .5), () => { txt('One customer goes wild', 100, 96, { size: 50, w: 700 }); txt('Separate 100-database run   /   time compressed', 100, 140, { size: 28, c: '#dfe5f5' }); const n = 2 + (t > when(TJ) + .2 ? 1 : 0) + (t > when(TJ4) + .3 ? 1 : 0) - (t > K.out + .8 ? 2 : 0); txt(`${n} machines`, 1820, 96, { size: 50, w: 700, c: C.on, al: 'right' }); txt(want < 2 ? 'nothing to do yet' : `${fmt(want)} processors asked for`, 1820, 140, { size: 28, c: '#dfe5f5', al: 'right' }); });
+    a1(win(K.wild - .65, S.p1 - .5), () => { txt('More workers for virtax forks', 100, 96, { size: 50, w: 700 }); txt('Separate 100-database run   /   time compressed', 100, 140, { size: 28, c: '#dfe5f5' }); const n = 2 + (t >= when(TJ) ? 1 : 0) + (t >= when(TJ4) ? 1 : 0); txt(`${n} spot workers`, 1820, 96, { size: 50, w: 700, c: C.on, al: 'right' }); txt(want < 2 ? 'nothing to do yet' : `${fmt(want)} processors asked for`, 1820, 140, { size: 28, c: '#dfe5f5', al: 'right' }); });
     { const pc = clamp01((t - K.plug - .15) / (K.flow - K.plug - .15)) * 23.6, c = D.check; a1(win(S.p1 + .3, S.c1 - .4), () => { txt('Someone pulls the plug', 100, 110, { size: 56, w: 700 }); txt('Separate failover test   /   clients retry   /   time compressed', 100, 156, { size: 28, w: 400, c: '#dfe5f5' }); a1(p(K.plug, .2), () => txt(`${pc.toFixed(1)} s`, 1820, 150, { size: 120, w: 700, c: pc < 23.6 ? C.red : C.on, al: 'right' })); a1(p(K.lost - 1.5, .3), () => { txt(`${fmt(c.sent)} rows sent`, 100, 290, { size: 46, w: 600 }); }); a1(p(K.lost - .1, .3), () => txt(`${fmt(c.after - c.before)} rows there`, 100, 350, { size: 46, w: 700, c: C.on })); }); }
     if (comp) forkScene(t,K,p,win);
-    if (t<S.h2 || (t>S.s1-.4 && t<S.r1+.15) || t>S.e1-.5) city(t,K,p,win);
-    if (t > S.e1 - .5) { const o = p(S.e1 - .3, .7), open = p(K.ask, .3); a1(o * .84, () => { g.fillStyle = '#121930'; g.fillRect(0, 0, P.W, P.H); }); a1(o, () => { logo(960, 500, 230, open); txt('ClickHouse that sleeps until you ask', 960, 610, { size: 54, w: 500, al: 'center' }); a1(p(E.e1 + .5, .7), () => txt('1,000 private databases. Two spot workers. Built on virtax.', 960, 700, { size: 32, w: 400, al: 'center', c: '#cdd5ec' })); }); }
+    if (t<S.h2 || (t>S.s1-.4 && t<S.scan+.15) || t>S.e1-.5) city(t,K,p,win);
+    if(t>=S.w2-.55 && t<S.s1) traceScene(t,K,p,win);
+    if(t>S.scan-.49 && t<S.r1+.16) scanScene(t,K,p,win);
+    if (t > S.e1 - .5) { const o = p(S.e1 - .3, .7), open = p(K.ask, .3); a1(o * .84, () => { g.fillStyle = '#121930'; g.fillRect(0, 0, P.W, P.H); }); a1(o, () => { logo(960, 500, 230, open); txt('ClickHouse that sleeps until you ask', 960, 610, { size: 54, w: 500, al: 'center' }); a1(p(K.ask + .45, .55), () => txt('Built on virtax', 960, 726, { size: 65, w: 700, al: 'center', c: mint })); }); }
     a1(1 - prog(t, 0, .8), () => { g.fillStyle = '#0d1226'; g.fillRect(0, 0, P.W, P.H); }); a1(p(TL.duration - .9, .8), () => { g.fillStyle = '#0d1226'; g.fillRect(0, 0, P.W, P.H); });
     const cap = captionAt(TL.captions, t), c = layer(P.stage, 'caption'); css(c, { left: '0', right: '0', bottom: '40px', textAlign: 'center', opacity: cap ? '1' : '0' });
     html(c, cap ? `<span style="display:inline-block;padding:10px 22px;border-radius:10px;background:#0b1022;color:#f7f0e1;font:500 32px/1.3 'Instrument Sans';white-space:pre-line">${cap.text}</span>` : '');

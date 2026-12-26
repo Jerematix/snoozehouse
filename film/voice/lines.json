@@ -1,98 +1,106 @@
 [
- {
-  "id": "h1",
-  "text": {
-   "en": "A thousand private databases. Five billion rows. Two spot machines. Now, send a new event to every single customer."
+  {
+    "id": "h1",
+    "text": {
+      "en": "Every house on this street is a private ClickHouse database. There are a thousand of them, with five billion rows between them. And we're running the whole street on two spot workers."
+    },
+    "say": "Every house on this street is a private ClickHouse database. There are a thousand of them, with five billion rows between them. And we're running the whole street on two spot workers.",
+    "style": "Speaking to one colleague, relaxed and a little amused. Let the scale sink in."
   },
-  "say": "A thousand private databases. <short pause> Five billion rows. <short pause> Two spot machines. <long pause> Now, send a new event to every single customer.",
-  "style": "quietly daring the listener, warm, crisp beats, unhurried British documentary"
- },
- {
-  "id": "h2",
-  "text": {
-   "en": "Take this house. A new event arrives at two in the morning. Do we really need to wake up ClickHouse, just to take a delivery?"
+  {
+    "id": "h2",
+    "text": {
+      "en": "Here's a funny thing about hosting databases. A customer sends you one tiny event at two in the morning. Do you really need to wake up ClickHouse for that?"
+    },
+    "say": "Here's a funny thing about hosting databases. A customer sends you one tiny event at two in the morning. Do you really need to wake up ClickHouse for that?",
+    "style": "Quietly amused, brisk British conversation, a smile on the last question."
   },
-  "say": "Take this house. <short pause> A new event arrives at two in the morning. <short pause> Do we really need to wake up ClickHouse, just to take a delivery?",
-  "style": "an intimate bedtime story, amused, a genuine question"
- },
- {
-  "id": "i1",
-  "text": {
-   "en": "Let it snooze. This is Snoozehouse. A shared gate saves each delivery to a log on disk, then confirms it. ClickHouse can sleep between batches."
+  {
+    "id": "i1",
+    "text": {
+      "en": "With Snoozehouse, you can let it sleep. We built a shared gate that writes the event to a log on disk and confirms the delivery. ClickHouse can catch up later."
+    },
+    "say": "With Snooze-house, you can let it sleep. We built a shared gate that writes the event to a log on disk and confirms the delivery. ClickHouse can catch up later.",
+    "style": "Warm, conversational, a small smile as you answer the question."
   },
-  "say": "Let it snooze. <short pause> This is Snooze-house. <short pause> A shared gate saves each delivery to a log on disk, then confirms it. ClickHouse can sleep between batches.",
-  "style": "warm low voice, reassuring, gently emphasize saves, then confirms"
- },
- {
-  "id": "w1",
-  "text": {
-   "en": "Then a question knocks. Virtax forks a ClickHouse that's already warm. A copy of the customer's disk plugs in. The engine catches up from the log, and the lights go on."
+  {
+    "id": "w1",
+    "style": "Warm and unhurried. You're explaining this to the engineer sitting next to you.",
+    "text": {
+      "en": "Here's the part I love about virtax. We capture ClickHouse while it's warm and still completely empty. When a query comes in, virtax forks that machine and plugs in a copy of the customer's disk. We replay the new rows and run the query."
+    },
+    "say": "Here's the part I love about Virtax. We capture ClickHouse while it's warm and still completely empty. When a query comes in, Virtax forks that machine and plugs in a copy of the customer's disk. We replay the new rows and run the query."
   },
-  "say": "Then a question knocks. <short pause> Virtax forks a ClickHouse that's already warm. A copy of the customer's disk plugs in. The engine catches up from the log, and the lights go on.",
-  "style": "build anticipation, conversational, let the last word land"
- },
- {
-  "id": "w2",
-  "text": {
-   "en": "For the biggest customer, we grouped a billion events by country and added up the amounts. Here's the first run, and the second. Fifteen quiet seconds, and it dozes off again."
+  {
+    "id": "w2",
+    "text": {
+      "en": "Have a look at the cluster. We put a million and a half rows in one database. Now we're sending it a random six digit number. The write's confirmed, and there's still no machine attached to the data."
+    },
+    "say": "Have a look at the cluster. We put a million and a half rows in one database. Now we're sending it a random six digit number. The write's confirmed, and there's still no machine attached to the data.",
+    "style": "Casual screen walkthrough. Follow the pointer, gently stress still."
   },
-  "say": "For the biggest customer, we grouped a billion events by country and added up the amounts. <short pause> Here's the first run, and the second. <short pause> Fifteen quiet seconds, and it dozes off again.",
-  "style": "clear and matter of fact, then drop to a bedtime whisper on dozes off"
- },
- {
-  "id": "s1",
-  "text": {
-   "en": "Remember those deliveries? We sent a different marker to each of the thousand databases, while their ClickHouse engines slept."
+  {
+    "id": "w3",
+    "style": "Conversational screen walkthrough, measured and curious. A smile as the number comes back.",
+    "text": {
+      "en": "Let's ask for that number back. There it is, on this machine. Now watch what happens when we leave it alone for fifteen seconds. The machine goes away, along with its disk copy. Ask the same question again, and a different machine gives us the same number."
+    },
+    "say": "Let's ask for that number back. There it is, on this machine. Now watch what happens when we leave it alone for fifteen seconds. The machine goes away, along with its disk copy. Ask the same question again, and a different machine gives us the same number."
   },
-  "say": "Remember those deliveries? <short pause> We sent a different marker to each of the thousand databases, while their ClickHouse engines slept.",
-  "style": "storyteller returning to the opening question, pleased, deliberate"
- },
- {
-  "id": "s2",
-  "text": {
-   "en": "Then we asked for them back, in random order. Every house had to return its own marker, exactly once, and the right row count. A thousand out of a thousand."
+  {
+    "id": "s1",
+    "text": {
+      "en": "So we tried it with all thousand databases. Each one got a different number. The gate confirmed every write in under a second and a half, without opening a single customer database."
+    },
+    "say": "So we tried it with all thousand databases. Each one got a different number. The gate confirmed every write in under a second and a half, without opening a single customer database.",
+    "style": "Relaxed and precise. Mild surprise at how little time it took."
   },
-  "say": "Then we asked for them back, in random order. <short pause> Every house had to return its own marker, exactly once, and the right row count. <long pause> A thousand out of a thousand.",
-  "style": "friendly engineer describing a test, a beat of suspense before the score, understated delight"
- },
- {
-  "id": "r1",
-  "text": {
-   "en": "Until one customer goes wild. Questions pile up, and more machines roll in, all by themselves, in about a minute. The queue melts away, and they roll out again."
+  {
+    "id": "s2",
+    "style": "Casual, curious, quiet satisfaction on the last line.",
+    "text": {
+      "en": "Then we went back in random order. Did every customer get their own number exactly once, and the right row count? All thousand did."
+    },
+    "say": "Then we went back in random order. Did every customer get their own number exactly once, and the right row count? All thousand did."
   },
-  "say": "Until... one customer goes WILD. <short pause> Questions pile up, and more machines roll in, all by themselves, in about a minute. <short pause> The queue melts away... <short pause> and they roll out again.",
-  "style": "mischievous, energetic, then relaxed"
- },
- {
-  "id": "p1",
-  "text": {
-   "en": "Now we pull the plug, on the machine that takes in new rows. Another one picks up. Twenty-four seconds, and not a single row is lost."
+  {
+    "id": "scan",
+    "text": {
+      "en": "What about a much bigger query? Grouping a billion rows by country took just over forty two seconds. Most of that time went into the query itself. Run it again and we're under eight."
+    },
+    "say": "What about a much bigger query? Grouping a billion rows by country took just over forty two seconds. Most of that time went into the query itself. Run it again and we're under eight.",
+    "style": "Candid, measured and conversational. Keep the numbers clear."
   },
-  "say": "Now... we pull the PLUG. <short pause> On the machine that takes in new rows. <long pause> Another one picks up. <short pause> Twenty-four seconds, and not a SINGLE row is lost.",
-  "style": "suspenseful, then quietly triumphant"
- },
- {
-  "id": "c1",
-  "text": {
-   "en": "But how do you fork a billion rows in cloud storage? Do you copy the entire bucket? Watch. Both disks point to the same blocks. Only changes go into a new layer."
+  {
+    "id": "r1",
+    "style": "Conversational and unhurried. Give a colleague time to follow the screen.",
+    "text": {
+      "en": "When one customer gets busy, we add spot workers. You can see them joining here in the logs. About a minute later they're ready to run virtax forks."
+    },
+    "say": "When one customer gets busy, we add spot workers. You can see them joining here in the logs. About a minute later they're ready to run Virtax forks."
   },
-  "say": "But how do you fork a billion rows in cloud storage? <short pause> Do you copy the entire bucket? <long pause> Watch. <short pause> Both disks point to the same blocks. Only changes go into a new layer.",
-  "style": "curious, inviting the listener to solve a puzzle, precise explanation, emphasize only changes"
- },
- {
-  "id": "c2",
-  "text": {
-   "en": "We added one row to the fork. Then we threw that machine away and opened the original again. Exactly one billion rows. The extra row was gone."
+  {
+    "id": "p1",
+    "text": {
+      "en": "We even pulled the plug on the gate. While clients kept retrying, another machine picked up the log. Twenty four seconds later we were taking writes again. Every row was there."
+    },
+    "say": "We even pulled the plug on the gate. While clients kept retrying, another machine picked up the log. Twenty four seconds later we were taking writes again. Every row was there.",
+    "style": "Tell a colleague how a risky test turned out. A slight lift of relief on the last line."
   },
-  "say": "We added one row to the fork. <short pause> Then we threw that machine away and opened the original again. <short pause> Exactly one billion rows. <short pause> The extra row was gone.",
-  "style": "satisfying reveal, warm storyteller, give one billion room to land"
- },
- {
-  "id": "e1",
-  "text": {
-   "en": "Snoozehouse. ClickHouse that sleeps, until you ask."
+  {
+    "id": "c1",
+    "style": "Light and conversational, like sharing a favourite feature with a friend.",
+    "text": {
+      "en": "Want to test a migration? With virtax we can give you a private fork, even for a billion rows. Try the change and throw it away."
+    },
+    "say": "Want to test a migration? With Virtax we can give you a private fork, even for a billion rows. Try the change and throw it away."
   },
-  "say": "Snooze-house. <short pause> ClickHouse that sleeps... <short pause> until you ask.",
-  "style": "soft, warm, like saying good night"
- }
+  {
+    "id": "e1",
+    "style": "Quiet, relaxed, matter of fact. Short natural sign-off.",
+    "text": {
+      "en": "That's Snoozehouse. ClickHouse that sleeps until you ask. Built on virtax."
+    },
+    "say": "That's Snooze-house. ClickHouse that sleeps until you ask. Built on Virtax."
+  }
 ]

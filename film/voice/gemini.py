@@ -1,4 +1,4 @@
-"""gemini.py: the voice of the film. A designed voice carries who speaks, `style` how a line is meant, tags in <> single pauses and breaths.
+"""gemini.py: the voice of the film. Use a single designed voice and one short style direction per scene.
 GEMINI_ENV names the file that holds the key; it is read here and never printed. Words are timed by listening to the result."""
 import base64, difflib, json, os, pathlib, re, subprocess, sys, urllib.request, urllib.error
 H = pathlib.Path(__file__).parent; OUT = H / "en"; OUT.mkdir(exist_ok=True)
@@ -12,6 +12,7 @@ if sys.argv[1] == "design":
     v = call("voices", {"store": True, "voice": {"model": M, "type": "prompted", "display_name": "Film narrator", "gender": "male", "language_code": "en-GB", "prompted": {"input": "A relaxed, curious documentary narrator in his late 30s with a warm, slightly husky low voice and a light, neutral British accent. He sounds like a sharp engineer telling a friend about something he is quietly proud of: conversational, dry humour, close to the microphone, never like an advert."}}})
     vf.write_text(v["id"]); (H / "sample.wav").write_bytes(base64.b64decode(v["sample_audio"]["data"])); print("voice made"); sys.exit()
 lines = json.loads((H / "lines.json").read_text()); only = set(sys.argv[2:]); T = json.loads((OUT / "timings.json").read_text()) if (OUT / "timings.json").exists() else {}
+T = {line["id"]: T[line["id"]] for line in lines if line["id"] in T}
 import numpy as np; from faster_whisper import WhisperModel
 W = WhisperModel("small.en", compute_type="int8"); sound = lambda f: np.frombuffer(subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", f, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"]), np.float32); norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 for l in lines:

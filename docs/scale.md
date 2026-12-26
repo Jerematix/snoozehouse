@@ -103,3 +103,15 @@ Recalculate offline with
 python3 src/bucket_cost.py --file results/scale/pilot-counters.json
 python3 src/bucket_cost.py --file results/scale/storage.json
 ```
+
+## Hosting economics
+
+Rapid transfer is metered on physical bytes. At [Google's listed rates](https://cloud.google.com/storage/pricing), writing 1 TiB costs $3.2768 and reading 1 TiB costs $0.6144. These transfer fees are separate from operations and storage. For the [large run](../results/scale/storage.json), the $0.42442 of transfer was smaller than the $0.69249 of operations. The 916,698 writes to open Rapid objects alone account for about $0.573.
+
+Request size can change the conclusion. For 1 TiB written to already open objects, 1 MiB per billable Class C operation would cost $0.66 in write operations. At 4 KiB per operation the same volume would cost $167.77 in operations. These are sensitivity examples. A logical SQL insert, a ClickHouse part, a virtax disk block and a billable RPC are different units. Batching, background merges and the archive all affect the bill.
+
+The [older 100-customer model](../src/costs.py) estimates €745–1,011 per month at 45,500 incoming rows per second, versus about €800 for a shared cluster. This is a rough infrastructure comparison. The assumed workload, retention and isolation differ from commercial offerings. The 1,000-database test used a bulk seed with merges stopped during loading and only one live probe per tenant. Extrapolating its per-tenant cost to a busy service would understate ongoing writes.
+
+Budget separately for [virtax licensing](https://virtax.dev/pricing/). At the published starting rate of $25 per worker vCPU per month, 16 continuously licensed worker vCPUs would add $400 per month before any discounts or extra workers. Check commercial eligibility, terms and the operator's contract before using that assumption. The model also leaves out support and on-call costs.
+
+Our first pilot would be isolated databases with sporadic analytical queries and enough tolerance for the first read. Keep hot tenants on a shared or dedicated always-on service when they need predictable latency. Before offering an SLA, measure physical bytes per retained byte and operations by class over a full merge and retention cycle. Include idle capacity, bursts, worker replacement time, automatic archive restore, gate failover and tenant isolation tests. This prototype still requires manual archive recovery.
